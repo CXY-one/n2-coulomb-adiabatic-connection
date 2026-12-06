@@ -1,0 +1,207 @@
+% Compile with Tectonic or XeLaTeX. UTF-8 source.
+% 高可读性审阅版中文手稿：统一无冲突符号、证明路线图、分步展开与严格三线表。
+\documentclass[11.5pt,a4paper]{article}
+
+\usepackage{xeCJK,fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setCJKmainfont{SimSun}[AutoFakeBold=2.2,ItalicFont=KaiTi]
+\setCJKsansfont{Microsoft YaHei}[AutoFakeBold=1.8]
+
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{placeins}
+\usepackage[most]{tcolorbox}
+\usepackage[unicode,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+
+\geometry{left=24mm,right=24mm,top=24mm,bottom=23mm,headheight=14pt,headsep=6.5mm,footskip=10.5mm}
+
+\definecolor{ink}{HTML}{1A242B}
+\definecolor{accent}{HTML}{145365}
+\definecolor{ochre}{HTML}{9A5B25}
+\definecolor{rulegray}{HTML}{5A6872}
+\definecolor{softbg}{HTML}{F5F8F9}
+
+\hypersetup{
+  pdftitle={两电子库仑体系的固定密度绝热连接曲率（高可读性审阅版）},
+  pdfsubject={弱耦合严格正性与混合曲率物理密度的存在性},
+  pdfauthor={}
+}
+
+% 分级标题（黑体/微软雅黑加粗，黑色为主，层次清晰）
+\titleformat{\section}{\sffamily\bfseries\fontsize{15}{21}\selectfont\color{black}}{\thesection、}{0pt}{}
+\titlespacing*{\section}{0pt}{16pt plus 3pt minus 2pt}{6pt plus 1pt}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{13}{19}\selectfont\color{black}}{\thesubsection\enspace}{0pt}{}
+\titlespacing*{\subsection}{0pt}{12pt plus 2pt minus 1pt}{4pt plus 1pt}
+\titleformat{\paragraph}[runin]{\sffamily\bfseries\normalsize\color{black}}{}{0pt}{}
+\titlespacing*{\paragraph}{0pt}{7pt plus 1pt}{0.6em}
+
+% 题注规范（五号加粗居中，表上、图下）
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\renewcommand{\refname}{参考文献}
+\renewcommand{\proofname}{证明}
+\DeclareCaptionFont{wuhao}{\fontsize{10.5}{15}\selectfont\bfseries}
+\captionsetup{font=wuhao,labelfont=wuhao,justification=centering,singlelinecheck=true}
+\captionsetup[table]{position=top,skip=6pt}
+\captionsetup[figure]{position=bottom,skip=7pt}
+
+% 严格三线表
+\setlength{\heavyrulewidth}{1.4pt}
+\setlength{\lightrulewidth}{0.7pt}
+\setlength{\aboverulesep}{3.5pt}
+\setlength{\belowrulesep}{3.5pt}
+
+% 定理与引理环境（正文宋体清晰易读，顶部略加呼吸留白）
+\newtheoremstyle{zhmain}{10pt plus 2pt minus 1pt}{8pt plus 2pt minus 1pt}{\normalfont}{}{\sffamily\bfseries}{：}{0.2em}{}
+\theoremstyle{zhmain}
+\newtheorem{theorem}{定理}[section]
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{remark}[theorem]{注}
+\numberwithin{equation}{section}
+
+% 证明思路导读盒（柔和细左边线，方便审稿人先看主线再查细节；保持整盒不跨页断行）
+\newtcolorbox{roadmap}[1][证明思路导览]{
+  enhanced,
+  colback=softbg,
+  colframe=accent,
+  boxrule=0pt,
+  leftrule=2.5pt,
+  arc=0pt,
+  left=9pt,right=9pt,top=6pt,bottom=6pt,
+  before skip=7pt,after skip=7pt,
+  fonttitle=\sffamily\bfseries\small\color{accent},
+  title={#1},
+  attach title to upper={\par\vspace{2pt}},
+  fontupper=\fontsize{10.5}{17}\selectfont
+}
+
+% 证明步骤小标题宏
+\newcommand{\pstep}[2]{\par\medskip\noindent{\sffamily\bfseries\color{accent}步骤 #1（#2）。}\enspace}
+
+% 页眉页脚
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\fontsize{9.5}{12}\selectfont\color{rulegray} 两电子库仑体系的固定密度绝热连接曲率（高可读性审阅版）}
+\fancyhead[R]{\fontsize{9.5}{12}\selectfont\color{rulegray} 修订审阅稿}
+\fancyfoot[C]{\fontsize{10}{12}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0.35pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray!60}\leaders\hrule height \headrulewidth\hfill}}
+\fancypagestyle{first}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\fontsize{10}{12}\selectfont\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+% 正文行距舒适不拥挤
+\setlength{\parindent}{2em}
+\setlength{\parskip}{2.5pt plus 0.6pt}
+\linespread{1.22}
+\raggedbottom
+\setlength{\emergencystretch}{1.6em}
+
+\begin{document}
+\thispagestyle{first}
+
+\begin{center}
+  {\sffamily\bfseries\fontsize{19}{27}\selectfont 两电子库仑体系的固定密度绝热连接曲率\par}
+  \vspace{5pt}
+  {\fontsize{12.5}{18}\selectfont 弱耦合严格正性与混合曲率物理密度的存在性\par}
+  \vspace{7pt}
+  {\fontsize{10}{14}\selectfont\color{rulegray} 修订审阅版（逻辑完整、分步展开、统一无冲突记号）\quad $\cdot$ \quad 2026 年 11 月 27 日\par}
+\end{center}
+
+\vspace{4pt}
+\noindent\rule{\linewidth}{1.1pt}
+\vspace{3pt}
+
+\noindent{\sffamily\bfseries 摘要：}在普通三维空间中，真实电子间的裸库仑排斥 $1/|x-y|$ 究竟对密度泛函理论（DFT）的固定密度绝热连接曲线施加了怎样的曲率约束？本文针对最小的相互作用闭壳层——两电子自旋单态（$N=2$）——建立了一正一反两条严格定理。其一（定理~\ref{thm:weak}），只要非相互作用单粒子哈密顿量具有简单孤立基态，且在零耦合处存在常规 $C^2$ 固定密度分支，绝热连接积分核在弱耦合端点必然严格凸，即 $W''_0[n]=F'''_0[n]>0$；证明将居中库仑源的一阶响应通过激发空间热半群表示为正算符，并在傅里叶表示中彻底排除等号。其二（定理~\ref{thm:hard} 与定理~\ref{thm:physical}），全局凸性在 $N=2$ 中依然不成立：存在光滑实局域束缚势，其物理耦合（$\lambda=1$）基态密度 $n_*\in C^\infty(\mathbb{R}^3)$ 处处严格为正，且同一密度对应的 Levy--Lieb（及系综 Lieb）泛函在 $[0,1]$ 内具有严格异号的两个三阶前向差分 $C_{0,h}[n_*]<0<C_{0,2h}[n_*]$（$6h\le 1$），从而属于吴健定义的无导数混合曲率类。证明先在不相交的十字交叉双哑铃上给出全空间 $H^1(\mathbb{R}^6)$ 的定量夹逼余量 $\pm 17K/100$，再借由高斯核密度罚项变分问题无损传递到有限光滑势的真实基态密度。文末附较宽哑铃数值复核、格点与高斯基组对照及 Lean~4 形式化边界清单。
+
+\vspace{4pt}
+\noindent{\sffamily\bfseries 关键词：}密度泛函理论；绝热连接；两电子自旋单态；裸库仑相互作用；约束搜索；曲率破缺
+
+\vspace{3pt}
+\noindent\rule{\linewidth}{0.5pt}
+
+\section{问题背景、核心定义与符号速查}\label{sec:intro}
+
+\subsection{为什么研究两电子（$N=2$）绝热连接曲率？}
+
+在密度泛函理论（DFT）中，固定密度绝热连接通过耦合常数 $\lambda\in[0,1]$ 将无相互作用的 Kohn--Sham 参考态（$\lambda=0$）平滑连接到真实物理体系（$\lambda=1$），同时在每一点固定电子密度 $n(x)$。其弱耦合展开直接对应高密度极限下的 Görling--Levy 微扰理论~\cite{gl}，而绝热连接积分核 $W_\lambda[n]$ 的全局弯曲形状（凸性）长期被用作构造交换关联能插值公式的重要先验。过去大量针对常见原子、分子及 Hubbard 二聚体的数值计算均给出下凸曲线（$W''_\lambda\ge 0$）~\cite{teale,giarrusso}，因此“$W_\lambda$ 是否必然恒凸”一直是 DFT 基础理论中悬而未决的代表性问题~\cite{crisostomo}。
+
+2026 年，吴健在 ChemRxiv 预印本~\cite{wu} 中以不预设可微性的三阶前向差分建立严格分类，在普通三维裸库仑体系中首次打破普适凸性，分别于粒子数 $N=2$、$N=6$ 和 $N=8$ 实现了全区间凸、全区间凹与混合三类，同时在文末明确留下开放问题：\textbf{同一粒子数下能否共存多种全局曲率类？特别地，在最基础的两电子体系（$N=2$）中，三维裸库仑绝热连接是否必然恒凸？}
+
+本文对 $N=2$ 给出正反两面的完整回答：
+\begin{itemize}[leftmargin=2em,itemsep=2pt,topsep=3pt]
+  \item \textbf{局部必凸（第~\ref{sec:weak} 节）：}任何满足常规零耦合正则分支条件的裸库仑两电子单态都必然满足 $W''_0[n]>0$。这排除了在正则 $N=2$ 体系中用弱耦合负曲率种子配合坐标缩放（吴健文献 S19 机制）构造全区间凹类的途径。
+  \item \textbf{全局可破缺（第~\ref{sec:hard}--\ref{sec:physical} 节）：}在有限耦合下，两电子依然可以在真实三维裸库仑体系中出现混合曲率——存在处处严格正的光滑物理基态密度 $n_*$ 实现 $C_{0,h}[n_*]<0<C_{0,2h}[n_*]$。结合吴健已有的 $N=2$ 凸例，这正式在最小物理闭壳层 $N=2$ 上实现了两种不同全局曲率类的共存。
+\end{itemize}
+
+\subsection{数学定义与纯态/系综等价性}
+
+全文采用原子单位，记双电子动能与裸库仑相互作用算符为
+\[
+ T=-\frac{1}{2}(\Delta_x+\Delta_y),\qquad w(x,y)=\frac{1}{|x-y|}\qquad (x,y\in\mathbb{R}^3).
+\]
+两电子自旋单态的空间波函数 $\Psi\in H^1(\mathbb{R}^6)$ 满足归一化 $\|\Psi\|_2=1$ 与交换对称性 $\Psi(x,y)=\Psi(y,x)$，其电子数密度为 $n_\Psi(x)=2\int_{\mathbb{R}^3}|\Psi(x,y)|^2\,dy$。对任意给定密度 $n\ge 0$（$\int_{\mathbb{R}^3}n=2$、$\sqrt{n}\in H^1(\mathbb{R}^3)$），定义 Levy--Lieb 泛函与绝热连接积分核~\cite{levy,lieb}
+\begin{equation}\label{eq:levy}
+ F_\lambda[n]=\inf_{n_\Psi=n}\langle\Psi,(T+\lambda w)\Psi\rangle,\qquad
+ W_\lambda[n]=\partial_\lambda F_\lambda[n]-E_{\mathrm{H}}[n],
+\end{equation}
+其中导数在存在处取值，Hartree 能量 $E_{\mathrm{H}}[n]=\tfrac{1}{2}\iint n(x)n(y)w(x,y)\,dx\,dy$ 与 $\lambda$ 无关。由于 $F_\lambda[n]$ 是一族关于 $\lambda$ 的仿射函数的下确界，它关于 $\lambda$ 必为凹函数，由此自动保证 $W_\lambda[n]$ 单调不增。为刻画曲率而不依赖可微性，对 $a\ge 0$、$s>0$ 且 $a+3s\le 1$ 定义三阶前向差分~\cite{wu}：
+\begin{equation}\label{eq:cell}
+ C_{a,s}[n]=F_{a+3s}[n]-3F_{a+2s}[n]+3F_{a+s}[n]-F_a[n].
+\end{equation}
+当 $F_\lambda[n]$ 在 $[a,a+3s]$ 上三次连续可微时，有精确积分恒等式 $C_{a,s}[n]=\int_{[0,s]^3} F'''_{a+t_1+t_2+t_3}[n]\,dt_1dt_2dt_3$。即使不预设可微性，只要同一密度 $n$ 存在一负一正两个三阶差分，即满足吴健的无导数混合类定义。
+
+\paragraph{为何对 $N=2$ 纯态搜索与系综搜索严格相等？}
+任取带自旋的归一化两电子系综 $\Gamma=\sum_j \omega_j|\Psi_j\rangle\langle\Psi_j|$（权重 $\omega_j>0,\ \sum_j\omega_j=1$）且总密度为 $n$。将所有组分与自旋通道的联合位置概率密度相加，得对称联合概率密度 $p(x,y)$，其边际为 $n/2$。取非负空间振幅 $\sqrt{p}$，则它构成合法的归一化单态空间波函数，保持完全相同的密度与库仑期望；而由点态 Hilbert 范数的弱梯度不等式（Cauchy--Schwarz），有 $\|\nabla\sqrt{p}\|_2^2\le \sum_j\omega_j\|\nabla\Psi_j\|_2^2$。因为纯单态本身也是特殊系综，两者下确界完全重合。下文记 von Weizs\"acker 动能下界为 $T_{\mathrm{W}}[n]=\tfrac{1}{2}\int_{\mathbb{R}^3}|\nabla\sqrt{n}|^2$，乘积态 $\sqrt{n/2}\otimes\sqrt{n/2}$ 在 $\lambda=0$ 处达到此值。
+
+\subsection{全文核心符号速查表}
+
+为方便审稿人逐行核验，表~\ref{tab:notation} 汇总了全文各节统一采用的记号（已消除所有跨节字母冲突）。
+
+\begin{table}[htbp]
+\centering
+\caption{全文主要数学记号与含义速查表}
+\label{tab:notation}
+\fontsize{10}{15}\selectfont
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{>{\centering\arraybackslash}p{2.6cm} >{\raggedright\arraybackslash}p{9.2cm} >{\centering\arraybackslash}p{2.4cm}}
+\toprule
+\textbf{记号} & \textbf{精确含义} & \textbf{主要出处} \\
+\midrule
+$F_\lambda[n],\ W_\lambda[n]$ & 固定密度 Levy--Lieb（= Lieb 系综）泛函与绝热连接积分核 & 第~\ref{sec:intro} 节 \\
+$C_{a,s}[n]$ & 起点 $a$、步长 $s$ 的三阶前向差分 $F_{a+3s}-3F_{a+2s}+3F_{a+s}-F_a$ & 式~\eqref{eq:cell} \\
+$T_{\mathrm{W}}[n]$ & von Weizs\"acker 动能下界 $\tfrac{1}{2}\int|\nabla\sqrt{n}|^2$ & 第~\ref{sec:intro} 节 \\
+$h,\ \mathcal{V}_1,\ \mathcal{V}$ & 单粒子薛定谔算符 $-\Delta/2+v_0$ 及单/双粒子形式域 & 第~\ref{sec:weak} 节 \\
+$C(x,y),\ S(x,y)$ & 居中库仑核 $w-j(x)-j(y)+J$ 与居中源 $\phi(x)C(x,y)\phi(y)$ & 式~\eqref{eq:weak-centered} \\
+$Q_t,\ Y,\ \xi$ & 激发空间热半群 $e^{-tA}Q$、响应算符 $Y=\int_0^\infty Q_t S Q_t\,dt$ 及其核 $\xi$ & 式~\eqref{eq:weak-resolvent} \\
+$X,\ I,\ d$ & 跨管参考库仑 $1/\sqrt{3}$、同管参考库仑 $1/2$ 及差值 $d=X-I>0$ & 第~\ref{sec:hard} 节 \\
+$n_A,n_B,\ \phi_J$ & 下/上哑铃单管密度（各积分 $1$）及平方根 $\phi_J=\sqrt{n_J}$ & 第~\ref{subsec:hard-gap} 节 \\
+$B(t),\ \sigma(t),\ \Pi(s)$ & 端峰鼓包函数、光滑阶跃函数与轴向平台函数 & 第~\ref{subsec:hard-gap} 节 \\
+$H_J,\ K,\ R$ & 单管辅助哈密顿量 $-\Delta/2+v$、加权 Poincar\'e 谱隙下界与轴向电阻 & 引理~\ref{lem:hard-gap} \\
+$\Psi_X,\ \Psi_I,\ g_J$ & 跨管乘积试探态、同管分离试探态与轴向奇函数 $\sin(\pi u/2)$ & 式~\eqref{eq:hard-trials} \\
+$m_\times,\ m_{\mathrm{in}},\ M_{\mathrm{loc}}$ & 跨管、同管及同端盒的逐点几何库仑下界 & 第~\ref{subsec:hard-lower} 节 \\
+$\mathcal{J}_M,\ v_M,\ n_M$ & 高斯核罚项泛函、光滑局域支持势及其 $\lambda=1$ 唯一基态密度 & 式~\eqref{eq:penalty-functional} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\input{sections_zh/weak}
+\input{sections_zh/hard}
+\input{sections_zh/endpoint}
+\input{sections_zh/models}
+\input{sections_zh/references}
+
+\end{document}

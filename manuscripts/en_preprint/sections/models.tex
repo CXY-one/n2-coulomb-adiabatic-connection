@@ -1,0 +1,43 @@
+\section{Numerical Scales and Model Comparisons}\label{sec:models}
+
+\subsection{Separation Kinetic Energy and Bridge Coulomb Estimates}\label{subsec:wide}
+
+Theorem~\ref{thm:hard} employs simple rational bounds tailored for direct algebraic certification. To verify the underlying scales independently on a less extreme geometry, we examine the same profile with $r=10^{-4}$ and $\varepsilon=10^{-11}$, bracketing the single-tube spectral gap $\Delta$ between the weighted Poincar\'e lower bound and the odd-trial Rayleigh quotient, integrating $\Delta T_{\mathrm{sep}}$ numerically, and computing the three-dimensional Coulomb integrals by quasi-Monte Carlo quadrature over end-box and bridge events (Table~\ref{tab:width}).
+
+\begin{table}[htbp]
+\centering
+\caption{Energy scales of the narrow crossed dumbbell ($r=10^{-4}$, $\varepsilon=10^{-11}$, atomic units). Coulomb integrals and $\Delta T_{\mathrm{sep}}$ are computed by numerical quadrature; $\Delta$ is bracketed by variational bounds.}
+\label{tab:width}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{7.8cm} >{\centering\arraybackslash}p{5.2cm}}
+\toprule
+\textbf{Quantity} & \textbf{Value (atomic units)} \\
+\midrule
+First single-tube spectral gap $\Delta$ & $[4.14116,\,4.14343]\times 10^{-8}$ \\
+Intra-tube separation kinetic excess $\Delta T_{\mathrm{sep}}$ & $5.11175\times 10^{-8}$ \\
+Ratio $\Delta T_{\mathrm{sep}}/\Delta$ (theoretical limit $\pi^2/8\approx 1.23370$) & $[1.23370,\,1.23438]$ \\
+Cross-tube direct Coulomb integral $D_X$ & $0.57735028$ \\
+Separated trial Coulomb expectation $V_{\mathrm{sep}}$ & $0.50000005$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+For this wider tube, bounding the bridge Coulomb error exploits the elongated aspect ratio. Fixing $x$, let $s$ be the longitudinal coordinate inside the tube and $x_s$ the axial projection of $x$. Within $|s-x_s|<r$, splitting the ball $|x-y|<r$ (kernel integral $2\pi r^2$) from the remaining slab (volume at most $8r^3$, kernel $\le 1/r$) with $\|n_b\|_\infty\le\varepsilon/r^3$ bounds their sum by $(2\pi+8)\varepsilon/r$. For $|s-x_s|\ge r$, integrating transversely first and using the axial line-density bound $\varepsilon/Z\le\varepsilon/r$ yields
+\begin{equation}\label{eq:wide-bridge}
+ \|w*n_b\|_\infty\le\frac{\varepsilon}{r}\Big(2\pi+8+2\log\!\big(1+2L/r\big)\Big)<3.5\times 10^{-6}.
+\end{equation}
+Hence $V_{\mathrm{sep}}-I\le (2-2r)^{-1}-I+4\|w*n_b\|_\infty<0.000066$. Using the tighter diameter lower bound $m_{\mathrm{in}}=[(2+4r)^2+8r^2]^{-1/2}$ with $\eta\le 2L\varepsilon/r$ gives $I-m_{\mathrm{in}}<0.00011$, $X-m_\times<0.00018$, and $D_X-X<0.00012$. At the five positive nodes, $\lambda/K<42$ and $K/\lambda<0.16$. Completing the square in $\sqrt{q}$ in~\eqref{eq:hard-block} bounds the kinetic lower-bound deficit relative to $K$ by $2\sqrt{\eta}+25K/[4\lambda(M_{\mathrm{loc}}-m_{\mathrm{in}})]<0.00126$, while $J_u/(2K)\le (1+2\sqrt{C_0/R})^2/(1-2r)<1.001$ ensures $\Delta T_{\mathrm{sep}}/K<1.001\,\pi^2/8<5/4$. Consequently, the normalized lower-envelope error is at most $\max(42\cdot 0.00018,\,0.00126+42\cdot 0.00011)\le 0.00756$, and the upper-envelope error is at most $42\max(0.00012,0.000066)=0.00504$. Since the zero node is exact, this wider profile also satisfies~\eqref{eq:hard-envelope}.
+
+\subsection{Lattice and Gaussian-Basis Comparisons}\label{subsec:comparisons}
+
+\begin{enumerate}[leftmargin=1.8em,itemsep=4pt,topsep=3pt]
+  \item \textbf{Four-site positive-definite $1/r$ lattice counterexample (end-to-end Lean~4 certified):} Partition four sites in $\mathbb{R}^3$ into two pairs with intra-pair and inter-pair hoppings $-1/4$ and $-1/1024$, and diagonal repulsion energies $9$, $3$, and $4$ for on-site, intra-pair off-site, and inter-pair pairs (eigenvalues $20,6,6,4\succ 0$; every off-site entry equals the exact reciprocal distance $1/|r_i-r_j|$). At uniform density $n_i=1/2$, rational upper and lower certificates at five couplings establish
+  \[
+   C_{1/8,1/8}\le -\frac{77}{1000},\qquad
+   C_{1/4,1/8}\ge +\frac{49}{1000},\qquad
+   [\lambda^3]F_\lambda=\frac{76087296}{66049}>0,
+  \]
+  illustrating positive weak-coupling curvature coexisting with finite-coupling mixed curvature.
+  \item \textbf{Ten-orbital bare-Coulomb FCI benchmark:} Placing $s,p_z$ Gaussian orbitals on four $D_{2d}$-symmetric wells separated by a midplane barrier and adding one same-exponent $s$ orbital at each intra-pair bond midpoint produces $53$ linearly independent density functions among $55$ symmetric orbital pairs. Holding the $\lambda=1$ basis ground-state density fixed pointwise across all $53$ components with exact bare Coulomb two-electron integrals yields $C_{1/4,1/8}/|t_I|\simeq -2.24662\times 10^{-6}$ and $C_{5/8,1/8}/|t_I|\simeq +3.02359\times 10^{-6}$ ($|t_I|=0.00399692\,\mathrm{Ha}$, double precision). Unlike a finite Gaussian basis, Theorems~\ref{thm:hard}--\ref{thm:physical} work directly in full $H^1(\mathbb{R}^6)$ with an $O(K)$ margin.
+  \item \textbf{Three-site affine construction and diagonal impossibility:} On three sites with orthonormal orbitals $c=|0\rangle$, $a=(|1\rangle-|2\rangle)/\sqrt{2}$, $b=(|1\rangle+|2\rangle)/\sqrt{2}$, kinetic operator $|a\rangle\langle a|$, and positive-semidefinite pair-hopping operator $V=I-|cc\rangle\langle aa|-|aa\rangle\langle cc|$, constrained search at density $(1,1/2,1/2)$ yields $F_\lambda=\lambda-\lambda^2/4$ and $W'_\lambda=-1/2$, $W''_\lambda=0$ across $[0,1]$ (end-to-end Lean~4 certified). Conversely, for connected nonpositive hopping, strictly positive site densities, and position-diagonal interactions, global real-analyticity and global Lipschitz continuity of $F_\lambda$ on $\mathbb{R}$ forbid any nonconstant affine interval.
+\end{enumerate}

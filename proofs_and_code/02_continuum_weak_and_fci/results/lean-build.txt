@@ -1,0 +1,14 @@
+ℹ [2242/2244] Replayed WuContinuum.Weak
+info: .\.\.\.\WuContinuum\Weak.lean:194:0: 'WuContinuum.Weak.source_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:195:0: 'WuContinuum.Weak.source_ground_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:196:0: 'WuContinuum.Weak.response_from_source' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:197:0: 'WuContinuum.Weak.centered_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:198:0: 'WuContinuum.Weak.centered_mul_density' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:199:0: 'WuContinuum.Weak.resolvent_entry' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:200:0: 'WuContinuum.Weak.centered_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:201:0: 'WuContinuum.Weak.cauchy_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:202:0: 'WuContinuum.Weak.schur_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:203:0: 'WuContinuum.Weak.response_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:204:0: 'WuContinuum.Weak.coefficient_trace' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuContinuum\Weak.lean:205:0: 'WuContinuum.Weak.weak_coefficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully.

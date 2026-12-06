@@ -1,0 +1,164 @@
+\section{Full-Space Energy Enclosure for Disjoint Crossed Dumbbells}\label{sec:hard}
+
+\begin{roadmap}[Proof Strategy (Geometry and 4 Estimates)]
+Place two thin dumbbells of length~$2$ in the parallel planes $x_3=-1/2$ (along $x_1$) and $x_3=+1/2$ (along $x_2$). Crucially, \textbf{cross-tube endpoints are separated by $\sqrt{3}\approx 1.732$, strictly closer than opposite ends of the same tube ($2$)}! Set $X=1/\sqrt{3}$, $I=1/2$, and $d=X-I>0$. At fixed density $n=n_A+n_B$:
+(i)~putting one electron in each tube ($\Psi_X$) achieves the minimal kinetic energy $T_{\mathrm{W}}[n]$ at Coulomb cost $\approx X\lambda$;
+(ii)~putting both electrons at opposite ends of the same tube ($\Psi_I$) lowers the Coulomb slope to $\approx I\lambda$ at a kinetic bridge cost $\Delta T_{\mathrm{sep}}\approx\tfrac{\pi^2}{8}K$ (about $1.234$ times the single-tube gap $K$).
+Because the two slopes switch near $\lambda\approx K/d$ (Figure~\ref{fig:dumbbell}), third differences around the crossing take opposite signs. We make this exact in full $H^1(\mathbb{R}^6)$ without basis truncation in four steps: (1)~weighted Poincar\'e gap $K$ (Lemma~\ref{lem:hard-gap}); (2)~zero-density-error trial states $\Psi_X,\Psi_I$; (3)~full-space block lower bound covering bridge and same-end leakage (Lemma~\ref{lem:hard-block}); and (4)~six-node rational margin $\pm 17K/100$ plus coordinate compression into $[0,1]$.
+\end{roadmap}
+
+\begin{theorem}[Opposite-sign differences for a compactly supported density]\label{thm:hard}
+There exist a density $n\in C_c^\infty(\mathbb{R}^3)$ with $\int_{\mathbb{R}^3} n=2$, an explicit single-dumbbell spectral-gap lower bound $K>0$, and a step size $h=K/(2d)$ such that both the pure-state singlet and ensemble constrained-search functionals satisfy
+\begin{equation}\label{eq:hard-signs}
+ C_{0,h}[n]\le -\frac{17}{100}K,\qquad C_{0,2h}[n]\ge +\frac{17}{100}K.
+\end{equation}
+Under coordinate compression $n_\gamma(x)=\gamma^3 n(\gamma x)$ with $\gamma=(6h)^{-1}$, the scaled density achieves the same strict signs on $[0,1]$ at step sizes $1/6$ and $1/3$.
+\end{theorem}
+
+\input{sections/geometry}
+
+\subsection{Explicit Profile, Ground-State Transformation, and Spectral Gap}\label{subsec:hard-gap}
+
+Set $r=10^{-8}$, $\varepsilon=r^3$, and $L=1+2r$. Define the smooth bump and step functions
+\[
+ B(t)=\exp\!\left(-\frac{t^2}{1-t^2}\right)\quad(|t|<1,\text{ zero otherwise}),\qquad
+ \sigma(t)=\frac{e^{-1/t}}{e^{-1/t}+e^{-1/(1-t)}}\quad(0<t<1),
+\]
+extending $\sigma$ smoothly by $0$ on $(-\infty,0]$ and $1$ on $[1,\infty)$. Introduce the smooth axial plateau $\Pi(s)=\sigma((L-|s|)/r)$ and the transverse and axial probability densities
+\[
+ \nu(v)=\frac{B(v/r)}{r I_B}\quad\Big(I_B:=\int_{-1}^1 B(t)\,dt\Big),\qquad
+ \mu(s)=Z^{-1}\Big\{B\!\left(\frac{s-1}{r}\right)+B\!\left(\frac{s+1}{r}\right)+\varepsilon\,\Pi(s)\Big\},
+\]
+with $Z$ normalized so that $\int_{\mathbb{R}}\mu=1$. Put $n_A(x)=\mu(x_1)\nu(x_2)\nu(x_3+1/2)$, define $n_B$ by rotating $n_A$ by $\pi/2$ around the $x_3$-axis and reflecting $x_3\mapsto -x_3$, and set $n=n_A+n_B$ and $\phi_J=\sqrt{n_J}$ ($J=A,B$). Each density and its square root vanish to infinite order at the boundary of its rectangular support. Let $E$ be the union of the two cubic end-boxes of half-width $r$ centered at the axial peaks $\pm 1$, and let $\eta$ be the single-tube mass outside $E$. Using $e^{-u}\ge 1-u$,
+\begin{equation}\label{eq:IB-bound}
+ I_B\ge\int_{-2/3}^{2/3}\left(1-\frac{t^2}{1-t^2}\right)dt=\frac{8}{3}-\log 5>1,
+\end{equation}
+which immediately yields $Z\ge 2rI_B>r$, $\eta\le 2L\varepsilon/Z\le 3r^2$, and $\|\nu\|_\infty\le 1/r$.
+
+On the positivity set of each tube $J$, define the auxiliary local potential $v=\Delta\phi_J/(2\phi_J)$ and Dirichlet operator $H_J=-\tfrac{1}{2}\Delta+v$. At normal distance $t\to 0^+$ from the rectangular boundary, $\log\phi_J$ has leading behavior $-c/t$ ($c>0$), so $\phi_J''/\phi_J$ has positive leading term $c^2/t^4\to+\infty$, while inside the positivity set every factor is smooth and positive. Thus $v$ is bounded below, $\int|v|n_J<\infty$, and integration by parts gives $\int v n=-T_{\mathrm{W}}[n]$ together with $\langle f,H_J f\rangle=\tfrac{1}{2}\int n_J|\nabla(f/\phi_J)|^2$ on interior $C_c^\infty$ functions. To extend this identity to the closed form domain $H^1_0\cap L^2(v_+)$, note that any $H^1$ function supported in the closed rectangle has zero boundary trace; taking cutoffs $\chi_\delta$ vanishing for $t\le\delta$ and equal to $1$ for $t\ge 2\delta$ ($|\nabla\chi_\delta|\le c/\delta$), the boundary Hardy inequality $f/t\in L^2$ gives
+\[
+ \|f\nabla\chi_\delta\|_2^2\le 4c^2\int_{t<2\delta}\frac{|f|^2}{t^2}\longrightarrow 0\qquad(\delta\downarrow 0).
+\]
+The remaining kinetic and $v_+$ terms converge by dominated convergence, and mollification on the interior compact support provides $C_c^\infty$ form-core approximation (likewise on the two-tube product domain).
+
+\begin{lemma}[Weighted Poincar\'e spectral gap]\label{lem:hard-gap}
+Set $R=\int_{-1}^1 \mu(s)^{-1}\,ds$, $C_0=(1+4r^2)/2$, and
+\begin{equation}\label{eq:hard-K}
+ K:=\big\{2(\sqrt{R}/2+\sqrt{C_0})^2\big\}^{-1}.
+\end{equation}
+With $P_J=|\phi_J\rangle\langle\phi_J|$, we have $H_J\ge K(1-P_J)$ in the quadratic-form sense.
+\end{lemma}
+
+\begin{proof}
+Compare a one-dimensional function $f$ to the two-value anchor $f_{\mathrm{anc}}(s)=f(\operatorname{sgn}s)$. Moving toward peak $+1$ on $[0,L]$ (and symmetrically on $[-L,0]$), $\mu$ is monotonically nondecreasing, so $\mu(s)\big|\int_s^1\mu^{-1}\big|\le |s-1|$. Weighted Cauchy--Schwarz and integrating $|s-1|$ over $[0,L]$ give
+\[
+ \|f-f_{\mathrm{anc}}\|_{L^2(\mu)}^2\le C_0\int\mu|f'|^2,\qquad
+ |f(1)-f(-1)|^2\le R\int\mu|f'|^2.
+\]
+Since each half-axis carries mass $1/2$, the standard deviation of $f_{\mathrm{anc}}$ is $|f(1)-f(-1)|/2$, whence $\operatorname{Var}_\mu(f)^{1/2}\le(\sqrt{R}/2+\sqrt{C_0})(\int\mu|f'|^2)^{1/2}$. Anchoring each transverse coordinate at $0$ gives variance constant at most $r^2/2$. By conditional variance decomposition for product measures, the three-dimensional variance constant is the maximum of the three one-dimensional constants, and the ground-state transformation finishes the proof.
+\end{proof}
+
+\subsection{Exact Fixed-Density Trial States}\label{subsec:hard-trials}
+
+\paragraph{Cross-tube trial $\Psi_X$}
+Set $\Psi_X=(\phi_A\otimes\phi_B+\phi_B\otimes\phi_A)/\sqrt{2}$ and $D_X=\iint n_A(x)n_B(y)w(x,y)\,dx\,dy$. Disjoint supports ensure exact density $n$ and total energy $T_{\mathrm{W}}[n]+\lambda D_X$.
+
+\paragraph{Intra-tube separated trial $\Psi_I$}
+Let $u$ be the smooth odd axial function equal to $\pm 1$ on and outside the end-boxes, with bridge derivative $u'=2\sigma_b/\int\sigma_b$ where $\sigma_b(s)=\sigma((1-r-|s|)/r)$ on $(-1+r,1-r)$ and $u'=0$ outside. Put $g_J(x)=\sin(\pi u(s)/2)$ ($s$ being the axial coordinate of tube $J$) and
+\begin{equation}\label{eq:hard-trials}
+ \psi_J(x,y)=\phi_J(x)\phi_J(y)\sqrt{1-g_J(x)g_J(y)},\qquad
+ \Psi_I=\frac{\psi_A+\psi_B}{\sqrt{2}}.
+\end{equation}
+Reflection symmetry gives $\int n_J g_J=0$, so $\psi_J$ has probability marginal $n_J$ and $\Psi_I$ has \textbf{exact pointwise density $n$}.
+
+To prove $\psi_J\in H^1_0$ and bound its kinetic excess $\Delta T_{\mathrm{sep}}$ above $T_{\mathrm{W}}[n]$, regularize the square root to $\sqrt{1-g_J(x)g_J(y)+\tau}$ ($\tau>0$). Writing $a=g_J(x)$ and $\tilde{b}=g_J(y)\in[-1,1]$, the gradient factor obeys the elementary nonsingularity bound
+\begin{equation}\label{eq:grad-nonsing}
+ \tilde{b}^2(1-a^2)\le 2(1-a\tilde{b})
+ \qquad\Longleftrightarrow\qquad (1-a\tilde{b})^2+(1-\tilde{b}^2)\ge 0.
+\end{equation}
+This bound is independent of $\tau$, so $\tau\downarrow 0$ yields the weak $H^1$ gradient (vanishing on the contact plateau $1-a\tilde{b}=0$). Pairing $y$ with its axial reflection replaces $\tilde{b}^2(1-a^2)/(1-a\tilde{b})$ by $\tilde{b}^2(1-a^2)/(1-a^2\tilde{b}^2)\le 1$, with equality when $|\tilde{b}|=1$ and $|a|<1$. Since $|y\in E|$ has probability $1-\eta$, setting $J_u=\int\mu|u'|^2$ yields
+\begin{equation}\label{eq:hard-cost}
+ (1-\eta)\frac{\pi^2 J_u}{16}\le \Delta T_{\mathrm{sep}}\le \frac{\pi^2 J_u}{16}.
+\end{equation}
+On the bridge, $\mu=\varepsilon/Z$ and $\sigma_b^2\le\sigma_b$ give $J_u\le 2\varepsilon/[Z(1-2r)]$, while $r/\varepsilon\le R\le 2Z/\varepsilon$. Combining~\eqref{eq:hard-K} with $\varepsilon=r^3$ and $\pi<22/7$ yields
+\begin{equation}\label{eq:hard-quarter}
+ \frac{\Delta T_{\mathrm{sep}}}{K}\le \frac{(22/7)^2}{8}\frac{(1+2r)^2}{1-2r}<\frac{5}{4}.
+\end{equation}
+The odd orbital $u\phi_J$ also bounds the true spectral gap above by $J_u/[2(1-\eta)]$, confirming that $K$ matches the true splitting up to a factor approaching~$1$.
+
+\subsection{Full-Space Lower Bound Covering Bridge and Double-Occupancy Leakage}\label{subsec:hard-lower}
+
+Any $\Psi\in H^1(\mathbb{R}^6)$ with $n_\Psi=n$ vanishes a.e.\ outside $(\operatorname{supp} n_A\cup\operatorname{supp} n_B)^2$, so smooth disjoint cutoffs decompose $\Psi$ orthogonally into $AA,AB,BA,BB$ blocks with additive kinetic and Coulomb energies (and likewise for ensembles). Adding $v(x)+v(y)$ globally and using $\int v n=-T_{\mathrm{W}}[n]$ expresses the energy excess above $T_{\mathrm{W}}[n]$ as a convex combination of $\langle H_1+H_2+\lambda w\rangle$ over the four blocks, \textbf{without constraining individual block marginals}.
+
+Cross-tube distances are at most $\sqrt{3}(1+3r)$, intra-tube distances at most $2(1+3r)$, and same-end-box distances at most $2\sqrt{3}\,r$. Define the pointwise geometric lower bounds
+\[
+ m_\times:=\frac{X}{1+3r},\qquad m_{\mathrm{in}}:=\frac{I}{1+3r},\qquad M_{\mathrm{loc}}:=\frac{1}{2\sqrt{3}\,r}.
+\]
+Thus every cross-tube block has energy at least $\lambda m_\times$. For intra-tube blocks we prove:
+
+\begin{lemma}[Full-space intra-tube lower bound]\label{lem:hard-block}
+For any normalized intra-tube state $\psi$ with same-end-box probability $q$, the shifted energy $e=\langle\psi,(H_1+H_2+\lambda w)\psi\rangle$ satisfies both
+\begin{align}
+ e&\ge \lambda\big[m_{\mathrm{in}}+(M_{\mathrm{loc}}-m_{\mathrm{in}})q\big],\notag\\
+ e&\ge \lambda\big[m_{\mathrm{in}}+(M_{\mathrm{loc}}-m_{\mathrm{in}})q\big]+K\big(1-2\sqrt{\eta}-5\sqrt{q}\big).\label{eq:hard-block}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+Let $P=P_J$ and let $P_c$ project onto $\phi_J\mathbf{1}_E/\sqrt{1-\eta}$, so $\|P-P_c\|=\sqrt{\eta}$. Let $Q_d$ be the same-end-box indicator projection and $Q_o=1-Q_d$. We verify the operator compression bound
+\begin{equation}\label{eq:proj-compress}
+ Q_o(P_{c,1}+P_{c,2})Q_o\le Q_o
+\end{equation}
+on the four orthogonal reducing subspaces of $\operatorname{ran} Q_o$:
+\begin{enumerate}[label=(\alph*),leftmargin=2em,itemsep=1pt,topsep=2pt]
+  \item opposite end-boxes ($E_+\times E_-$ and $E_-\times E_+$): each coordinate compression retains only one end-box diagonal block of $P_c$, of norm $1/2$, summing to $\le 1$;
+  \item $E\times E^c$: $P_{c,2}=0$ and $\|P_{c,1}\|\le 1$;
+  \item $E^c\times E$: symmetrically $P_{c,1}=0$ and $\|P_{c,2}\|\le 1$;
+  \item $E^c\times E^c$: both terms vanish.
+\end{enumerate}
+Writing $\psi=Q_o\psi+Q_d\psi$ ($\|Q_d\psi\|=\sqrt{q}$, $\|Q_o\psi\|=\sqrt{1-q}$) and using $\|P_{c,1}+P_{c,2}\|\le 2$ gives
+\[
+ \langle P_1+P_2\rangle\le (1-q)+4\sqrt{q(1-q)}+2q+2\sqrt{\eta}=1+q+4\sqrt{q(1-q)}+2\sqrt{\eta}\le 1+5\sqrt{q}+2\sqrt{\eta}.
+\]
+Applying Lemma~\ref{lem:hard-gap} ($H_1+H_2\ge K(2-P_1-P_2)$) and $w\ge m_{\mathrm{in}}+(M_{\mathrm{loc}}-m_{\mathrm{in}})Q_d$ proves~\eqref{eq:hard-block}.
+\end{proof}
+
+For $\lambda>0$, any intra-tube state with $e<\lambda D_X$ obeys $q\le (D_X-m_{\mathrm{in}})/(M_{\mathrm{loc}}-m_{\mathrm{in}})$. The bounds below give $0<D_X-m_{\mathrm{in}}<1$ and $M_{\mathrm{loc}}-m_{\mathrm{in}}\ge 1/(8r)$, so $q\le 8r$. With $p:=2\sqrt{\eta}+5\sqrt{8r}$, every intra-tube block satisfies $e\ge\min\{\lambda D_X,\lambda m_{\mathrm{in}}+(1-p)K\}$ (also valid at $\lambda=0$). Combining all four blocks with $m_\times\le D_X$ and the two exact trials $\Psi_X,\Psi_I$ (writing $V_{\mathrm{sep}}=\langle\Psi_I,w\Psi_I\rangle$) yields
+\begin{equation}\label{eq:hard-envelope-physical}
+ \min\big\{\lambda m_\times,\,\lambda m_{\mathrm{in}}+(1-p)K\big\}
+ \le F_\lambda[n]-T_{\mathrm{W}}[n]
+ \le \min\big\{\lambda D_X,\,\lambda V_{\mathrm{sep}}+\Delta T_{\mathrm{sep}}\big\}.
+\end{equation}
+
+\subsection{Bridge Error Budget, Difference Margins, and Coordinate Scaling}\label{subsec:hard-margins}
+
+\pstep{1}{Upper bounds on $D_X$ and $V_{\mathrm{sep}}$}
+When both particles in $\Psi_X$ lie in end-boxes, their distance is at least $\sqrt{3}(1-2r)$; the complementary event has probability at most $2\eta$, with cross-tube kernel at most $(1-2r)^{-1}<2$, giving $D_X\le X+3r+4\eta$. In $\Psi_I$, same-end-box probability vanishes identically and opposite-end-box distance is at least $2-2r$. Writing $n_b=n_A\mathbf{1}_{E^c}$ for the bridge density, we have $\|n_b\|_\infty\le\varepsilon/r^3$ and $\|n_b\|_1=\eta$; splitting the ball $|x-y|<r$ from its complement gives
+\[
+ \sup_{x\in\mathbb{R}^3}\int_{\mathbb{R}^3}\frac{n_b(y)}{|x-y|}\,dy
+ \le \frac{2\pi\varepsilon}{r}+\frac{\eta}{r}\le \frac{14\varepsilon}{r^2},
+\]
+and using $1-g_J(x)g_J(y)\le 2$ whenever at least one particle lies on the bridge yields $V_{\mathrm{sep}}\le I+2r+56\varepsilon/r^2$.
+
+\pstep{2}{Dimensionless six-node enclosure}
+Set $z=\lambda d/K$ and $G(z)=(F_\lambda[n]-T_{\mathrm{W}}[n]-\lambda I)/K$. On $0\le z\le 3$, $\lambda/K\le 3/d<42$. Substituting $m_\times\ge X-3r$, $m_{\mathrm{in}}\ge I-2r$, $p\le 4r+15\times 10^{-4}$, and~\eqref{eq:hard-quarter} into~\eqref{eq:hard-envelope-physical}, the lower-envelope deficit is at most $\max(126r,p+84r)\le 0.00150088$ and the upper-envelope excess is at most $42\max(3r+4\eta,2r+56\varepsilon/r^2)\le 0.00002436$, both well below $1/100$. Thus
+\begin{equation}\label{eq:hard-envelope}
+ \min(z,1)-\frac{1}{100}\le G(z)\le \min\!\left(z,\frac{5}{4}\right)+\frac{1}{100}
+ \qquad (0\le z\le 3).
+\end{equation}
+
+\pstep{3}{Opposite-sign third differences and physical compression}
+Evaluating the third difference with weights $(-1,3,-3,1)$ gives
+\begin{align*}
+ \text{short cell }(z=0,\tfrac{1}{2},1,\tfrac{3}{2}):\quad & C_G(0,\tfrac{1}{2})\le \tfrac{5}{4}-3(1)+3(\tfrac{1}{2})-0+\tfrac{8}{100}=-\frac{17}{100},\\
+ \text{long cell }(z=0,1,2,3):\quad & C_G(0,1)\ge 1-3(\tfrac{5}{4})+3(1)-0-\tfrac{8}{100}=+\frac{17}{100}.
+\end{align*}
+Since third differences annihilate the affine background $T_{\mathrm{W}}[n]+\lambda I$, restoring physical units establishes~\eqref{eq:hard-signs}.
+
+For $r=10^{-8},\ \varepsilon=r^3$, we have $Z=2rI_B+\varepsilon(2+3r)$ and $2(1-r)Z/\varepsilon\le R\le 2Z/\varepsilon$. With $I_B\simeq 1.20690032$, the unscaled physical magnitudes are
+\[
+ K\simeq 4.14\times 10^{-17}\,\mathrm{Ha},\qquad
+ h\simeq 2.68\times 10^{-16},\qquad
+ 6h\simeq 1.61\times 10^{-15},
+\]
+with guaranteed difference magnitude $17K/100\simeq 7.04\times 10^{-18}\,\mathrm{Ha}$. Applying coordinate compression $n_\gamma(x)=\gamma^3 n(\gamma x)$ with $\gamma=(6h)^{-1}\simeq 6.22\times 10^{14}$ uses $F_\lambda[n_\gamma]=\gamma^2 F_{\lambda/\gamma}[n]$ to move the two step sizes to $1/6$ and $1/3$ (endpoints $1/2$ and $1$) while multiplying both margins in~\eqref{eq:hard-signs} by $\gamma^2$. This completes the proof of Theorem~\ref{thm:hard}.

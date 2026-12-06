@@ -1,0 +1,229 @@
+% Compile with Tectonic or XeLaTeX. UTF-8 source.
+% Aesthetic follows academic-paper-format personal defaults:
+% SimSun 12pt body + Times New Roman Latin, 20pt line spacing,
+% Microsoft YaHei bold headings (16pt / 14pt / 12pt), strict three-line tables (1.5pt / 0.75pt),
+% centered bold table captions above & figure captions below, black-primary typography.
+\documentclass[12pt,a4paper]{article}
+
+\usepackage{xeCJK,fontspec}
+\setmainfont{Times New Roman}
+\setsansfont{Arial}
+\setCJKmainfont{SimSun}[AutoFakeBold=2.2,ItalicFont=KaiTi]
+\setCJKsansfont{Microsoft YaHei}[AutoFakeBold=1.8]
+
+\usepackage{amsmath,amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{placeins}
+\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=black,urlcolor=accent]{hyperref}
+
+\geometry{left=25mm,right=25mm,top=25mm,bottom=24mm,headheight=14pt,headsep=6mm,footskip=11mm}
+
+\definecolor{accent}{HTML}{145365}
+\definecolor{ochre}{HTML}{9A5B25}
+\definecolor{rulegray}{HTML}{555555}
+
+\hypersetup{
+  pdftitle={两电子库仑体系绝热连接曲率证明简要说明},
+  pdfsubject={面向同行与非专业读者的五分钟导读},
+  pdfauthor={}
+}
+
+% Heading hierarchy matching academic-paper-format (16pt / 14pt / 12pt bold sans, black)
+\titleformat{\section}{\sffamily\bfseries\fontsize{16}{22}\selectfont\color{black}}{\thesection、}{0pt}{}
+\titlespacing*{\section}{0pt}{14pt plus 2pt minus 1pt}{6pt plus 1pt}
+\titleformat{\subsection}{\sffamily\bfseries\fontsize{14}{20}\selectfont\color{black}}{\thesubsection\enspace}{0pt}{}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{4pt plus 1pt}
+\titleformat{\subsubsection}{\sffamily\bfseries\fontsize{12}{20}\selectfont\color{black}}{\thesubsubsection\enspace}{0pt}{}
+\titlespacing*{\subsubsection}{0pt}{8pt plus 1pt minus 1pt}{3pt plus 1pt}
+
+% Captions: 10.5pt (五号), centered, bold; table above, figure below
+\renewcommand{\figurename}{图}
+\renewcommand{\tablename}{表}
+\DeclareCaptionFont{wuhao}{\fontsize{10.5}{15}\selectfont\bfseries}
+\captionsetup{font=wuhao,labelfont=wuhao,justification=centering,singlelinecheck=true}
+\captionsetup[table]{position=top,skip=6pt}
+\captionsetup[figure]{position=bottom,skip=6pt}
+
+% Three-line tables: 1.5pt outer rules, 0.75pt header rule, no vertical rules, no shading
+\setlength{\heavyrulewidth}{1.5pt}
+\setlength{\lightrulewidth}{0.75pt}
+\setlength{\aboverulesep}{3.5pt}
+\setlength{\belowrulesep}{3.5pt}
+
+% Running headers
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\fontsize{9.5}{12}\selectfont\color{rulegray} 两电子库仑体系绝热连接曲率证明——简要说明}
+\fancyhead[R]{\fontsize{9.5}{12}\selectfont\color{rulegray} 2026 年 11 月}
+\fancyfoot[C]{\fontsize{10}{12}\selectfont\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+\fancypagestyle{first}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\fontsize{10}{12}\selectfont\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+% Body: 12pt with fixed 20pt baseline spacing (matching academic-paper-format)
+\renewcommand{\normalsize}{\fontsize{12}{20}\selectfont}
+\setlength{\parindent}{2em}
+\setlength{\parskip}{0pt}
+\raggedbottom
+\setlength{\emergencystretch}{1.6em}
+
+\begin{document}
+\thispagestyle{first}
+\normalsize
+
+\begin{center}
+  {\sffamily\bfseries\fontsize{18}{26}\selectfont 两电子库仑体系绝热连接曲率证明简要说明\par}
+  \vspace{4pt}
+  {\fontsize{12}{18}\selectfont 起步必凸，全程未必凸：终结最小闭壳层（$N=2$）曲率悬念\par}
+  \vspace{6pt}
+  {\fontsize{10.5}{15}\selectfont\color{rulegray} 配套英文预印本导读 \quad $\cdot$ \quad 2026 年 11 月 27 日\par}
+\end{center}
+
+\vspace{4pt}
+\noindent\rule{\linewidth}{1.2pt}
+\vspace{4pt}
+
+\noindent{\sffamily\bfseries 一句话看懂这份成果：}在密度泛函理论（DFT）中，科学家长期关心“固定电子密度、逐渐打开电子间排斥力时，相互作用曲线（绝热连接曲线 $W_\lambda$）是否永远向下凸”。2026 年 9 月的预印本在 6 电子和 8 电子体系中打破了普适凸性，但最简单的\textbf{两电子（$N=2$）}体系是否必然恒凸仍是悬念。本工作对普通三维空间中的真实 $1/r$ 裸库仑两电子体系给出完整解答：\textbf{（1）刚起步打开排斥力时，曲率必然严格为正（$W''_0>0$，绝不可能从起点就变凹）；（2）但拧到有限排斥强度时，存在真实光滑外势的物理基态密度，使曲线出现先凹后凸的混合曲率（$C_{0,h}<0<C_{0,2h}$）。}这将三维裸库仑体系打破凸性的最小电子数一路压低到物理极限 $N=2$。
+
+\vspace{2pt}
+\noindent\rule{\linewidth}{0.5pt}
+
+\section{研究背景：我们在回答什么问题？}
+
+密度泛函理论（DFT）是当今计算化学与材料科学应用最广泛的量子力学方法，其核心难点在于精确估算电子之间因带同种电荷互相排斥、互相躲避而产生的交换关联能。为了研究这一能量，理论家引入了一个巧妙的“旋钮”思路——\textbf{固定密度绝热连接}：给电子间排斥强度乘上一个系数 $\lambda\in[0,1]$，从 $\lambda=0$（完全关闭排斥）平滑拧到 $\lambda=1$（真实物理排斥），同时微调外势场，使空间每一点的电子密度 $n(\mathbf{r})$ 始终保持不变。
+
+随着旋钮 $\lambda$ 增大，电子躲避越来越充分，相互作用积分核 $W_\lambda[n]$ 单调下降（$W'_\lambda\le 0$，这是变分原理保证的铁律）。过去几十年里，几乎所有真实原子、分子和简单模型画出来的 $W_\lambda$ 都是\textbf{下凸的滑梯形状（$W''_\lambda\ge 0$）}——即“排斥越强，电子躲避的边际收益递减”。这一经验规律被广泛用于构造交换关联能插值公式，但“它是不是一条放之四海而皆准的严格数学定律”，长期没有定论（见 Crisostomo 等人 2023 年综述中的核心开放问题）。
+
+2026 年 9 月，吴健在 ChemRxiv 预印本中首次在普通三维裸库仑体系中证伪了普适凸性，并用不依赖可微性的三阶前向差分
+\[
+ C_{a,s}[n]=F_{a+3s}[n]-3F_{a+2s}[n]+3F_{a+s}[n]-F_a[n]
+\]
+把曲线分为全区间凸、全区间凹、混合、仿射四类，分别在 $N=2$、$N=6$ 和 $N=8$ 电子体系中实现了凸、凹、混合三类，同时留下了两个尖锐的开放问题：\textbf{在最小的相互作用闭壳层 $N=2$（两个电子）中，裸库仑体系能否打破全局凸性？同一粒子数下能否同时实现多种曲率类型？}
+
+\section{核心成果：两条正反呼应的严格定理}
+
+本工作针对普通三维空间 $\mathbb{R}^3$ 中带真实裸库仑排斥 $1/|x-y|$ 的两电子自旋单态，证明了两条互补的主定理（同时适用于纯态 Levy--Lieb 与系综 Lieb 约束搜索）：
+
+\subsection{定理一：正则弱耦合端点必然严格凸（$W''_0[n] > 0$）}
+
+\textbf{结论：}只要非相互作用单粒子哈密顿量具有简单孤立基态 $\phi>0$，且在 $\lambda=0$ 附近存在常规 $C^2$ 固定密度正则分支，那么无论外势场多复杂，零耦合端点的曲率必然满足
+\[
+ W''_0[n]=F'''_0[n]=6\int_{\mathbb{R}^3}\frac{4\pi}{|k|^2}\,\big\|Y^{1/2}M_{b_k}Y^{1/2}\big\|_{\mathfrak{S}_2}^2\,\frac{dk}{(2\pi)^3} > 0.
+\]
+
+\textbf{直觉解释：}两电子闭壳层的零耦合参考态是一个乘积态 $\phi\otimes\phi$。强行固定电子密度会彻底消去所有单激发响应，迫使一阶响应完全落在双激发空间内。借助激发空间的热半群与裸库仑在傅里叶空间的全频谱正性（$4\pi/|k|^2>0$），可以证明响应算符 $Y$ 严格正定；若任一波矢贡献为零，将导致三维空间中某个非零乘法算符的秩不超过 $2$，这在无原子的连续空间中绝对不可能。由此推出曲率\textbf{严格大于零}。
+
+\textbf{直接意义：}彻底排除了在正则 $N=2$ 裸库仑体系中依靠“弱耦合负种子 + 坐标缩放”（吴健预印本 S19 机制）构造全区间凹类的可能——两电子体系起步永远是凸的。
+
+\subsection{定理二与定理三：有限耦合下存在物理混合曲率（$C_{0,h}<0<C_{0,2h}$）}
+
+\textbf{结论：}尽管起步必凸，全耦合区间的全局凸性在 $N=2$ 中仍然不成立。我们严格证明：在普通三维空间中，\textbf{存在}一个光滑实局域束缚势 $v$，使真实物理耦合（$\lambda=1$）下的两电子自旋单态基态密度 $n_*$ 属于 $C^\infty(\mathbb{R}^3)$ 且\textbf{处处严格大于零}，而对这同一个密度 $n_*$，存在 $h>0$（$6h\le 1$）满足
+\[
+ C_{0,h}[n_*] < 0 < C_{0,2h}[n_*].
+\]
+结合吴健已有的 $N=2$ 凸例，这正式在最小物理粒子数 $N=2$ 上同时实现了全局凸类与混合类。
+
+\textbf{两步核心构造（见图~\ref{fig:explainer}）：}
+\begin{enumerate}
+  \item \textbf{第一步（不相交双哑铃全空间能量夹逼）：}在 $x_3=-1/2$ 与 $x_3=+1/2$ 两个平行平面上，将两根长度为 $2$ 的细哑铃十字正交摆放（见图~\ref{fig:explainer}(a)）。奇妙的是，\textbf{不同哑铃两端相距仅 $\sqrt{3}\approx 1.732$，反倒比同一哑铃两端的距离 $2$ 更近！}在同一电子密度下，两个电子有两种竞争方案：
+  \begin{itemize}
+    \item \emph{跨管排布}（一电子在 $A$ 管、一电子在 $B$ 管）：动能达到全局最低，库仑排斥约 $1/\sqrt{3}\approx 0.577$；
+    \item \emph{同管两端分离}（两电子同居一管的两端，用显式波函数 $\sqrt{1-g(x)g(y)}$ 逐点精确保持密度完全不变）：库仑排斥降至 $1/2=0.500$，但需支付跨过细桥的额外动能（约单管谱隙 $K$ 的 $\pi^2/8\approx 1.234$ 倍）。
+  \end{itemize}
+  耦合 $\lambda$ 较小时跨管胜出，跨过竞争点后同管分离胜出。能量曲线在交界处折弯（见图~\ref{fig:explainer}(b)），用加权 Poincar\'e 谱隙与端盒投影控制全部同端双占和桥区构型后，直接推出短格差分 $\le -0.17K$、长格差分 $\ge +0.17K$，再经一次坐标缩放即可将两格同时放进 $[0,1]$。
+  \item \textbf{第二步（高斯核罚势传递到真实物理光滑密度）：}为了把两块断开的哑铃变成真实物理外势下处处严格正的光滑基态密度，引入带高斯核密度罚项的凸变分泛函 $\mathcal{J}_M(\Gamma)$。其极小条件自动导出光滑局域势 $v_M$ 与唯一严格正的 $C^\infty$ 基态密度 $n_M$；由能量饱和推出 $\sqrt{n_M}\to\sqrt{n}$ 在 $H^1(\mathbb{R}^3)$ 强收敛，从而把第一步的两套精确同密度试探上界与下半连续下界完整传递给 $n_M$。由于原余量严格非零，对充分大的有限 $M$，两个异号差分全部保留。
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\begin{scope}[shift={(0,0)}]
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{10.5}{14}\selectfont] at (-0.30,3.28) {(a)\enspace 十字交叉双哑铃几何};
+  \draw[line width=5.2pt,color=accent!42,line cap=round] (0.15,1.32)--(5.05,0.52);
+  \draw[line width=5.2pt,color=ochre!50,line cap=round] (1.58,1.56)--(3.62,2.30);
+  \draw[densely dashed,color=rulegray,line width=0.75pt] (5.05,0.52)--(3.62,2.30);
+  \foreach \x/\y in {0.15/1.32,5.05/0.52}{\fill[accent] (\x,\y) circle (3.3pt);}
+  \foreach \x/\y in {1.58/1.56,3.62/2.30}{\fill[ochre] (\x,\y) circle (3.3pt);}
+  \node[below=2pt] at (0.15,1.32) {$A_-$};
+  \node[below=2pt] at (5.05,0.52) {$A_+$};
+  \node[above left=1pt] at (1.58,1.56) {$B_-$};
+  \node[above right=1pt] at (3.62,2.30) {$B_+$};
+  \node[fill=white,inner sep=1.2pt,font=\footnotesize] at (2.52,0.94) {同管 $2$};
+  \node[fill=white,inner sep=1.2pt,font=\footnotesize] at (4.42,1.43) {跨管 $\sqrt{3}$};
+  \node[anchor=west,font=\footnotesize,color=accent!90!black] at (0.15,0.20) {下管 $A$（$x_3=-\tfrac{1}{2}$）};
+  \node[anchor=west,font=\footnotesize,color=ochre!90!black] at (0.20,2.45) {上管 $B$（$x_3=+\tfrac{1}{2}$）};
+\end{scope}
+\begin{scope}[shift={(7.35,0)}]
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{10.5}{14}\selectfont] at (-0.65,3.28) {(b)\enspace 归一化能量夹逼带 $G(z)$};
+  \begin{scope}[x=1.58cm,y=1.38cm,shift={(0,0.32)}]
+    \fill[accent!13] (0,-0.01)--(1,0.99)--(3,0.99)--(3,1.26)--(1.25,1.26)--(0,0.01)--cycle;
+    \draw[accent,very thick] (0,-0.01)--(1,0.99)--(3,0.99);
+    \draw[ochre,thick,dashed] (0,0.01)--(1.25,1.26)--(3,1.26);
+    \draw[-{Stealth[length=5pt]},line width=0.65pt] (0,-0.09)--(3.28,-0.09) node[right,font=\small] {$z$};
+    \draw[-{Stealth[length=5pt]},line width=0.65pt] (0,-0.09)--(0,1.62) node[left,font=\small] {$G$};
+    \foreach \x/\t in {0/0,0.5/{\frac{1}{2}},1/1,1.5/{\frac{3}{2}},2/2,3/3}{%
+      \draw (\x,-0.09)--(\x,-0.145);
+      \node[below=1pt,font=\footnotesize] at (\x,-0.145) {$\t$};
+    }
+    \draw (0,0.99)--(-0.045,0.99) node[left,font=\footnotesize] {$0.99$};
+    \draw (0,1.26)--(-0.045,1.26) node[left,font=\footnotesize] {$1.26$};
+    \node[anchor=west,font=\scriptsize,color=ochre!90!black] at (1.35,1.48) {上界 $\min(z,\tfrac{5}{4})+0.01$};
+    \node[anchor=west,font=\scriptsize,color=accent!90!black] at (1.46,0.77) {下界 $\min(z,1)-0.01$};
+  \end{scope}
+\end{scope}
+\end{tikzpicture}
+\caption{双哑铃核心机制示意。（a）两根正交哑铃使跨管距离 $\sqrt{3}$ 小于同管长度 $2$；（b）归一化能量 $G(z)$ 被严格夹在阴影带内，短格差分必 $\le -0.17$（凹），长格差分必 $\ge +0.17$（凸）。}
+\label{fig:explainer}
+\end{figure}
+
+\section{证明范围、形式化边界与模型对照}
+
+为了避免夸大结论或混淆机器验证范围，表~\ref{tab:scope} 逐项列明了本工作各部分的证明状态、Lean~4 形式化覆盖边界以及尚未断言的边缘问题。所有三个配套 Lean~4.19.0 工程均已通过严格构建（\texttt{lake --wfail build}，零 warning、零 \texttt{sorry}，全部公理检查仅含标准公理）。
+
+\newpage
+\begin{center}
+\captionof{table}{本工作各项结论的证明形式、Lean~4 核验范围与结论边界一览}
+\label{tab:scope}
+\fontsize{10.5}{16}\selectfont
+\setlength{\tabcolsep}{5pt}
+\begin{tabular}{>{\centering\arraybackslash}p{2.9cm} >{\centering\arraybackslash}p{4.0cm} >{\centering\arraybackslash}p{4.1cm} >{\centering\arraybackslash}p{3.0cm}}
+\toprule
+\textbf{研究内容} & \textbf{已证明核心结论} & \textbf{Lean~4 核验范围} & \textbf{明确边界} \\
+\midrule
+弱耦合端点\newline（定理一） & 三维裸库仑正则分支\newline$W''_0[n] > 0$ & 有限维矩阵核心 $a_3 \ge 0$\newline（12 项公理报告） & 连续域、热半群与严格号为书面证明 \\
+\addlinespace[5pt]
+双哑铃全空间\newline（定理二） & 紧支撑密度 $C_{0,h}\le -0.17K$、$C_{0,2h}\ge +0.17K$ & 梯度无奇点界、双占罚项、6 点包络推异号与缩放（16 项） & Sobolev 分块、谱隙与三维库仑界为书面证明 \\
+\addlinespace[5pt]
+物理光滑端点\newline（定理三） & 存在严格正 $C^\infty$ 物理基态 $n_*$ 实现 $C_{0,h}<0<C_{0,2h}$ & 无（100\% 解析书面证明） & 存在性定理，未给出显式最小墙高 $M$ \\
+\addlinespace[5pt]
+有限格点对照\newline（四格点/三格点） & 四格点 $1/r$ 混合反例；三格点对跃迁精确仿射 $W'_\lambda=-1/2$ & 从完整复单态约束搜索出发，100\% 端到端认证（11 项） & 位置对角仿射不可能性为书面证明；10 轨道 FCI 为双精度数值 \\
+\bottomrule
+\end{tabular}
+\end{center}
+\vspace{6pt}
+
+\section{这项工作有什么学术意义？}
+
+\begin{enumerate}
+  \item \textbf{把三维裸库仑曲率破缺的粒子数门槛打到绝对底线：}单电子体系没有电子间排斥，$N=2$ 是物理上可能存在的最小相互作用体系。本工作证明不需要多体费米海，仅靠两个电子的空间配置竞争就足以打破绝热连接的全局凸性。
+  \item \textbf{划清“弱耦合普适性”与“有限耦合破缺”的本质界线：}两电子体系在 $\lambda=0$ 处拥有普适的严格凸保护（$W''_0>0$），解释了为什么过去大量弱耦合微扰与常见原子分子计算从未发现 $N=2$ 反例，同时也说明任何试图在全耦合区间强制假设 $W''_\lambda\ge 0$ 的泛函插值方案，在数学上都会排除真实存在的两电子物理密度。
+  \item \textbf{可公开复核的研究范式：}全套工作经过多模型独立逐行复核与修订，配套开放英文预印本、Python 数值与解析核验脚本以及三组零 \texttt{sorry} 的 Lean~4 工程，方便领域同行直接复现与独立审读。
+\end{enumerate}
+
+\vspace{6pt}
+\noindent\rule{\linewidth}{0.5pt}
+\vspace{2pt}
+\noindent{\fontsize{10}{15}\selectfont\color{rulegray} 注：本说明为研究手稿的非技术导读，完整数学假设、严谨证明及参考文献请以英文预印本 \textit{Curvature of the Density-Fixed Adiabatic Connection for Two-Electron Coulomb Systems} 为准。}
+
+\end{document}

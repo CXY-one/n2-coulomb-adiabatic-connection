@@ -1,0 +1,123 @@
+\section{定理一：正则弱耦合端点的严格正性（$W''_0>0$）}\label{sec:weak}
+
+\begin{roadmap}[本节证明路线图（4 步）]
+为什么两电子体系在刚刚打开库仑排斥（$\lambda=0$）时永远是严格凸的？核心链条只有四步：
+\textbf{步骤 1}：用固定密度条件证明一阶势导数恰好抵消 Hartree 势（$\dot{v}_0=-j+\text{常数}$），从而所有单激发通道严格归零，三阶导数化简为 $F'''_0[n]/6=\iint C(x,y)|\xi(x,y)|^2\,dx\,dy$；
+\textbf{步骤 2}：利用三维库仑核的傅里叶正性（$4\pi/|k|^2>0$），证明居中源算符 $S$ 在基态正交补 $QL^2$ 上严格正定；
+\textbf{步骤 3}：用激发空间热半群把双激发逆展开为 $Y=\int_0^\infty Q_t S Q_t\,dt$，证明响应算符 $Y\ge 0$ 且 $\overline{\operatorname{ran}Y^{1/2}}=QL^2$；
+\textbf{步骤 4}：先用高斯乘子 $e^{-\eta|k|^2}$ 正则化库仑奇点再取 $\eta\downarrow 0$ 极限，将曲率写成非负 Hilbert--Schmidt 范数平方对波矢 $k$ 的积分；若某 $k\ne 0$ 处被积函数为零，将推出非零乘法算符秩不超过 $2$，与连续空间无原子性矛盾，故严格大于零。
+\end{roadmap}
+
+\begin{theorem}[三维裸库仑的弱耦合端点严格凸性]\label{thm:weak}
+设 $h=-\tfrac{1}{2}\Delta+v_0$ 是标准实薛定谔二次型实现的自伴算符，其中 $v_{0,+}\in L^1_{\mathrm{loc}}(\mathbb{R}^3)$，负部 $v_{0,-}$ 相对于 $-\tfrac{1}{2}\Delta$ 具有严格小于 $1$ 的相对形式界。单粒子与双粒子形式域分别记为
+\[
+ \mathcal{V}_1=H^1(\mathbb{R}^3)\cap L^2(v_{0,+}\,dx),\qquad
+ \mathcal{V}=H^1(\mathbb{R}^6)\cap L^2\!\big((v_{0,+}(x)+v_{0,+}(y))\,dx\,dy\big),
+\]
+均配备各自的形式范数。设 $h$ 具有简单、孤立的归一化基态 $\phi>0$ 几乎处处，令 $n=2\phi^2$。假定在 $\lambda=0$ 附近存在满足如下正则条件的固定密度分支：
+\begin{enumerate}[label=(\roman*),leftmargin=2.2em,itemsep=1pt,topsep=2pt]
+  \item 局域势 $v_\lambda$ 及其一、二阶导数均为实乘法形式，映射 $\lambda\mapsto v_\lambda$ 在有界算符空间 $\mathcal{B}(\mathcal{V}_1,\mathcal{V}_1^*)$ 中为 $C^2$；
+  \item $H_\lambda=T+\lambda w+v_\lambda(x)+v_\lambda(y)$ 的闭形式共用同一形式域 $\mathcal{V}$；
+  \item $H_\lambda$ 的简单孤立实归一化基态 $\Psi_\lambda$ 构成进入 $\mathcal{V}$ 的 $C^2$ 映射，且处处保持密度 $n_{\Psi_\lambda}=n$。
+\end{enumerate}
+则对裸库仑核 $w(x,y)=|x-y|^{-1}$，必有
+\[
+ W''_0[n]=F'''_0[n]>0.
+\]
+若分支仅在零点右侧 $\lambda\ge 0$ 定义，上述导数取右导数。
+\end{theorem}
+
+\begin{proof}
+首先确认分支能量确实等于完整约束搜索值：对任意满足 $n_u=n$ 的 $H^1(\mathbb{R}^6)$ 单态 $u$，均有 $\int [v_{0,+}(x)+v_{0,+}(y)]|u|^2=\int v_{0,+}n<\infty$，故 $u\in\mathcal{V}$ 且外势期望恒为 $\int v_\lambda n=2\langle\phi,v_\lambda\phi\rangle$。由变分原理，记 $E_\lambda$ 为 $H_\lambda$ 的基态能量，则 $F_\lambda[n]\ge E_\lambda-\int v_\lambda n$；而 $\Psi_\lambda$ 满足密度约束并达到等号，因此 $F_\lambda[n]=E_\lambda-\int v_\lambda n$。
+
+记 $e_0=\inf\sigma(h)$、$A=h-e_0\ge 0$、$P=|\phi\rangle\langle\phi|$、$Q=1-P$。由于基态简单孤立，存在谱隙 $\gamma_0>0$ 使 $A|_{QL^2}\ge \gamma_0 I$。双粒子无相互作用偏移算符 $L=A\otimes I+I\otimes A$ 的零空间由 $\Phi=\phi\otimes\phi$ 张成。令 $\rho=\phi^2$，定义 Hartree 势、自能、居中库仑核及居中源：
+\begin{align}
+ j(x)&=\int_{\mathbb{R}^3} w(x,y)\rho(y)\,dy,\qquad J=\int_{\mathbb{R}^3} j(x)\rho(x)\,dx,\notag\\
+ C(x,y)&=w(x,y)-j(x)-j(y)+J,\qquad S(x,y)=\phi(x)C(x,y)\phi(y).\label{eq:weak-centered}
+\end{align}
+由三维平移 Hardy 不等式，$\sup_x\int w(x,y)^2\rho(y)\,dy\le 4\|\nabla\phi\|_2^2<\infty$，故 $j\in L^\infty(\mathbb{R}^3)$ 且 $S\in L^2(\mathbb{R}^6)$；同时在 $\mathcal{V}$ 上有 $\int w|u|^2\le 2\|\nabla_x u\|_2\|u\|_2$。直接积分可见 $\int C(x,y)\rho(y)\,dy=0$，结合对称性知 $S\in\operatorname{ran}(Q\otimes Q)$。
+
+\pstep{1}{固定密度消去单激发与二阶势导数，导出三阶响应公式}
+用点号表示 $\lambda=0$ 处的导数。因 $n_{\Psi_\lambda}\equiv n$ 且 $\Psi_0=\phi\otimes\phi$，对密度求一阶导并利用 $\phi>0$ 几乎处处得
+\[
+ 0=\dot{n}(x)=4\phi(x)\int_{\mathbb{R}^3}\dot{\Psi}(x,y)\phi(y)\,dy
+ \quad\Longrightarrow\quad \dot{\Psi}\in\operatorname{ran}(Q\otimes Q).
+\]
+对本征方程 $H_\lambda\Psi_\lambda=E_\lambda\Psi_\lambda$ 在 $\lambda=0$ 求一阶导，得到
+\begin{equation}\label{eq:weak-first-order}
+ L\dot{\Psi}+\big(G-E'_0\big)\Phi=0,\qquad
+ G(x,y):=w(x,y)+\dot{v}_0(x)+\dot{v}_0(y),\quad E'_0=\langle\Phi,G\Phi\rangle.
+\end{equation}
+任取 $u\in Q\mathcal{V}_1$，用对称单激发态 $u\otimes\phi+\phi\otimes u$ 与式~\eqref{eq:weak-first-order} 作配对。由于 $L\dot{\Psi}\in\operatorname{ran}(Q\otimes Q)$ 与单激发正交，且 $\langle u\otimes\phi,\Phi\rangle=0$，立得 $\langle u,(\dot{v}_0+j)\phi\rangle=0$。对任意 $u=Pu+Qu\in\mathcal{V}_1$，由此推出 $(\dot{v}_0+j)\phi=c\phi$ 在 $\mathcal{V}_1^*$ 中成立（$c$ 为常数）。因 $C_c^\infty(\mathbb{R}^3)\subset\mathcal{V}_1$ 且 $\dot{v}_0$ 为乘法形式，紧支撑测试函数表明该式几乎处处成立；再由 $\phi>0$ 得 $\dot{v}_0=-j+c$ 几乎处处。
+
+于是居中后的微扰算符恰好就是 $G-E'_0=C$，式~\eqref{eq:weak-first-order} 化为
+\[
+ \dot{\Psi}=-\xi,\qquad \xi:=L^{-1}S\in D(L)\subset(Q\otimes Q)\mathcal{V},
+\]
+其中 $L^{-1}$ 在 $\Phi^\perp$ 上取值，谱隙与 $S\in L^2$ 保证 $\xi\in D(L)$。
+
+接下来求三阶导数。由 Hellmann--Feynman 公式与固定密度，$F'_\lambda[n]=\langle\Psi_\lambda,w\Psi_\lambda\rangle$；因为 $\langle\Psi_\lambda,(\dot{v}_0(x)+\dot{v}_0(y))\Psi_\lambda\rangle=\int\dot{v}_0 n$ 为常数，二次求导时可直接将 $w$ 替换为 $G$，得到
+\[
+ F'''_0[n]=2\langle\ddot{\Psi},G\Phi\rangle+2\langle\dot{\Psi},G\dot{\Psi}\rangle
+ =2\langle\ddot{\Psi},L\xi\rangle+2E'_0\langle\ddot{\Psi},\Phi\rangle+2\langle\xi,G\xi\rangle.
+\]
+对本征方程求二阶导并代入 $\dot{\Psi}=-\xi$ 与 $G-E'_0=C$，得
+\[
+ L\ddot{\Psi}=2C\xi-\big(\ddot{v}_0(x)+\ddot{v}_0(y)-E''_0\big)\Phi.
+\]
+此处需要证明二阶势项 $[\ddot{v}_0(x)+\ddot{v}_0(y)]\Phi$ 与 $\xi$ 的配对严格为零：任取 $u,v\in Q\mathcal{V}_1$，与 $u\otimes v$ 配对时每一项都必含因子 $\langle u,\phi\rangle=0$ 或 $\langle v,\phi\rangle=0$；由于代数张量积 $\mathcal{V}_1\odot\mathcal{V}_1$ 是 $L$ 的形式核且 $Q$ 与 $A$ 交换，$(Q\mathcal{V}_1)\odot(Q\mathcal{V}_1)$ 在 $(Q\otimes Q)\mathcal{V}$ 中形式稠密，结合乘法形式 $\ddot{v}_0$ 在 $\mathcal{V}$ 上的连续性，即得 $\langle\xi,(\ddot{v}_0(x)+\ddot{v}_0(y))\Phi\rangle=0$。此外由归一化二阶导知 $\langle\ddot{\Psi},\Phi\rangle=-\|\xi\|_2^2$。将 $\langle\ddot{\Psi},L\xi\rangle=2\langle\xi,C\xi\rangle$ 代回 $F'''_0[n]$，即得吴健正则响应恒等式在零耦合端点的精确形式~\cite{wu}：
+\begin{equation}\label{eq:weak-third}
+ \frac{F'''_0[n]}{6}=\langle\xi,C\xi\rangle=\iint_{\mathbb{R}^6} C(x,y)|\xi(x,y)|^2\,dx\,dy.
+\end{equation}
+
+\pstep{2}{利用库仑傅里叶正性，证明源算符 $S$ 在 $QL^2$ 上严格正定}
+把对称核 $S\in L^2(\mathbb{R}^6)$ 看作单粒子空间 $L^2(\mathbb{R}^3)$ 上的自伴 Hilbert--Schmidt 积分算符。任取 $f\in L^2(\mathbb{R}^3)$，构造零总电荷组合 $q=\phi f-\rho\langle\phi,f\rangle$（内积对第二变元线性）。由三维 Sobolev 嵌入 $\phi\in H^1\hookrightarrow L^2\cap L^6$，故 $\phi\in L^2\cap L^3$，从而 $q\in L^1(\mathbb{R}^3)\cap L^{6/5}(\mathbb{R}^3)$。展开居中项并代入裸库仑的傅里叶变换，有
+\begin{equation}\label{eq:weak-charge}
+ \langle f,Sf\rangle=\iint_{\mathbb{R}^6}\overline{q(x)}w(x,y)q(y)\,dx\,dy
+ =\int_{\mathbb{R}^3}\frac{4\pi}{|k|^2}|\widehat{q}(k)|^2\,\frac{dk}{(2\pi)^3},
+\end{equation}
+其中 $\widehat{q}(k)=\int e^{-ik\cdot x}q(x)\,dx$。该式先对 Schwartz 函数成立，再用 $L^1\cap L^{6/5}$ 中的 Schwartz 逼近传递：Hardy--Littlewood--Sobolev 不等式控制左端并保证 $|k|^{-1}\widehat{q}_m$ 在 $L^2$ 中为 Cauchy 列，$L^1$ 收敛将其极限识别为 $\widehat{q}$。特别地，若 $0\ne f\perp\phi$，则 $q=\phi f\ne 0$，由傅里叶变换单射性得 $\langle f,Sf\rangle>0$。
+
+\pstep{3}{通过激发空间热半群，证明响应算符 $Y$ 正定且值域在 $QL^2$ 稠密}
+定义激发空间热半群 $Q_t:=e^{-tA}Q$（$t\ge 0$）。对双谱测度应用恒等式 $(s+u)^{-1}=\int_0^\infty e^{-t(s+u)}\,dt$，得
+\begin{equation}\label{eq:weak-resolvent}
+ L^{-1}(Q\otimes Q)=\int_0^\infty Q_t\otimes Q_t\,dt,\qquad
+ Y:=\int_0^\infty Q_t S Q_t\,dt.
+\end{equation}
+由于 $h$ 为实算符，算符 $Y$ 的积分核恰好就是响应态 $\xi(x,y)$。记 $\mathfrak{S}_p$ 为 Schatten 类；因 $\|Q_t S Q_t\|_{\mathfrak{S}_2}\le e^{-2\gamma_0 t}\|S\|_{\mathfrak{S}_2}$，右式在 $\mathfrak{S}_2$ 中 Bochner 收敛。对任意非零 $f\in QL^2$，$Q_t f\ne 0$ 且由步骤 2 知 $\langle f,Q_t S Q_t f\rangle>0$，故 $Y\ge 0$、$\ker Y=PL^2(\mathbb{R}^3)$，从而 $\overline{\operatorname{ran}Y^{1/2}}=QL^2(\mathbb{R}^3)$。
+
+\pstep{4}{去正则化极限与秩反证，得出严格不等号 $W''_0>0$}
+先对任意有界复函数 $\zeta:\mathbb{R}^3\to\mathbb{C}$ 及其乘法算符 $M_\zeta$ 写出 Schur 乘积的算符恒等式：利用 $\xi$ 实对称与 $Y^{1/2}\in\mathfrak{S}_4$（Schatten H\"older 不等式允许循环换序），有
+\begin{equation}\label{eq:weak-square}
+ \iint_{\mathbb{R}^6}\zeta(x)\overline{\zeta(y)}|\xi(x,y)|^2\,dx\,dy
+ =\operatorname{Tr}(YM_\zeta Y M_\zeta^*)
+ =\|Y^{1/2}M_\zeta Y^{1/2}\|_{\mathfrak{S}_2}^2\ge 0.
+\end{equation}
+为处理奇异库仑核，引入参数 $\eta>0$ 的高斯傅里叶正则化 $e^{-\eta|k|^2}$，其实空间核为有界函数 $w_\eta(z)=\operatorname{erf}(|z|/(2\sqrt{\eta}))/|z|$。对应的居中核 $C_\eta$ 可写作
+\[
+ C_\eta(x,y)=\int_{\mathbb{R}^3}\zeta_k(x)\overline{\zeta_k(y)}\,d\mu_\eta(k),\qquad
+ \zeta_k(x):=e^{ik\cdot x}-\int_{\mathbb{R}^3}e^{ik\cdot y}\rho(y)\,dy,
+\]
+其中有限测度 $d\mu_\eta(k)=(2\pi)^{-3}4\pi|k|^{-2}e^{-\eta|k|^2}\,dk$。
+
+逼近次序至关重要：\textbf{先固定 $\eta>0$}，对 $Y$ 作有限秩谱截断 $Y_N\to Y$（于 $\mathfrak{S}_2$），则 $|\xi_N|^2\to|\xi|^2$ 于 $L^1(\mathbb{R}^6)$；由于 $C_\eta$ 有界且 $\|\zeta_k\|_\infty\le 2$、$\mu_\eta(\mathbb{R}^3)<\infty$，两侧均由控制收敛取 $N\to\infty$ 得 $\iint C_\eta|\xi|^2=\int \|Y^{1/2}M_{\zeta_k}Y^{1/2}\|_{\mathfrak{S}_2}^2\,d\mu_\eta(k)$。\textbf{再令 $\eta\downarrow 0$}：因 $0\le w_\eta\uparrow w$，左端受 $|C_\eta|\le w+2\|j\|_\infty+J$ 控制（该控制函数因 $\xi\in D(L)\subset\mathcal{V}$ 对 $|\xi|^2$ 可积），左端用控制收敛、右端用单调收敛，得
+\begin{equation}\label{eq:weak-positive}
+ \frac{F'''_0[n]}{6}=\int_{\mathbb{R}^3}\frac{4\pi}{|k|^2}\,
+ \|Y^{1/2}M_{\zeta_k}Y^{1/2}\|_{\mathfrak{S}_2}^2\,\frac{dk}{(2\pi)^3}.
+\end{equation}
+
+最后排除等号：假定某个 $k\ne 0$ 使 $\|Y^{1/2}M_{\zeta_k}Y^{1/2}\|_{\mathfrak{S}_2}=0$。因 $\operatorname{ran}Y^{1/2}$ 在 $QL^2$ 中稠密且 $M_{\zeta_k}$ 有界，必有 $QM_{\zeta_k}Q=0$，从而
+\[
+ M_{\zeta_k}=PM_{\zeta_k}+QM_{\zeta_k}P \quad\Longrightarrow\quad \operatorname{rank}(M_{\zeta_k})\le 2.
+\]
+但对 $k\ne 0$，函数 $\zeta_k$ 在正测度集上非零；在无原子的 Lebesgue 空间 $L^2(\mathbb{R}^3)$ 上，可将该正测度集分割为任意多个两两不交的有限正测度子集，其示性函数在 $M_{\zeta_k}$ 下的像线性无关，故 $M_{\zeta_k}$ 必为无穷秩，矛盾！因此式~\eqref{eq:weak-positive} 的被积函数对每个 $k\ne 0$ 严格为正，积分严格大于零。由于固定密度下 Hartree 项为常数，得 $W''_0[n]=F'''_0[n]>0$。
+\end{proof}
+
+\subsection{有限格点矩阵版（Lean~4 形式化起点）}
+
+在有限格点体系上，上述机制退化为一个极简洁的矩阵公式。设简单、满支撑的实基态轨道为 $\phi$，令 $p_i=\phi_i^2$、$D=\operatorname{diag}(\phi)$，对实对称密度核 $U$ 构造居中投影 $P_{\mathrm{ch}}=I-p\mathbf{1}^{\mathsf{T}}$ 与居中核 $C=P_{\mathrm{ch}}^{\mathsf{T}}UP_{\mathrm{ch}}$。令 $B$ 的列为实激发本征轨道，能隙 $d_a=e_a-e_0>0$，并定义 Cauchy 分母矩阵 $\mathsf{K}_{ab}=(d_a+d_b)^{-1}$。则闭壳层三阶微扰系数为
+\begin{equation}\label{eq:weak-lattice}
+ Y=B\big[(B^{\mathsf{T}}DCDB)\circ\mathsf{K}\big]B^{\mathsf{T}},\qquad
+ a_3=[\lambda^3]F_\lambda=\operatorname{tr}\!\big[C(Y\circ Y)\big],
+\end{equation}
+其中 $\circ$ 表示逐项 Hadamard 乘积。只要 $U$ 在零总电荷子空间 $\{\sum_i v_i=0\}$ 上半正定，就有 $C\succeq 0$；又 $\mathsf{K}$ 是函数族 $t\mapsto e^{-d_a t}$ 在 $L^2(0,\infty)$ 上的 Gram 矩阵，两次应用 Schur 乘积定理即得 $Y\succeq 0$ 与 $a_3\ge 0$。第~\ref{sec:discussion} 节列出该有限维公式的完整 Lean~4 机器验证范围。

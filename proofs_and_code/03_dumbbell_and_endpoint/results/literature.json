@@ -1,0 +1,144 @@
+{
+  "1": {
+    "query": [
+      "density fixed adiabatic connection two electron mixed curvature Coulomb dumbbell double well concavity convexity ground state"
+    ],
+    "date": "2026-11-26T13:31:01.638094+00:00",
+    "candidates": [
+      {
+        "title": "Adiabatic connection in density functional theory in two-dimensions: A semi-analytic wavefunction based study for two-electron atomic systems",
+        "doi": "10.1063/1.5120853",
+        "year": 2019
+      },
+      {
+        "title": "A study of the adiabatic connection for two-electron systems",
+        "doi": "10.1063/1.1824879",
+        "year": 2004
+      },
+      {
+        "title": "Correlation energies for some two- and four-electron systems along the adiabatic connection in density functional theory",
+        "doi": "10.1063/1.478234",
+        "year": 1999
+      },
+      {
+        "title": "Study of adiabatic connection in density functional theory with an accurate wavefunction for two‐electron spherical systems",
+        "doi": "10.1002/qua.25344",
+        "year": 2017
+      },
+      {
+        "title": "Electronic excited-state energies from a linear response theory based on the ground-state two-electron reduced density matrix",
+        "doi": "10.1063/1.2890961",
+        "year": 2008
+      },
+      {
+        "title": "Possibility of a spin-density-wave or a valley-density-wave in the ground state of a two-dimensional electron fluid",
+        "doi": "10.1016/0038-1098(77)90630-5",
+        "year": 1977
+      },
+      {
+        "title": "Kinetic Energy Density of the Two-Electron Hookean Atom in Terms of the Ground-State Electron Density",
+        "doi": "10.1023/a:1023256000287",
+        "year": 2003
+      },
+      {
+        "title": "Fourier–Legendre expansion of the one-electron density matrix of ground-state two-electron atoms",
+        "doi": "10.1063/1.2981526",
+        "year": 2008
+      },
+      {
+        "title": "Coulomb hole in the ground state of two-electron atoms",
+        "doi": "10.1088/0022-3700/1/2/528",
+        "year": 1968
+      },
+      {
+        "title": "Coulomb hole in the ground state of two-electron atoms",
+        "doi": "10.1088/0370-1328/85/4/303",
+        "year": 1965
+      },
+      {
+        "title": "Ground and excited-state fermions in a one-dimensional double-well: Exact and density-functional solutions",
+        "doi": "10.1103/physrevb.79.195127",
+        "year": 2009
+      },
+      {
+        "title": "Transseries for the ground state density and generalized Bloch equation: Double-well potential case",
+        "doi": "10.1103/physrevd.98.105007",
+        "year": 2018
+      },
+      {
+        "title": "Density Functional Theory Calculations on Rhodamine B and Pinacyanol Chloride. Optimized Ground State, Dipole Moment, Vertical Ionization Potential, Adiabatic Electron Affinity and Lowest Excited Triplet State",
+        "doi": "10.1111/j.1751-1097.2012.01222.x",
+        "year": 2013
+      },
+      {
+        "title": "The many-electron ground state of the adiabatic Holstein model in two and three dimensions",
+        "doi": "10.1209/epl/i2004-10226-2",
+        "year": 2004
+      },
+      {
+        "title": "Designing a paradigm for parameter-free double-hybrid density functionals through the adiabatic connection path",
+        "doi": "10.1007/s00214-015-1689-4",
+        "year": 2015
+      },
+      {
+        "title": "Density-of-states of a two-dimensional electron gas in multiple quantum well structures due to electron-phonon interaction",
+        "doi": "10.1016/0038-1098(88)90179-2",
+        "year": 1988
+      },
+      {
+        "title": "Adiabatic approximation within time-dependent density functional theory using inversion of the ground-state spin-density Kohn–Sham formalism",
+        "doi": "10.1016/j.chemphys.2011.02.009",
+        "year": 2011
+      },
+      {
+        "title": "Analysis of double-hybrid density functionals along the adiabatic connection",
+        "doi": "10.1080/00268976.2013.783640",
+        "year": 2013
+      },
+      {
+        "title": "Adiabatic connection in density-functional theory: Two electrons on the surface of a sphere",
+        "doi": "10.1103/physreva.75.062506",
+        "year": 2007
+      },
+      {
+        "title": "Energy-transfer rate in a double-quantum-well system due to Coulomb coupling",
+        "doi": "10.1016/s0038-1098(01)00477-x",
+        "year": 2002
+      },
+      {
+        "title": "Electric curvature and the time component of the adiabatic connection",
+        "doi": "10.1103/physreva.40.5400",
+        "year": 1989
+      },
+      {
+        "title": "Fixed point theorems for a class of mixed monotone operators with convexity",
+        "doi": "10.1186/1687-1812-2013-119",
+        "year": 2013
+      },
+      {
+        "title": "The Concavity and Convexity of the Boros-Moll Sequences",
+        "doi": "10.37236/3829",
+        "year": 2015
+      },
+      {
+        "title": "General convexity, general concavity, fixed points, geometry, and min-max points",
+        "doi": "10.5937/matmor0801063t",
+        "year": 2008
+      }
+    ]
+  },
+  "2": {
+    "query": [
+      "ground state density inversion Moreau Yosida regularization density functional theory Lieb variational regularized ZMP penalty"
+    ],
+    "date": "2026-11-26T13:31:00.557792+00:00",
+    "candidates": []
+  },
+  "3": {
+    "query": [
+      "Moreau Yosida regularization density potential inversion"
+    ],
+    "date": "2026-11-26T13:31:13.256830+00:00",
+    "candidates": []
+  }
+}

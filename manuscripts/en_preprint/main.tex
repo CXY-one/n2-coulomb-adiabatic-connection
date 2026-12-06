@@ -1,0 +1,201 @@
+% Compile with Tectonic or XeLaTeX (twice). UTF-8 source.
+% Readable referee-friendly English preprint: collision-free notation,
+% notation table, proof roadmaps, and numbered step-by-step proofs.
+\documentclass[11pt,a4paper]{article}
+
+% Load amsmath & amsthm BEFORE newtxmath to avoid \openbox redefinition.
+\usepackage{amsmath,amsthm}
+\usepackage{iftex}
+\ifXeTeX
+  \usepackage{fontspec}
+  \usepackage{newtxtext,newtxmath}
+\else
+  \usepackage[T1]{fontenc}
+  \usepackage{newtxtext,newtxmath}
+\fi
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{geometry}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{caption}
+\usepackage{enumitem}
+\usepackage{placeins}
+\usepackage[most]{tcolorbox}
+\usepackage[unicode,colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent]{hyperref}
+
+\geometry{left=24mm,right=24mm,top=23mm,bottom=22mm,headheight=14pt,headsep=6mm,footskip=10mm}
+
+\definecolor{ink}{HTML}{1A242B}
+\definecolor{accent}{HTML}{145365}
+\definecolor{ochre}{HTML}{9A5B25}
+\definecolor{rulegray}{HTML}{5A6872}
+\definecolor{softbg}{HTML}{F5F8F9}
+
+\hypersetup{
+  pdftitle={Curvature of the Density-Fixed Adiabatic Connection for Two-Electron Coulomb Systems},
+  pdfsubject={Strict Weak-Coupling Positivity and Existence of Mixed-Curvature Physical Densities},
+  pdfauthor={}
+}
+
+\titleformat{\section}{\large\bfseries\color{black}}{\thesection.}{0.55em}{}
+\titlespacing*{\section}{0pt}{14pt plus 3pt minus 2pt}{5pt plus 1pt}
+\titleformat{\subsection}{\normalsize\bfseries\color{black}}{\thesubsection}{0.55em}{}
+\titlespacing*{\subsection}{0pt}{10pt plus 2pt minus 1pt}{3.5pt plus 1pt}
+\titleformat{\paragraph}[runin]{\normalsize\bfseries\color{black}}{}{0pt}{}[.]
+\titlespacing*{\paragraph}{0pt}{7pt plus 1pt}{0.6em}
+
+\captionsetup{font=small,labelfont=bf,justification=centering,singlelinecheck=true}
+\captionsetup[table]{position=top,skip=6pt}
+\captionsetup[figure]{position=bottom,skip=7pt}
+
+\setlength{\heavyrulewidth}{1.15pt}
+\setlength{\lightrulewidth}{0.6pt}
+\setlength{\aboverulesep}{3pt}
+\setlength{\belowrulesep}{3pt}
+
+\newtheoremstyle{plainphys}%
+  {8pt plus 2pt minus 1pt}{7pt plus 2pt minus 1pt}%
+  {\itshape}{}{\bfseries}{.}{0.55em}{}
+\newtheoremstyle{remarkphys}%
+  {7pt plus 2pt minus 1pt}{6pt plus 2pt minus 1pt}%
+  {\normalfont}{}{\bfseries}{.}{0.55em}{}
+
+\theoremstyle{plainphys}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\theoremstyle{remarkphys}
+\newtheorem{remark}[theorem]{Remark}
+\numberwithin{equation}{section}
+
+% Proof strategy callout box for referee readability (kept intact on one page)
+\newtcolorbox{roadmap}[1][Proof Strategy]{
+  enhanced,
+  colback=softbg,
+  colframe=accent,
+  boxrule=0pt,
+  leftrule=2.4pt,
+  arc=0pt,
+  left=9pt,right=9pt,top=5.5pt,bottom=5.5pt,
+  before skip=6pt,after skip=6pt,
+  fonttitle=\bfseries\small\color{accent},
+  title={#1},
+  attach title to upper={\par\vspace{2pt}},
+  fontupper=\small
+}
+
+% Numbered proof step macro
+\newcommand{\pstep}[2]{\par\medskip\noindent{\bfseries\color{accent}Step #1 (#2).}\enspace}
+
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\footnotesize\color{rulegray} Curvature of the Density-Fixed Adiabatic Connection for Two-Electron Coulomb Systems}
+\fancyhead[R]{\footnotesize\color{rulegray} Preprint}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\headrule}{\hbox to\headwidth{\color{rulegray!60}\leaders\hrule height \headrulewidth\hfill}}
+\fancypagestyle{first}{%
+  \fancyhf{}%
+  \fancyfoot[C]{\small\thepage}%
+  \renewcommand{\headrulewidth}{0pt}%
+}
+
+\setlength{\parindent}{1.5em}
+\setlength{\parskip}{1.8pt plus 0.5pt}
+\linespread{1.08}
+\raggedbottom
+\setlength{\emergencystretch}{1.6em}
+
+\begin{document}
+\thispagestyle{first}
+
+\begin{center}
+  {\LARGE\bfseries Curvature of the Density-Fixed Adiabatic Connection\\for Two-Electron Coulomb Systems\par}
+  \vspace{6pt}
+  {\large\itshape Strict Weak-Coupling Positivity and Existence of Mixed-Curvature Physical Densities\par}
+  \vspace{9pt}
+  {\small\color{ink!85}
+    Contact: \href{mailto:CAOXIANYUE2020@gmail.com}{\texttt{CAOXIANYUE2020@gmail.com}} \quad $\cdot$ \quad Repository: \url{https://github.com/CXY-one/n2-coulomb-adiabatic-connection}\par}
+  \vspace{5pt}
+  {\small\color{rulegray} Research Note / Open-Source Manuscript \quad $\cdot$ \quad November 27, 2026\par}
+\end{center}
+
+\vspace{4pt}
+\noindent{\color{black}\rule{\linewidth}{0.9pt}}
+\vspace{4pt}
+
+\noindent\textbf{Abstract.}\quad
+What constraints does bare three-dimensional Coulomb repulsion impose on the curvature of the density-fixed adiabatic connection in density functional theory? We establish two complementary theorems for the minimal interacting closed shell of two electrons ($N=2$) in $\mathbb{R}^3$. First, for any spin-singlet two-electron system possessing a simple, isolated noninteracting ground state and a regular $C^2$ fixed-density branch at zero coupling, the adiabatic-connection integrand is strictly convex at the weak-coupling endpoint: $W''_0[n]=F'''_0[n]>0$. The proof expresses the first-order response to the centered Coulomb source as a positive Hilbert--Schmidt operator via the excited-space heat semigroup and rules out equality in Fourier space. Second, global convexity nevertheless fails at $N=2$: there exists a smooth local confining potential whose physical ($\lambda=1$) two-electron spin-singlet ground-state density $n_*\in C^\infty(\mathbb{R}^3)$ is strictly positive everywhere and yields strictly opposite-sign third forward differences $C_{0,h}[n_*]<0<C_{0,2h}[n_*]$ for some $h>0$ with $6h\le 1$, placing $n_*$ in Wu's derivative-free mixed-curvature class for both pure-state Levy--Lieb and ensemble Lieb constrained searches. This is proved by constructing two disjoint crossed dumbbells with exact fixed-density cross-tube and intra-tube separated trial states, controlling arbitrary double-occupancy and bridge configurations by a weighted Poincar\'e gap, and transferring the quantitative margins to a smooth penalized physical endpoint. Complementary lattice models, a ten-orbital full configuration-interaction benchmark, and Lean~4 machine-checked certificates for the finite-dimensional and algebraic steps delineate the boundaries of the theory.
+
+\vspace{5pt}
+\noindent\textbf{Keywords:}\quad density functional theory; adiabatic connection; two-electron spin singlet; bare Coulomb interaction; constrained search; curvature breakdown.
+
+\vspace{4pt}
+\noindent{\color{black}\rule{\linewidth}{0.5pt}}
+\vspace{4pt}
+
+\section{Introduction, Curvature Criteria, and Notation}\label{sec:intro}
+
+The density-fixed adiabatic connection interpolates along a coupling constant $\lambda\in[0,1]$ from a noninteracting Kohn--Sham reference state to the fully interacting physical system while holding the one-particle electron density fixed. Its weak-coupling expansion governs the high-density limit~\cite{gl}, and the global shape of the integrand underpins interaction-strength interpolation formulas for exchange--correlation energies. Numerical calculations on common atoms, molecules, and the Hubbard dimer consistently yield convex adiabatic-connection curves~\cite{teale,giarrusso}, and whether convexity is a universal exact condition has long remained an open question in density functional theory~\cite{crisostomo}.
+
+In a recent preprint, Wu~\cite{wu} introduced a derivative-free classification based on third forward differences of the Levy functional evaluated at a single fixed density, and proved that ordinary three-dimensional bare-Coulomb systems realize the globally convex, globally concave, and mixed-curvature classes at particle numbers $N=2$, $6$, and $8$, respectively. Whether multiple global curvature classes can arise at the same particle number---and in particular whether two-electron Coulomb systems ($N=2$) can ever break convexity---was left open~\cite{wu}. Here we resolve the minimal closed-shell case in both directions:
+\begin{itemize}[leftmargin=1.8em,itemsep=2pt,topsep=3pt]
+  \item \textbf{Local strict convexity (Section~\ref{sec:weak}):} Every regular two-electron bare-Coulomb singlet satisfies $W''_0[n]>0$, ruling out any negative weak-coupling seed of the type used in Wu's local-to-global scaling mechanism (Section~S19 of Ref.~\cite{wu}).
+  \item \textbf{Global convexity breakdown (Sections~\ref{sec:hard}--\ref{sec:physical}):} There exists a strictly positive $C^\infty(\mathbb{R}^3)$ physical ($\lambda=1$) two-electron bare-Coulomb ground-state density belonging to the mixed-curvature class. Combined with Wu's convex $N=2$ realization~\cite{wu}, this proves the coexistence of distinct global curvature classes at $N=2$ itself.
+\end{itemize}
+
+We work in atomic units and set $T=-\tfrac{1}{2}(\Delta_x+\Delta_y)$ and $w(x,y)=|x-y|^{-1}$ on $\mathbb{R}^6$. A spin-singlet spatial wavefunction is a normalized, exchange-symmetric function $\Psi\in H^1(\mathbb{R}^6)$, with electron density $n_\Psi(x)=2\int_{\mathbb{R}^3}|\Psi(x,y)|^2\,dy$. For any fixed density $n\ge 0$ with $\int_{\mathbb{R}^3} n=2$ and $\sqrt{n}\in H^1(\mathbb{R}^3)$, define the Levy--Lieb functional and adiabatic-connection integrand~\cite{levy,lieb}
+\begin{equation}\label{eq:levy}
+ F_\lambda[n]=\inf_{n_\Psi=n}\langle\Psi,(T+\lambda w)\Psi\rangle,\qquad
+ W_\lambda[n]=\partial_\lambda F_\lambda[n]-E_{\mathrm{H}}[n],
+\end{equation}
+where the derivative is taken wherever it exists and $E_{\mathrm{H}}[n]=\tfrac{1}{2}\iint n(x)n(y)w(x,y)\,dx\,dy$ is independent of $\lambda$. Concavity of $F_\lambda[n]$ enforces monotonicity of $W_\lambda[n]$; curvature is probed without assuming differentiability via the third forward difference~\cite{wu}
+\begin{equation}\label{eq:cell}
+ C_{a,s}[n]=F_{a+3s}[n]-3F_{a+2s}[n]+3F_{a+s}[n]-F_a[n] \qquad (a\ge 0,\ s>0,\ a+3s\le 1).
+\end{equation}
+Whenever $F_\lambda[n]\in C^3([a,a+3s])$, $C_{a,s}[n]=\int_{[0,s]^3} F'''_{a+t_1+t_2+t_3}[n]\,dt_1\,dt_2\,dt_3$. Exhibiting both a strictly negative and a strictly positive value of~\eqref{eq:cell} for one and the same density $n$ places $n$ in Wu's derivative-free mixed class~\cite{wu}.
+
+\paragraph{Pure-state and ensemble equivalence at $N=2$}
+For two electrons, the pure-state singlet functional~\eqref{eq:levy} equals the ensemble Lieb functional~\cite{lieb}. Given any normalized two-electron ensemble $\Gamma=\sum_j \omega_j |\Psi_j\rangle\langle\Psi_j|$ (including all spin channels) with density $n$, summing its joint position probability densities produces a symmetric probability density $p(x,y)$ with marginal $n/2$. Its square root $\sqrt{p}$ is a normalized symmetric singlet amplitude preserving both density and Coulomb expectation, while the pointwise Hilbert-norm gradient inequality gives $\|\nabla\sqrt{p}\|_2^2\le \sum_j \omega_j \|\nabla\Psi_j\|_2^2$. Throughout, $T_{\mathrm{W}}[n]=\tfrac{1}{2}\int_{\mathbb{R}^3}|\nabla\sqrt{n}|^2$ denotes the von Weizs\"acker kinetic energy, attained at $\lambda=0$ by $\sqrt{n/2}\otimes\sqrt{n/2}$.
+
+To keep the proofs self-contained and easy to audit line by line, Table~\ref{tab:notation} summarizes our unified notation (all cross-section symbol collisions have been eliminated), and each main section begins with a brief proof strategy before proceeding step by step.
+
+\begin{table}[htbp]
+\centering
+\caption{Summary of unified mathematical notation used throughout the manuscript.}
+\label{tab:notation}
+\small
+\begin{tabular}{>{\centering\arraybackslash}p{2.7cm} >{\raggedright\arraybackslash}p{9.4cm} >{\centering\arraybackslash}p{2.2cm}}
+\toprule
+\textbf{Symbol} & \textbf{Definition} & \textbf{Location} \\
+\midrule
+$F_\lambda[n],\ W_\lambda[n]$ & Density-fixed Levy--Lieb ($=$ ensemble Lieb) functional and AC integrand & Eq.~\eqref{eq:levy} \\
+$C_{a,s}[n]$ & Third forward difference $F_{a+3s}-3F_{a+2s}+3F_{a+s}-F_a$ & Eq.~\eqref{eq:cell} \\
+$T_{\mathrm{W}}[n]$ & von Weizs\"acker kinetic energy $\tfrac{1}{2}\int|\nabla\sqrt{n}|^2$ & Section~\ref{sec:intro} \\
+$h,\ \mathcal{V}_1,\ \mathcal{V}$ & One-particle Schr\"odinger operator $-\tfrac{1}{2}\Delta+v_0$ and 1-/2-body form domains & Theorem~\ref{thm:weak} \\
+$C(x,y),\ S(x,y)$ & Centered Coulomb kernel $w-j(x)-j(y)+J$ and source $\phi(x)C(x,y)\phi(y)$ & Eq.~\eqref{eq:weak-centered} \\
+$Q_t,\ Y,\ \xi$ & Excited-space heat semigroup $e^{-tA}Q$, response operator $Y$, and kernel $\xi$ & Eq.~\eqref{eq:weak-resolvent} \\
+$X,\ I,\ d$ & Reference Coulomb scales $X=1/\sqrt{3}$, $I=1/2$, and gap $d=X-I>0$ & Section~\ref{sec:hard} \\
+$B(t),\ \sigma(t),\ \Pi(s)$ & Smooth bump function, smooth step function, and axial plateau cutoff & Section~\ref{subsec:hard-gap} \\
+$H_J,\ K,\ R$ & Auxiliary tube operator $-\tfrac{1}{2}\Delta+v$, Poincar\'e gap bound $K$, resistance $R$ & Lemma~\ref{lem:hard-gap} \\
+$\Psi_X,\ \Psi_I,\ g_J$ & Exact fixed-density cross-tube and intra-tube trials; odd bridge map $\sin(\pi u/2)$ & Eq.~\eqref{eq:hard-trials} \\
+$m_\times,\ m_{\mathrm{in}},\ M_{\mathrm{loc}}$ & Pointwise cross-tube, intra-tube, and same-end-box Coulomb lower bounds & Section~\ref{subsec:hard-lower} \\
+$\mathcal{J}_M,\ v_M,\ n_M$ & Gaussian-kernel penalized functional, smooth local potential, $\lambda=1$ density & Eq.~\eqref{eq:penalty-functional} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\FloatBarrier
+\input{sections/weak}
+\input{sections/hard}
+\input{sections/endpoint}
+\input{sections/models}
+\input{sections/discussion}
+\input{sections/references}
+
+\end{document}

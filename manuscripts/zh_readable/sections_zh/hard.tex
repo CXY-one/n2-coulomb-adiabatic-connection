@@ -1,0 +1,227 @@
+\section{定理二：不相交双哑铃的全空间能量夹逼}\label{sec:hard}
+
+\begin{roadmap}[本节证明路线图（物理图像与 4 步估计）]
+如何在 $N=2$ 三维全空间 $H^1(\mathbb{R}^6)$ 中制造出“先凹后凸”的混合曲率？诀窍是利用一个反直觉的三维几何关系：将两根长为 $2$ 的细哑铃分别置于 $x_3=-1/2$（沿 $x_1$ 轴）与 $x_3=+1/2$（沿 $x_2$ 轴）两个平行平面上，此时\textbf{跨管端点距离仅为 $\sqrt{3}\approx 1.732$，严格小于同管两端距离 $2$}！记 $X=1/\sqrt{3}$、$I=1/2$、$d=X-I>0$。在固定同一总密度 $n=n_A+n_B$ 下：
+\begin{itemize}[leftmargin=1.6em,itemsep=1pt,topsep=2pt]
+  \item \textbf{策略 A（跨管排布 $\Psi_X$）}：一电子在 $A$、一电子在 $B$，动能达到全局下界 $T_{\mathrm{W}}[n]$，库仑能约 $X\lambda$；
+  \item \textbf{策略 B（同管两端分离 $\Psi_I$）}：两电子分居同一管两端，库仑能降至 $I\lambda$，但需支付穿过细桥的额外动能 $\Delta T_{\mathrm{sep}}\approx\tfrac{\pi^2}{8}K$（约 $1.234$ 倍单管谱隙 $K$）。
+\end{itemize}
+耦合较小时策略 A 胜出，跨过竞争点 $\lambda\approx K/d$ 后策略 B 胜出，使能量曲线发生折弯（见图~\ref{fig:dumbbell}）。本节分 4 步将这一直观竞争做成无任何基组截断的全空间严格定理：（1）构造光滑单哑铃并证明加权 Poincar\'e 谱隙下界 $K$；（2）构造零密度误差的显式试探态 $\Psi_X,\Psi_I$；（3）用端盒投影压缩与双占回混界给出覆盖所有桥区与高能态的全空间下包络；（4）在 6 个无量纲节点上合成 $\pm 17K/100$ 的严格异号差分，并用坐标缩放移入 $[0,1]$。
+\end{roadmap}
+
+\begin{theorem}[紧支撑密度的全空间异号差分]\label{thm:hard}
+存在积分为 $2$ 的光滑紧支撑密度 $n\in C_c^\infty(\mathbb{R}^3)$、显式单管谱隙下界 $K>0$ 及步长 $h=K/(2d)$，使纯态单态与系综约束搜索泛函均满足
+\begin{equation}\label{eq:hard-signs}
+ C_{0,h}[n]\le -\frac{17}{100}K,\qquad C_{0,2h}[n]\ge +\frac{17}{100}K.
+\end{equation}
+经坐标缩放 $n_\gamma(x)=\gamma^3 n(\gamma x)$（$\gamma=(6h)^{-1}$），所得压缩密度在物理耦合区间 $[0,1]$ 内的步长 $1/6$ 与 $1/3$ 上保持相同严格符号。
+\end{theorem}
+
+\begin{figure}[htbp]
+\centering
+\begin{tikzpicture}[x=1cm,y=1cm,font=\small]
+\begin{scope}[shift={(0,0)}]
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{10.5}{14}\selectfont] at (-0.30,3.22) {(a)\enspace 十字交叉双哑铃几何};
+  \draw[line width=5.2pt,color=accent!42,line cap=round] (0.15,1.35)--(5.15,0.53);
+  \draw[line width=5.2pt,color=ochre!50,line cap=round] (1.60,1.58)--(3.70,2.34);
+  \draw[densely dashed,color=rulegray,line width=0.75pt] (5.15,0.53)--(3.70,2.34);
+  \foreach \x/\y in {0.15/1.35,5.15/0.53}{\fill[accent] (\x,\y) circle (3.4pt);}
+  \foreach \x/\y in {1.60/1.58,3.70/2.34}{\fill[ochre] (\x,\y) circle (3.4pt);}
+  \node[below=2pt] at (0.15,1.35) {$A_-$};
+  \node[below=2pt] at (5.15,0.53) {$A_+$};
+  \node[above left=1pt] at (1.60,1.58) {$B_-$};
+  \node[above right=1pt] at (3.70,2.34) {$B_+$};
+  \node[fill=white,inner sep=1.2pt,font=\footnotesize] at (2.56,0.96) {同管 $2$};
+  \node[fill=white,inner sep=1.2pt,font=\footnotesize] at (4.50,1.45) {跨管 $\sqrt{3}$};
+  \node[anchor=west,font=\footnotesize,color=accent!90!black] at (0.15,0.22) {下管 $A$（$x_3=-\tfrac{1}{2}$）};
+  \node[anchor=west,font=\footnotesize,color=ochre!90!black] at (0.20,2.46) {上管 $B$（$x_3=+\tfrac{1}{2}$）};
+\end{scope}
+\begin{scope}[shift={(7.45,0)}]
+  \node[anchor=west,font=\sffamily\bfseries\fontsize{10.5}{14}\selectfont] at (-0.70,3.22) {(b)\enspace 归一化能量夹逼带 $G(z)$};
+  \begin{scope}[x=1.60cm,y=1.40cm,shift={(0,0.32)}]
+    \fill[accent!13] (0,-0.01)--(1,0.99)--(3,0.99)--(3,1.26)--(1.25,1.26)--(0,0.01)--cycle;
+    \draw[accent,very thick] (0,-0.01)--(1,0.99)--(3,0.99);
+    \draw[ochre,thick,dashed] (0,0.01)--(1.25,1.26)--(3,1.26);
+    \draw[-{Stealth[length=5pt]},line width=0.65pt] (0,-0.09)--(3.30,-0.09) node[right,font=\small] {$z$};
+    \draw[-{Stealth[length=5pt]},line width=0.65pt] (0,-0.09)--(0,1.62) node[left,font=\small] {$G$};
+    \foreach \x/\t in {0/0,0.5/{\frac{1}{2}},1/1,1.5/{\frac{3}{2}},2/2,3/3}{%
+      \draw (\x,-0.09)--(\x,-0.145);
+      \node[below=1pt,font=\footnotesize] at (\x,-0.145) {$\t$};
+    }
+    \draw (0,0.99)--(-0.045,0.99) node[left,font=\footnotesize] {$0.99$};
+    \draw (0,1.26)--(-0.045,1.26) node[left,font=\footnotesize] {$1.26$};
+    \node[anchor=west,font=\scriptsize,color=ochre!90!black] at (1.35,1.47) {上界 $\min(z,\tfrac{5}{4})+0.01$};
+    \node[anchor=west,font=\scriptsize,color=accent!90!black] at (1.46,0.77) {下界 $\min(z,1)-0.01$};
+  \end{scope}
+\end{scope}
+\end{tikzpicture}
+\caption{不相交双哑铃的几何布局与归一化能量夹逼带。（a）两根正交管轴的斜投影，跨管距离 $\sqrt{3}$ 严格小于同管长度 $2$；（b）式~\eqref{eq:hard-envelope} 给出的允许区域，短格采样 $z=0,\tfrac{1}{2},1,\tfrac{3}{2}$，长格采样 $z=0,1,2,3$。}
+\label{fig:dumbbell}
+\end{figure}
+
+\subsection{显式光滑剖面、基态变换与单管谱隙}\label{subsec:hard-gap}
+
+取极窄管参数 $r=10^{-8}$、桥高参数 $\varepsilon=r^3$、轴向半长 $L=1+2r$。定义基本光滑鼓包函数与阶跃函数：
+\[
+ B(t)=\exp\!\left(-\frac{t^2}{1-t^2}\right)\quad(|t|<1,\text{ 其余为零}),\qquad
+ \sigma(t)=\frac{e^{-1/t}}{e^{-1/t}+e^{-1/(1-t)}}\quad(0<t<1),
+\]
+其中 $\sigma(t)$ 在 $t\le 0$ 延拓为 $0$、在 $t\ge 1$ 延拓为 $1$。构造光滑轴向平台 $\Pi(s)=\sigma((L-|s|)/r)$、横向与纵向概率密度：
+\[
+ \nu(v)=\frac{B(v/r)}{rI_B}\quad\Big(I_B:=\int_{-1}^1 B(t)\,dt\Big),\qquad
+ \mu(s)=Z^{-1}\Big\{B\!\left(\frac{s-1}{r}\right)+B\!\left(\frac{s+1}{r}\right)+\varepsilon\,\Pi(s)\Big\},
+\]
+其中归一化常数 $Z$ 使 $\int_{\mathbb{R}}\mu=1$。取下管密度 $n_A(x)=\mu(x_1)\nu(x_2)\nu(x_3+1/2)$，将 $n_A$ 绕 $x_3$ 轴旋转 $\pi/2$ 并作 $x_3\mapsto -x_3$ 反射得上管密度 $n_B$，并令 $n=n_A+n_B$、$\phi_J=\sqrt{n_J}$（$J=A,B$）。各密度及其平方根在矩形支撑边界无限阶平坦，因此零延拓后均属于 $C_c^\infty(\mathbb{R}^3)$。
+
+记单管内以轴向端峰 $\pm 1$ 为中心、半宽为 $r$ 的两个小立方体之并为端盒 $E$，端盒外的单管质量为 $\eta$。由初等不等式 $e^{-u}\ge 1-u$ 得
+\begin{equation}\label{eq:IB-bound}
+ I_B\ge \int_{-2/3}^{2/3}\left(1-\frac{t^2}{1-t^2}\right)dt=\frac{8}{3}-\log 5 > 1.
+\end{equation}
+由此立得三条基础量级估计：
+\[
+ Z\ge 2rI_B>r,\qquad \eta\le \frac{2L\varepsilon}{Z}\le 3r^2,\qquad \|\nu\|_\infty\le \frac{1}{r}.
+\]
+
+\paragraph{单管辅助势与边界 Hardy 形式核}
+在单管正集内部定义辅助势 $v=\Delta\phi_J/(2\phi_J)$，并在 Dirichlet 边界意义下定义单粒子算符 $H_J=-\tfrac{1}{2}\Delta+v$。在距矩形边界法向距离 $t\to 0^+$ 处，$\log\phi_J$ 具有主项 $-c/t$（$c>0$），故 $\phi_J''/\phi_J=(\log\phi_J)'^2+(\log\phi_J)''$ 的正首项为 $c^2/t^4\to+\infty$；在正集内部各因子光滑严格正，故 $v$ 下有界且 $\int |v|n_J<\infty$。分部积分得 $\int v n=-T_{\mathrm{W}}[n]$ 以及基态变换恒等式
+\[
+ \langle f,H_J f\rangle=\frac{1}{2}\int n_J\,|\nabla(f/\phi_J)|^2.
+\]
+该式先对正集内部 $C_c^\infty$ 函数成立。为延拓到闭形式域 $H^1_0\cap L^2(v_+)$：对支撑在闭矩形内的任意全空间 $H^1$ 函数 $f$，其在矩形边界迹为零；取截断 $\chi_\delta$（$t\le\delta$ 为 $0$、$t\ge 2\delta$ 为 $1$、$|\nabla\chi_\delta|\le c/\delta$），由边界 Hardy 不等式 $f/t\in L^2$ 得
+\[
+ \|f\nabla\chi_\delta\|_2^2\le 4c^2\int_{t<2\delta}\frac{|f|^2}{t^2}\longrightarrow 0\qquad(\delta\downarrow 0),
+\]
+其余动能项与 $v_+$ 加权项由控制收敛趋零；在剩余紧支集上 $v$ 局部有界，磨光即给出 $C_c^\infty$ 形式核逼近。双管乘积域同理。
+
+\begin{lemma}[单哑铃加权 Poincar\'e 谱隙下界]\label{lem:hard-gap}
+记轴向有效电阻 $R=\int_{-1}^1 \mu(s)^{-1}\,ds$，常数 $C_0=(1+4r^2)/2$，定义
+\begin{equation}\label{eq:hard-K}
+ K:=\big\{2(\sqrt{R}/2+\sqrt{C_0})^2\big\}^{-1}.
+\end{equation}
+令 $P_J=|\phi_J\rangle\langle\phi_J|$，则在形式意义下 $H_J\ge K(1-P_J)$。
+\end{lemma}
+
+\begin{proof}
+对一维函数 $f$，引入仅在左右端峰取值的分段常数锚函数 $f_{\mathrm{anc}}(s)=f(\operatorname{sgn}s)$。由于 $\mu(s)$ 在右半轴 $[0,L]$ 上朝峰值 $1$ 移动时单调不降，故对任意 $s\in[0,L]$ 有 $\mu(s)\big|\int_s^1\mu^{-1}\big|\le |s-1|$（左半轴对称）。先用加权 Cauchy--Schwarz 再对 $|s-1|$ 积分，立得两条估计：
+\[
+ \|f-f_{\mathrm{anc}}\|_{L^2(\mu)}^2\le C_0\int\mu|f'|^2,\qquad
+ |f(1)-f(-1)|^2\le R\int\mu|f'|^2.
+\]
+左右半轴各占质量 $1/2$，故 $f_{\mathrm{anc}}$ 的标准差恰好为 $|f(1)-f(-1)|/2$。对 $L^2(\mu)$ 标准差用三角不等式，得
+\[
+ \operatorname{Var}_\mu(f)^{1/2}\le \left(\frac{\sqrt{R}}{2}+\sqrt{C_0}\right)\left(\int\mu|f'|^2\right)^{1/2}.
+\]
+两条横向坐标锚定于中心 $0$，同法得方差常数至多为 $r^2/2$。对三维积测度 $n_A=\mu\otimes\nu\otimes\nu$ 逐坐标应用条件方差分解，总方差常数取三者最大值，再代入基态变换即证 $H_J\ge K(1-P_J)$。
+\end{proof}
+
+\subsection{零密度误差的双试探态与 $\pi^2/8$ 动能比}\label{subsec:hard-trials}
+
+\paragraph{1. 跨管试探态 $\Psi_X$}
+令 $\Psi_X=(\phi_A\otimes\phi_B+\phi_B\otimes\phi_A)/\sqrt{2}$。因两管支撑互不相交，$\Psi_X$ 精确给出密度 $n$，动能恰为 $T_{\mathrm{W}}[n]$，库仑期望为 $D_X:=\iint n_A(x)n_B(y)w(x,y)\,dx\,dy$，总能量为 $T_{\mathrm{W}}[n]+\lambda D_X$。
+
+\paragraph{2. 同管分离试探态 $\Psi_I$}
+在每管轴向构造光滑奇函数 $u(s)$：在端盒及外侧恒取 $\pm 1$，在细桥 $(-1+r,1-r)$ 内取导数 $u'=2\sigma_b/\int\sigma_b$（其中 $\sigma_b(s)=\sigma((1-r-|s|)/r)$），桥外 $u'=0$。令 $g_J(x)=\sin(\pi u(s)/2)$（$s$ 为第 $J$ 管轴向坐标），定义
+\begin{equation}\label{eq:hard-trials}
+ \psi_J(x,y)=\phi_J(x)\phi_J(y)\sqrt{1-g_J(x)g_J(y)},\qquad
+ \Psi_I=\frac{\psi_A+\psi_B}{\sqrt{2}}.
+\end{equation}
+因为 $n_J$ 轴向偶对称、$g_J$ 轴向奇对称，故 $\int n_J g_J=0$，积分 $y$ 立得 $\psi_J$ 的概率边际严格等于 $n_J$，从而 $\Psi_I$ 的总电子密度\textbf{逐点严格等于 $n$（零误差）}。
+
+\paragraph{无奇点弱导数与分离动能界}
+记 $J_u=\int\mu|u'|^2$。为严格证明 $\psi_J\in H^1_0$ 并计算其超出 $T_{\mathrm{W}}[n]$ 的额外动能 $\Delta T_{\mathrm{sep}}$，先将平方根正则化为 $\sqrt{1-g_J(x)g_J(y)+\tau}$（$\tau>0$）。记 $a=g_J(x),\ \tilde{b}=g_J(y)\in[-1,1]$，对 $x$ 求导出现的平方因子受初等恒等式控制：
+\begin{equation}\label{eq:grad-nonsing}
+ \tilde{b}^2(1-a^2)\le 2(1-a\tilde{b})
+ \qquad\Longleftrightarrow\qquad (1-a\tilde{b})^2+(1-\tilde{b}^2)\ge 0.
+\end{equation}
+该界与 $\tau$ 无关，令 $\tau\downarrow 0$ 结合控制收敛即得 $H^1$ 弱导数（在接触平台 $1-a\tilde{b}=0$ 上弱导数为零）。将坐标 $y$ 与其轴向反射点配对取平均，因子 $\tilde{b}^2(1-a^2)/(1-a\tilde{b})$ 化为
+\[
+ \frac{1}{2}\left(\frac{\tilde{b}^2(1-a^2)}{1-a\tilde{b}}+\frac{\tilde{b}^2(1-a^2)}{1+a\tilde{b}}\right)
+ =\frac{\tilde{b}^2(1-a^2)}{1-a^2\tilde{b}^2}\le 1,
+\]
+当 $|\tilde{b}|=1$ 且 $|a|<1$ 时取等号。在桥区 $u'\ne 0$ 处，事件 $|\tilde{b}|=1$（即 $y\in E$）占据至少 $1-\eta$ 概率，代入双粒子基态变换即得双侧动能界：
+\begin{equation}\label{eq:hard-cost}
+ (1-\eta)\frac{\pi^2 J_u}{16}\le \Delta T_{\mathrm{sep}}\le \frac{\pi^2 J_u}{16}.
+\end{equation}
+由于桥上 $\mu=\varepsilon/Z$ 且 $\sigma_b^2\le\sigma_b$，有 $J_u\le 2\varepsilon/[Z(1-2r)]$；而 $r/\varepsilon\le R\le 2Z/\varepsilon$。代入式~\eqref{eq:hard-K}、$\varepsilon=r^3$ 及 $\pi<22/7$，得
+\begin{equation}\label{eq:hard-quarter}
+ \frac{\Delta T_{\mathrm{sep}}}{K}\le \frac{(22/7)^2}{8}\frac{(1+2r)^2}{1-2r}<\frac{5}{4}.
+\end{equation}
+此外，奇试探轨道 $u\phi_J$ 给出真实单管谱隙上界 $J_u/[2(1-\eta)]$，表明 $K$ 与真实隧穿分裂同阶。
+
+\subsection{覆盖任意桥态与双占回混的全空间下界}\label{subsec:hard-lower}
+
+对任意满足 $n_\Psi=n$ 的全空间态 $\Psi\in H^1(\mathbb{R}^6)$，两个粒子坐标均几乎处处支撑在两管之并内。用两管邻域上的互不相交光滑截断将其正交分解为 $AA,AB,BA,BB$ 四块，动能与库仑能逐块相加（系综同理）。全局加上辅助势 $v(x)+v(y)$ 后，利用 $\int v n=-T_{\mathrm{W}}[n]$ 与 $\int|v|n<\infty$，总能量超出 $T_{\mathrm{W}}[n]$ 的量等于 $H_1+H_2+\lambda w$ 在四块上的凸组合期望——\textbf{无需对单个块的边际密度作任何假定！}
+
+跨管点对最大距离为 $\sqrt{3}(1+3r)$，同管直径至多 $2(1+3r)$，同端盒直径为 $2\sqrt{3}\,r$，故定义三条逐点几何库仑下界：
+\[
+ m_\times:=\frac{X}{1+3r},\qquad m_{\mathrm{in}}:=\frac{I}{1+3r},\qquad M_{\mathrm{loc}}:=\frac{1}{2\sqrt{3}\,r}.
+\]
+由此跨管块谱底至少为 $\lambda m_\times$。对同管块，我们需要同时压住“电子停留在桥区”和“两电子挤入同一端盒（双占回混）”两种逃逸途径。
+
+\begin{lemma}[同管块全空间下界]\label{lem:hard-block}
+对任意归一化同管块态 $\psi$，记 $q$ 为两粒子同处某一端盒的概率。则其辅助能量 $e=\langle\psi,(H_1+H_2+\lambda w)\psi\rangle$ 同时满足
+\begin{align}
+ e&\ge \lambda\big[m_{\mathrm{in}}+(M_{\mathrm{loc}}-m_{\mathrm{in}})q\big],\notag\\
+ e&\ge \lambda\big[m_{\mathrm{in}}+(M_{\mathrm{loc}}-m_{\mathrm{in}})q\big]+K\big(1-2\sqrt{\eta}-5\sqrt{q}\big).\label{eq:hard-block}
+\end{align}
+\end{lemma}
+
+\begin{proof}
+记 $P=P_J$，令 $P_c$ 为截断到端盒后的单位向量 $\phi_J\mathbf{1}_E/\sqrt{1-\eta}$ 上的正交投影，直接计算得 $\|P-P_c\|=\sqrt{\eta}$。记 $Q_d$ 为同端双占构型的示性投影，令 $Q_o=1-Q_d$。先证关键算子压缩不等式：
+\begin{equation}\label{eq:proj-compress}
+ Q_o(P_{c,1}+P_{c,2})Q_o\le Q_o.
+\end{equation}
+按两坐标是否落入端盒 $E$ 将 $Q_o$ 的值域分解为四个正交约化子空间逐一检验：
+\begin{enumerate}[label=(\alph*),leftmargin=2.2em,itemsep=1pt,topsep=2pt]
+  \item 两粒子分居相反端盒（$E_+\times E_-$ 与 $E_-\times E_+$）：压缩后每坐标上的 $P_c$ 仅保留单端对角块，范数各为 $1/2$，之和 $\le 1$；
+  \item 仅粒子 $1$ 在端盒内、粒子 $2$ 在端盒外（$E\times E^c$）：$P_{c,2}=0$ 且 $\|P_{c,1}\|\le 1$；
+  \item 仅粒子 $2$ 在端盒内、粒子 $1$ 在端盒外（$E^c\times E$）：对称地 $P_{c,1}=0$ 且 $\|P_{c,2}\|\le 1$；
+  \item 两粒子都在端盒外（$E^c\times E^c$）：两项均为 $0$。
+\end{enumerate}
+故式~\eqref{eq:proj-compress} 成立。将单位态写为 $Q_o\psi+Q_d\psi$（$\|Q_d\psi\|=\sqrt{q},\ \|Q_o\psi\|=\sqrt{1-q}$），结合 $\|P_{c,1}+P_{c,2}\|\le 2$ 与 $\|P-P_c\|=\sqrt{\eta}$，得
+\[
+ \langle P_1+P_2\rangle \le (1-q) + 2\cdot 2\sqrt{q(1-q)} + 2q + 2\sqrt{\eta}
+ = 1+q+4\sqrt{q(1-q)}+2\sqrt{\eta}\le 1+5\sqrt{q}+2\sqrt{\eta}.
+\]
+代入引理~\ref{lem:hard-gap}（$H_1+H_2\ge K(2-P_1-P_2)$）及逐点势界 $w\ge m_{\mathrm{in}}+(M_{\mathrm{loc}}-m_{\mathrm{in}})Q_d$，即得式~\eqref{eq:hard-block}。
+\end{proof}
+
+现对 $\lambda>0$ 消去 $q$：若某同管态满足 $e<\lambda D_X$，由式~\eqref{eq:hard-block} 首式知 $q\le (D_X-m_{\mathrm{in}})/(M_{\mathrm{loc}}-m_{\mathrm{in}})$。下节几何界给出 $0<D_X-m_{\mathrm{in}}<1$ 且 $M_{\mathrm{loc}}-m_{\mathrm{in}}\ge 1/(8r)$，故 $q\le 8r$。记 $p:=2\sqrt{\eta}+5\sqrt{8r}$，则任一同管态均满足 $e\ge\min\{\lambda D_X,\ \lambda m_{\mathrm{in}}+(1-p)K\}$（$\lambda=0$ 亦平凡成立）。合并四块谱底（利用 $m_\times\le D_X$）与两种精确同密度试探态（记 $V_{\mathrm{sep}}=\langle\Psi_I,w\Psi_I\rangle$），即得全空间能量双侧包络：
+\begin{equation}\label{eq:hard-envelope-physical}
+ \min\big\{\lambda m_\times,\ \lambda m_{\mathrm{in}}+(1-p)K\big\}
+ \le F_\lambda[n]-T_{\mathrm{W}}[n]
+ \le \min\big\{\lambda D_X,\ \lambda V_{\mathrm{sep}}+\Delta T_{\mathrm{sep}}\big\}.
+\end{equation}
+
+\subsection{桥区误差预算、异号差分与物理尺度缩放}\label{subsec:hard-margins}
+
+\pstep{1}{控制 $D_X$ 与 $V_{\mathrm{sep}}$ 的上界}
+跨管态中两粒子均在端盒内时距离至少 $\sqrt{3}(1-2r)$，其余事件概率至多 $2\eta$ 且跨管核处处至多 $(1-2r)^{-1}<2$，故 $D_X\le X+3r+4\eta$。同管分离态 $\Psi_I$ 的同端概率严格为零，异端距离至少 $2-2r$；至少一粒子落在桥区时，记桥密度 $n_b=n_A\mathbf{1}_{E^c}$。由端盒外 $\mu\le\varepsilon/Z$ 与 $\|\nu\|_\infty\le 1/r$ 得 $\|n_b\|_\infty\le\varepsilon/r^3$，结合 $\|n_b\|_1=\eta$ 将半径 $r$ 球内外分开积分：
+\[
+ \sup_{x\in\mathbb{R}^3}\int_{\mathbb{R}^3}\frac{n_b(y)}{|x-y|}\,dy
+ \le \frac{2\pi\varepsilon}{r}+\frac{\eta}{r}\le \frac{14\varepsilon}{r^2}.
+\]
+再利用 $1-g_J(x)g_J(y)\le 2$，得 $V_{\mathrm{sep}}\le I+2r+56\varepsilon/r^2$。
+
+\pstep{2}{无量纲化并导出六个节点的统一夹逼带}
+令无量纲耦合 $z=\lambda d/K$，扣除仿射背景定义 $G(z)=(F_\lambda[n]-T_{\mathrm{W}}[n]-\lambda I)/K$。在 $0\le z\le 3$ 内有 $\lambda/K\le 3/d<42$。将 $m_\times\ge X-3r$、$m_{\mathrm{in}}\ge I-2r$、$p\le 4r+15\times 10^{-4}$ 与式~\eqref{eq:hard-quarter} 代入式~\eqref{eq:hard-envelope-physical}，下包络误差至多 $\max(126r,p+84r)\le 0.00150088$，上包络误差至多 $42\max(3r+4\eta,2r+56\varepsilon/r^2)\le 0.00002436$，均远小于 $1/100$，故在全部 $0\le z\le 3$ 上严格成立
+\begin{equation}\label{eq:hard-envelope}
+ \min(z,1)-\frac{1}{100}\le G(z)\le \min\!\left(z,\frac{5}{4}\right)+\frac{1}{100}.
+\end{equation}
+
+\pstep{3}{合成两格异号差分并做坐标压缩}
+按三阶差分权重 $(-1,3,-3,1)$ 计算两格：
+\begin{align*}
+ \text{短格（}z=0,\tfrac{1}{2},1,\tfrac{3}{2}\text{）：}\quad & C_G(0,\tfrac{1}{2})\le \tfrac{5}{4}-3(1)+3(\tfrac{1}{2})-0+\tfrac{8}{100}=-\frac{17}{100},\\
+ \text{长格（}z=0,1,2,3\text{）：}\quad & C_G(0,1)\ge 1-3(\tfrac{5}{4})+3(1)-0-\tfrac{8}{100}=+\frac{17}{100}.
+\end{align*}
+由于三阶差分消去仿射背景 $T_{\mathrm{W}}[n]+\lambda I$，恢复物理单位即得式~\eqref{eq:hard-signs}。
+
+\paragraph{原始尺度与坐标缩放说明}
+对 $r=10^{-8},\ \varepsilon=r^3$，$Z=2rI_B+\varepsilon(2+3r)$ 且 $2(1-r)Z/\varepsilon\le R\le 2Z/\varepsilon$。结合数值积分 $I_B\simeq 1.20690032$，原始构造的物理尺度为
+\[
+ K\simeq 4.14\times 10^{-17}\,\mathrm{Ha},\qquad
+ h\simeq 2.68\times 10^{-16},\qquad
+ 6h\simeq 1.61\times 10^{-15},
+\]
+两格差分绝对值的保证下界约为 $7.04\times 10^{-18}\,\mathrm{Ha}$。取压缩因子 $\gamma=(6h)^{-1}\simeq 6.22\times 10^{14}$ 构造新密度 $n_\gamma(x)=\gamma^3 n(\gamma x)$，由双坐标幺正伸缩 $F_\lambda[n_\gamma]=\gamma^2 F_{\lambda/\gamma}[n]$，两格步长变为 $1/6$ 与 $1/3$（终点恰为 $1/2$ 与 $1$），保证余量同乘 $\gamma^2$，定理~\ref{thm:hard} 证毕。

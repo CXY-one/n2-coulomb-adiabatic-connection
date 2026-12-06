@@ -1,0 +1,29 @@
+# Lean 4 / Lake build caches
+.lake/
+*.olean
+*.ilean
+*.trace
+
+# Python caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LaTeX build intermediates
+*.aux
+*.log
+*.out
+*.toc
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+*.bbl
+*.blg
+
+# OS / Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/

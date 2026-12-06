@@ -1,0 +1,1205 @@
+{
+  "distinct_dois": 173,
+  "queries": [
+    {
+      "queries": [
+        "density-fixed adiabatic connection integrand convexity conjecture weak coupling third-order two-electron proof sign Coulomb"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1063/1.3082285",
+          "title": "The calculation of adiabatic-connection curves from full configuration-interaction densities: Two-electron systems",
+          "year": 2009
+        },
+        {
+          "doi": "10.1063/1.478234",
+          "title": "Correlation energies for some two- and four-electron systems along the adiabatic connection in density functional theory",
+          "year": 1999
+        },
+        {
+          "doi": "10.1063/1.5120853",
+          "title": "Adiabatic connection in density functional theory in two-dimensions: A semi-analytic wavefunction based study for two-electron atomic systems",
+          "year": 2019
+        },
+        {
+          "doi": "10.1142/s0217979201006197",
+          "title": "EXPLORING THE ADIABATIC CONNECTION BETWEEN WEAK- AND STRONG-INTERACTION LIMITS IN DENSITY FUNCTIONAL THEORY",
+          "year": 2001
+        },
+        {
+          "doi": "10.1002/qua.25344",
+          "title": "Study of adiabatic connection in density functional theory with an accurate wavefunction for two‐electron spherical systems",
+          "year": 2017
+        },
+        {
+          "doi": "10.1002/qua.10395",
+          "title": "Exchange‐correlation energies and correlation holes for some two‐ and four‐electron atoms along a nonlinear adiabatic connection in density functional theory",
+          "year": 2003
+        },
+        {
+          "doi": "10.1063/1.1824879",
+          "title": "A study of the adiabatic connection for two-electron systems",
+          "year": 2004
+        },
+        {
+          "doi": "10.1063/1.4929926",
+          "title": "Time-dependent density-functional tight-binding method with the third-order expansion of electron density",
+          "year": 2015
+        },
+        {
+          "doi": "10.1063/5.0263582",
+          "title": "Highly precise values for the energy ratios underlying the Lieb–Oxford bound and the convexity conjecture for the adiabatic connection",
+          "year": 2025
+        },
+        {
+          "doi": "10.1007/s12633-023-02293-x",
+          "title": "Third-Order Elastic Constants of Germanium and Silicon using Adiabatic-Connection Fluctuation-Dissipation Theorem in Random Phase Approximation",
+          "year": 2023
+        },
+        {
+          "doi": "10.1016/0009-2614(84)80057-3",
+          "title": "Proof of a conjecture by Dacre on the symmetry of two-electron integrals",
+          "year": 1984
+        },
+        {
+          "doi": "10.1016/j.physb.2006.01.256",
+          "title": "Charge order, spin order and superconductivity in two-dimensional electron systems: Effect of nearest-neighbor Coulomb interaction",
+          "year": 2006
+        },
+        {
+          "doi": "10.1021/acs.jpca.4c03794",
+          "title": "Application of the Adiabatic Connection Random Phase Approximation to Electron–Nucleus Hyperfine Coupling Constants",
+          "year": 2024
+        },
+        {
+          "doi": "10.1023/a:1012290228733",
+          "title": "Density Profiles in a Classical Coulomb Fluid Near a Dielectric Wall. II. Weak-Coupling Systematic Expansions",
+          "year": 2001
+        },
+        {
+          "doi": "10.1039/d4fd00054d",
+          "title": "Spinless formulation of linearized adiabatic connection approximation and its comparison with the second order N-electron valence state perturbation theory",
+          "year": 2024
+        },
+        {
+          "doi": "10.1063/1.477484",
+          "title": "Electron intracule densities and Coulomb holes from energy-derivative two-electron reduced density matrices",
+          "year": 1998
+        },
+        {
+          "doi": "10.1063/5.0167851",
+          "title": "Second-order adiabatic connection: The theory and application to two electrons in a parabolic confinement",
+          "year": 2023
+        },
+        {
+          "doi": "10.1103/physreva.75.062506",
+          "title": "Adiabatic connection in density-functional theory: Two electrons on the surface of a sphere",
+          "year": 2007
+        },
+        {
+          "doi": "10.1103/physrevb.12.5249",
+          "title": "Charge order and antiferromagnetic order in the Hubbard model with nearest-neighbor Coulomb interaction: Weak coupling",
+          "year": 1975
+        },
+        {
+          "doi": "10.1103/physrevb.80.035312",
+          "title": "Effect of interdot Coulomb repulsion on tunneling current through a double quantum dot system in the weak tunneling limit: Strong electron-phonon coupling",
+          "year": 2009
+        },
+        {
+          "doi": "10.37236/1665",
+          "title": "A Proof of the Two-path Conjecture",
+          "year": 2002
+        },
+        {
+          "doi": "10.37236/5085",
+          "title": "On the Matchings-Jack Conjecture for Jack Connection Coefficients Indexed by Two Single Part Partitions",
+          "year": 2016
+        },
+        {
+          "doi": "10.1075/sll.18.2.02saf",
+          "title": "Weak hand holds in two sign languages and two genres",
+          "year": 2015
+        },
+        {
+          "doi": "10.1080/00927872.2014.917319",
+          "title": "A Proof of Evans’ Convexity Conjecture",
+          "year": 2015
+        },
+        {
+          "doi": "10.1103/physreva.81.012508",
+          "title": "Adiabatic connection at negative coupling strengths",
+          "year": 2010
+        },
+        {
+          "doi": "10.1103/physrevd.104.126005",
+          "title": "Convexity of charged operators in CFTs and the weak gravity conjecture",
+          "year": 2021
+        },
+        {
+          "doi": "10.1103/physrevd.109.l041903",
+          "title": "Newton vs Coulomb in AdS/CFT and the weak gravity conjecture",
+          "year": 2024
+        },
+        {
+          "doi": "10.1142/s0218271817420044",
+          "title": "A proof of the weak gravity conjecture",
+          "year": 2017
+        },
+        {
+          "doi": "10.37236/1271",
+          "title": "Proof of the Alternating Sign Matrix Conjecture",
+          "year": 1995
+        },
+        {
+          "doi": "10.4153/cjm-2004-018-4",
+          "title": "An Elementary Proof of a Weak Exceptional Zero Conjecture",
+          "year": 2004
+        },
+        {
+          "doi": "10.1007/bf00385810",
+          "title": "Proof of a conjecture on partitions of a Boolean lattice",
+          "year": 1991
+        },
+        {
+          "doi": "10.1007/s11083-023-09650-w",
+          "title": "A Proof of the Alternate Thomassé Conjecture for Countable N-Free Posets",
+          "year": 2024
+        },
+        {
+          "doi": "10.1007/s11083-025-09703-2",
+          "title": "Proof of a Conjecture on the Distributivity of Convolution Lattices",
+          "year": 2025
+        },
+        {
+          "doi": "10.1007/s11784-016-0343-7",
+          "title": "Propagating terraces in a proof of the Gibbons conjecture and related results",
+          "year": 2017
+        },
+        {
+          "doi": "10.37236/5797",
+          "title": "Proof of Gessel's $\\gamma$-Positivity Conjecture",
+          "year": 2016
+        },
+        {
+          "doi": "10.37236/6865",
+          "title": "A Short Proof of Moll's Minimal Conjecture",
+          "year": 2017
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T12:57:22.671398+00:00"
+    },
+    {
+      "queries": [
+        "Görling Levy third-order correlation energy two electron Coulomb perturbation theory positive sign convexity weak coupling"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1063/1.1321295",
+          "title": "Low-order scaling local correlation methods II: Splitting the Coulomb operator in linear scaling local second-order Møller–Plesset perturbation theory",
+          "year": 2000
+        },
+        {
+          "doi": "10.1002/qua.560140109",
+          "title": "Approximate fourth‐order perturbation theory of the electron correlation energy",
+          "year": 1978
+        },
+        {
+          "doi": "10.1021/acs.jctc.6c01381",
+          "title": "Simultaneous Treatment of Electron Correlation and Spin–Orbit Coupling with State-Averaged Driven Similarity Renormalization Group Second-Order Perturbation Theory",
+          "year": 2026
+        },
+        {
+          "doi": "10.1063/1.1522570",
+          "title": "Connections between second-order Görling–Levy and many-body perturbation approaches in density functional theory",
+          "year": 2003
+        },
+        {
+          "doi": "10.1063/1.464294",
+          "title": "Correlation energy of the free-electron pair in the second-order perturbation theory",
+          "year": 1993
+        },
+        {
+          "doi": "10.1002/qua.22008",
+          "title": "Third‐order generalized Van Vleck perturbation theory variant of multireference perturbation theory for electron correlation",
+          "year": 2009
+        },
+        {
+          "doi": "10.1002/qua.560480816",
+          "title": "Third-order M�ller-Plesset perturbation theory of electron correlation in infinite systems: A comparison of carbon- and silicon-based polymers",
+          "year": 1993
+        },
+        {
+          "doi": "10.1016/0009-2614(77)85378-5",
+          "title": "Calculation of the correlation energy of molecules by many-body rayleigh-schrödinger perturbation theory up to third order",
+          "year": 1977
+        },
+        {
+          "doi": "10.1021/acs.jctc.4c00458",
+          "title": "Consistent Second-Order Treatment of Spin–Orbit Coupling and Dynamic Correlation in Quasidegenerate N-Electron Valence Perturbation Theory",
+          "year": 2024
+        },
+        {
+          "doi": "10.1021/acs.jctc.8b00731",
+          "title": "Regularized Orbital-Optimized Second-Order Møller–Plesset Perturbation Theory: A Reliable Fifth-Order-Scaling Electron Correlation Model with Orbital Energy Dependent Regularizers",
+          "year": 2018
+        },
+        {
+          "doi": "10.1063/1.2148946",
+          "title": "Third-order multireference perturbation theory: The n-electron valence state perturbation-theory approach",
+          "year": 2006
+        },
+        {
+          "doi": "10.1063/1.439657",
+          "title": "Contribution of triple substitutions to the electron correlation energy in fourth order perturbation theory",
+          "year": 1980
+        },
+        {
+          "doi": "10.1063/1.442175",
+          "title": "Perturbation theory of the electron correlation effects for atomic and molecular properties. Second- and third-order correlation corrections to molecular dipole moments and polarizabilities",
+          "year": 1981
+        },
+        {
+          "doi": "10.1063/1.477269",
+          "title": "Closed-form expression relating the second-order component of the density functional theory correlation energy to its functional derivative",
+          "year": 1998
+        },
+        {
+          "doi": "10.1063/5.0345864",
+          "title": "Analytic energy gradients of constrained nuclear–electronic orbital second-order Møller–Plesset perturbation theory with electron–electron correlation",
+          "year": 2026
+        },
+        {
+          "doi": "10.1088/0305-4470/22/11/020",
+          "title": "'Partitions' in the perturbation theory of n-electron systems. III. The third-order energy",
+          "year": 1989
+        },
+        {
+          "doi": "10.1103/physreva.98.022504",
+          "title": "Dynamic electron-correlation energy in the natural-orbital-functional second-order-Møller-Plesset method from the orbital-invariant perturbation theory",
+          "year": 2018
+        },
+        {
+          "doi": "10.1103/physrevb.88.035120",
+          "title": "Renormalized second-order perturbation theory for the electron correlation energy: Concept, implementation, and benchmarks",
+          "year": 2013
+        },
+        {
+          "doi": "10.1007/bf00533442",
+          "title": "A perturbation treatment for two-electron atomic systems with correlation in zero order",
+          "year": 1969
+        },
+        {
+          "doi": "10.1063/5.0324706",
+          "title": "Weak electron–phonon coupling is insufficient to generate significant CISS in two-terminal transport",
+          "year": 2026
+        },
+        {
+          "doi": "10.1088/0022-3700/19/21/012",
+          "title": "Relativistic perturbation theory. III. A new perturbation approach to the two-electron Dirac-Coulomb equation",
+          "year": 1986
+        },
+        {
+          "doi": "10.1103/physrev.182.244",
+          "title": "High-Order Perturbation Theory for the Bound States of an Electron in a Screened Coulomb Potential",
+          "year": 1969
+        },
+        {
+          "doi": "10.1103/physrevd.25.427",
+          "title": "Effect of renormalization on the large-order behavior of weak- and strong-coupling perturbation theory",
+          "year": 1982
+        },
+        {
+          "doi": "10.1103/physrevd.89.084017",
+          "title": "Lagrangian perturbation theory: Third-order solution for general dark energy models",
+          "year": 2014
+        },
+        {
+          "doi": "10.1103/physrevlett.67.3614",
+          "title": "Sign of the coupling betweenT-violating ground states in second-order perturbation theory",
+          "year": 1991
+        },
+        {
+          "doi": "10.1080/00268976.2017.1422811",
+          "title": "Excitation energies from Görling–Levy perturbation theory along the range-separated adiabatic connection",
+          "year": 2018
+        },
+        {
+          "doi": "10.1103/physrevb.12.5249",
+          "title": "Charge order and antiferromagnetic order in the Hubbard model with nearest-neighbor Coulomb interaction: Weak coupling",
+          "year": 1975
+        },
+        {
+          "doi": "10.1103/physrevb.47.13105",
+          "title": "Correlation-energy functional and its high-density limit obtained from a coupling-constant perturbation expansion",
+          "year": 1993
+        },
+        {
+          "doi": "10.14232/ejqtde.2009.1.9",
+          "title": "Multiple positive solutions for nonlinear third order general two-point boundary value problems",
+          "year": 2009
+        },
+        {
+          "doi": "10.14232/ejqtde.2013.1.30",
+          "title": "Existence of positive solution for a third-order three-point BVP with sign-changing Green's function",
+          "year": 2013
+        },
+        {
+          "doi": "10.7498/aps.40.1034",
+          "title": "PERTURBATION SOLUTION FOR ELECTRON SCATTERED BY COULOMB POTENTIAL IN A WEAK LASER FIELD",
+          "year": 1991
+        },
+        {
+          "doi": "10.1103/physreva.52.r1808",
+          "title": "Correlation-energy density-functional formulas from correlating first-order density matrices",
+          "year": 1995
+        },
+        {
+          "doi": "10.1103/physrevb.47.1167",
+          "title": "Expectation values in density-functional theory, and kinetic contribution to the exchange-correlation energy",
+          "year": 1993
+        },
+        {
+          "doi": "10.1016/s0166-1280(99)00438-8",
+          "title": "Adiabatic perturbation theory for Van der Waals coefficients",
+          "year": 2000
+        },
+        {
+          "doi": "10.1103/physreva.45.1509",
+          "title": "Requirements for correlation energy density functionals from coordinate transformations",
+          "year": 1992
+        },
+        {
+          "doi": "10.1103/physreva.50.196",
+          "title": "Exact Kohn-Sham scheme based on perturbation theory",
+          "year": 1994
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T12:57:23.890390+00:00"
+    },
+    {
+      "queries": [
+        "two electron natural amplitudes wave function sign weakly correlated Coulomb sign natural orbital occupation Giesbertz van Leeuwen"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1063/1.4820418",
+          "title": "Long-range interactions and the sign of natural amplitudes in two-electron systems",
+          "year": 2013
+        },
+        {
+          "doi": "10.1063/1.4875338",
+          "title": "Compact two-electron wave function for bond dissociation and Van der Waals interactions: A natural amplitude assessment",
+          "year": 2014
+        },
+        {
+          "doi": "10.1063/1.2222360",
+          "title": "Wigner molecules: Natural orbitals of strongly correlated two-electron harmonium",
+          "year": 2006
+        },
+        {
+          "doi": "10.1063/1.4801431",
+          "title": "A natural orbital analysis of the long range behavior of chemical bonding and van der Waals interaction in singlet H2: The issue of zero natural orbital occupation numbers",
+          "year": 2013
+        },
+        {
+          "doi": "10.1021/ct1003548",
+          "title": "Electron Localization Function at the Correlated Level: A Natural Orbital Formulation",
+          "year": 2010
+        },
+        {
+          "doi": "10.1021/ct2001123",
+          "title": "Electron Localization Function at the Correlated Level: A Natural Orbital Formulation",
+          "year": 2011
+        },
+        {
+          "doi": "10.1063/1.4820419",
+          "title": "Natural occupation numbers: When do they vanish?",
+          "year": 2013
+        },
+        {
+          "doi": "10.1103/physreva.85.034501",
+          "title": "Series expansions for an exact two-electron wave function in terms of Löwdin's renormalized natural orbitals",
+          "year": 2012
+        },
+        {
+          "doi": "10.1007/s002140050063",
+          "title": "Density matrix averaged atomic natural orbital (ANO) basis sets for correlated molecular wave functions",
+          "year": 1995
+        },
+        {
+          "doi": "10.1063/1.1669644",
+          "title": "Natural Occupation Amplitudes of Helium-Atom S-Type Wavefunctions",
+          "year": 1968
+        },
+        {
+          "doi": "10.1063/1.4793740",
+          "title": "Oscillator strengths of electronic excitations with response theory using phase including natural orbital functionals",
+          "year": 2013
+        },
+        {
+          "doi": "10.1063/1.4940919",
+          "title": "Natural occupation numbers in two-electron quantum rings",
+          "year": 2016
+        },
+        {
+          "doi": "10.1103/physrev.167.116",
+          "title": "Natural Expansion of a Many-Electron Wave Function",
+          "year": 1968
+        },
+        {
+          "doi": "10.1016/j.cplett.2013.11.038",
+          "title": "Are natural orbitals useful for generating an efficient expansion of the wave function?",
+          "year": 2014
+        },
+        {
+          "doi": "10.1063/1.3426319",
+          "title": "Aufbau derived from a unified treatment of occupation numbers in Hartree–Fock, Kohn–Sham, and natural orbital theories with the Karush–Kuhn–Tucker conditions for the inequality constraints ni≤1 and ni≥",
+          "year": 2010
+        },
+        {
+          "doi": "10.1075/sll.10.1.03eft",
+          "title": "Feature-based natural language processing for GSL synthesis",
+          "year": 2007
+        },
+        {
+          "doi": "10.1103/physreva.61.022716",
+          "title": "Dynamic wave-packet scattering in autoionizing two-electron atoms",
+          "year": 2000
+        },
+        {
+          "doi": "10.1103/physrevb.79.245306",
+          "title": "Nonequilibrium Green’s function approach to strongly correlated few-electron quantum dots",
+          "year": 2009
+        },
+        {
+          "doi": "10.1353/sls.1984.0014",
+          "title": "Natural Phonetic Processes Underlie Historical Change & Register Variation in American Sign Language",
+          "year": 1984
+        },
+        {
+          "doi": "10.5194/nhess-4-669-2004",
+          "title": "Magnitude and sign scaling in power-law correlated geoelectrical time series measured in southern Italy",
+          "year": 2004
+        },
+        {
+          "doi": "10.54254/2753-8818/55/20240206",
+          "title": "A study of sign-changing Poisson-type equations in two configurations",
+          "year": 2024
+        },
+        {
+          "doi": "10.7753/ijcatr1308.1004",
+          "title": "Two-Way Tamil to Indian Sign Language Translator Using Mediapipe and Natural Language Processing",
+          "year": 2024
+        },
+        {
+          "doi": "10.1007/bf00134469",
+          "title": "Two kinds of null arguments in American Sign Language",
+          "year": 1986
+        },
+        {
+          "doi": "10.1016/j.cub.2004.08.041",
+          "title": "Natural Selection: Sign, Sign, Everywhere a Sign",
+          "year": 2004
+        },
+        {
+          "doi": "10.1075/sll.18.2.02saf",
+          "title": "Weak hand holds in two sign languages and two genres",
+          "year": 2015
+        },
+        {
+          "doi": "10.1093/fmls/38.2.237-a",
+          "title": "Review: In Pursuit of the Natural Sign: Azorin and the Poetics of Ekphrasis * Gayana Jurkevich: In Pursuit of the Natural Sign: Azorin and the Poetics of Ekphrasis",
+          "year": 2002
+        },
+        {
+          "doi": "10.1097/bto.0b013e3181c3e986",
+          "title": "SIGN Response to Natural Disasters",
+          "year": 2009
+        },
+        {
+          "doi": "10.1353/sls.1979.0006",
+          "title": "Natural Constraints in Sign Language Phonology: Data from Anatomy",
+          "year": 1979
+        },
+        {
+          "doi": "10.1353/sls.1989.0016",
+          "title": "Artificial versus Natural Sign Development: A Response to Rasmus & Allen",
+          "year": 1989
+        },
+        {
+          "doi": "10.1353/sls.2002.0017",
+          "title": "The Study of Natural Sign Language in Eighteenth-Century France",
+          "year": 2002
+        },
+        {
+          "doi": "10.1353/sls.2011.0014",
+          "title": "Features and Natural Classes in ASL Handshapes",
+          "year": 2011
+        },
+        {
+          "doi": "10.17706/jcp.13.1.69-76",
+          "title": "Circular Traffic Sign Detection in Natural Scenes",
+          "year": 2018
+        },
+        {
+          "doi": "10.2307/2107616",
+          "title": "Natural Sciences as Textual Interpretation: The Hermeneutics of the Natural Sign",
+          "year": 1984
+        },
+        {
+          "doi": "10.31579/2693-2156/036",
+          "title": "Camel-Hump T-Wave, Tee-Pee Sign, and Wavy Triple Sign (Yasser’s Sign) with Hypocalcemia and Hyperkalemia in Covid-19 Pneumonia with Lacunar Infarction",
+          "year": 2022
+        },
+        {
+          "doi": "10.36879/jcmi.19.000112",
+          "title": "The “double wall” sign: A helpful sign for the diagnosis of orbital hydatidosis",
+          "year": 2019
+        },
+        {
+          "doi": "10.1075/sll.4.12.15cra",
+          "title": "SignPhon",
+          "year": 2001
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T12:57:23.406953+00:00"
+    },
+    {
+      "queries": [
+        "two-electron singlets sign of third order perturbation correlation energy MP3 electron pairs helium high density expansion"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1063/1.478959",
+          "title": "Exact high-density limit of correlation potential for two-electron density",
+          "year": 1999
+        },
+        {
+          "doi": "10.1021/acs.jctc.6c01013",
+          "title": "Dynamic Electron Correlation Energy for Multireference Wave Function Methods from One- and Two-Electron Reduced Density Matrices",
+          "year": 2026
+        },
+        {
+          "doi": "10.1063/1.4790613",
+          "title": "High-density correlation energy expansion of the one-dimensional uniform electron gas",
+          "year": 2013
+        },
+        {
+          "doi": "10.1002/qua.560140109",
+          "title": "Approximate fourth‐order perturbation theory of the electron correlation energy",
+          "year": 1978
+        },
+        {
+          "doi": "10.1063/1.464294",
+          "title": "Correlation energy of the free-electron pair in the second-order perturbation theory",
+          "year": 1993
+        },
+        {
+          "doi": "10.1063/1.4929926",
+          "title": "Time-dependent density-functional tight-binding method with the third-order expansion of electron density",
+          "year": 2015
+        },
+        {
+          "doi": "10.1103/physrevb.47.13105",
+          "title": "Correlation-energy functional and its high-density limit obtained from a coupling-constant perturbation expansion",
+          "year": 1993
+        },
+        {
+          "doi": "10.1103/physrevb.75.153306",
+          "title": "Correlation energy in a spin-polarized two-dimensional electron liquid in the high-density limit",
+          "year": 2007
+        },
+        {
+          "doi": "10.1103/physrevlett.105.113001",
+          "title": "Invariance of the Correlation Energy at High Density and Large Dimension in Two-Electron Systems",
+          "year": 2010
+        },
+        {
+          "doi": "10.3390/atoms10040135",
+          "title": "Fock Expansion for Two-Electron Atoms: High-Order Angular Coefficients",
+          "year": 2022
+        },
+        {
+          "doi": "10.1002/qua.22008",
+          "title": "Third‐order generalized Van Vleck perturbation theory variant of multireference perturbation theory for electron correlation",
+          "year": 2009
+        },
+        {
+          "doi": "10.1002/qua.560480816",
+          "title": "Third-order M�ller-Plesset perturbation theory of electron correlation in infinite systems: A comparison of carbon- and silicon-based polymers",
+          "year": 1993
+        },
+        {
+          "doi": "10.1007/bf00533442",
+          "title": "A perturbation treatment for two-electron atomic systems with correlation in zero order",
+          "year": 1969
+        },
+        {
+          "doi": "10.1016/j.cplett.2004.08.043",
+          "title": "Change in analytic structure of first-order density matrix as a functional of electron density due to inter-particle correlation: a two-electron model example",
+          "year": 2004
+        },
+        {
+          "doi": "10.1016/j.cplett.2006.07.081",
+          "title": "Two new unitary-invariant and size-consistent perturbation theoretical approaches to the electron correlation energy",
+          "year": 2006
+        },
+        {
+          "doi": "10.1063/1.1731129",
+          "title": "Second-Order Perturbation Energy of the Two-Electron Atom",
+          "year": 1960
+        },
+        {
+          "doi": "10.1063/1.2148946",
+          "title": "Third-order multireference perturbation theory: The n-electron valence state perturbation-theory approach",
+          "year": 2006
+        },
+        {
+          "doi": "10.1063/1.439657",
+          "title": "Contribution of triple substitutions to the electron correlation energy in fourth order perturbation theory",
+          "year": 1980
+        },
+        {
+          "doi": "10.1063/1.442175",
+          "title": "Perturbation theory of the electron correlation effects for atomic and molecular properties. Second- and third-order correlation corrections to molecular dipole moments and polarizabilities",
+          "year": 1981
+        },
+        {
+          "doi": "10.1063/5.0345864",
+          "title": "Analytic energy gradients of constrained nuclear–electronic orbital second-order Møller–Plesset perturbation theory with electron–electron correlation",
+          "year": 2026
+        },
+        {
+          "doi": "10.1088/1674-1056/22/1/013101",
+          "title": "Effect of electron correlation on high-order harmonic generation in helium model atom",
+          "year": 2013
+        },
+        {
+          "doi": "10.1103/physrev.106.364",
+          "title": "Correlation Energy of an Electron Gas at High Density",
+          "year": 1957
+        },
+        {
+          "doi": "10.1103/physrev.106.372",
+          "title": "Correlation Energy of an Electron Gas at High Density",
+          "year": 1957
+        },
+        {
+          "doi": "10.1103/physreva.52.r1805",
+          "title": "Expression of the exact electron-correlation-energy density functional in terms of first-order density matrices",
+          "year": 1995
+        },
+        {
+          "doi": "10.1103/physreva.98.022504",
+          "title": "Dynamic electron-correlation energy in the natural-orbital-functional second-order-Møller-Plesset method from the orbital-invariant perturbation theory",
+          "year": 2018
+        },
+        {
+          "doi": "10.1103/physrevb.14.2371",
+          "title": "High-density expansion of the electron-gas correlation function",
+          "year": 1976
+        },
+        {
+          "doi": "10.1103/physrevb.50.14791",
+          "title": "Electron correlation in extended systems: Fourth-order many-body perturbation theory and density-functional methods applied to an infinite chain of hydrogen atoms",
+          "year": 1994
+        },
+        {
+          "doi": "10.1103/physrevb.70.073101",
+          "title": "Spin-resolved second-order correlation energy of the two-dimensional uniform electron gas",
+          "year": 2004
+        },
+        {
+          "doi": "10.1103/physrevb.88.035120",
+          "title": "Renormalized second-order perturbation theory for the electron correlation energy: Concept, implementation, and benchmarks",
+          "year": 2013
+        },
+        {
+          "doi": "10.1070/qe1995v025n03abeh000340",
+          "title": "Determination of the third-order correlation function by noncollinear two-beam third-harmonic generation",
+          "year": 1995
+        },
+        {
+          "doi": "10.1088/0031-8949/42/2/011",
+          "title": "Electron correlation in two-electron processes in helium induced by fast projectiles",
+          "year": 1990
+        },
+        {
+          "doi": "10.1093/oxfordjournals.jmicro.a050480",
+          "title": "Electron Energy Loss Spectroscopy of Helium Injected in Aluminum at High Temperature",
+          "year": 1984
+        },
+        {
+          "doi": "10.1103/physrevb.22.187",
+          "title": "Effect of electron correlation on the high-frequency conductivity of electron liquids on a liquid helium surface",
+          "year": 1980
+        },
+        {
+          "doi": "10.37547/ajast/volume04issue05-11",
+          "title": "TWO-ELECTRON IMPURITY CENTERS WITH NEGATIVE CORRELATION ENERGY",
+          "year": 2024
+        },
+        {
+          "doi": "10.1016/j.hedp.2010.12.001",
+          "title": "Using the X-ray free-electron laser to drive a photo-pumped helium-like neon X-ray laser at 23 nm",
+          "year": 2011
+        },
+        {
+          "doi": "10.1016/j.hedp.2024.101107",
+          "title": "Isofield plasma expansion in kJ petawatt laser-driven ion acceleration with a tailored fast electron temperature",
+          "year": 2024
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T12:57:24.679187+00:00"
+    },
+    {
+      "queries": [
+        "adiabatic connection helium isoelectronic series curvature two electron fixed density high density correlation expansion Hooke atom convexity"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1063/1.2965531",
+          "title": "Adiabatic connection forms in density functional theory: H2 and the He isoelectronic series",
+          "year": 2008
+        },
+        {
+          "doi": "10.1063/1.1862237",
+          "title": "Electron correlation in Hooke’s law atom in the high-density limit",
+          "year": 2005
+        },
+        {
+          "doi": "10.1063/1.478959",
+          "title": "Exact high-density limit of correlation potential for two-electron density",
+          "year": 1999
+        },
+        {
+          "doi": "10.1063/1.478234",
+          "title": "Correlation energies for some two- and four-electron systems along the adiabatic connection in density functional theory",
+          "year": 1999
+        },
+        {
+          "doi": "10.1063/1.5120853",
+          "title": "Adiabatic connection in density functional theory in two-dimensions: A semi-analytic wavefunction based study for two-electron atomic systems",
+          "year": 2019
+        },
+        {
+          "doi": "10.1002/qua.10395",
+          "title": "Exchange‐correlation energies and correlation holes for some two‐ and four‐electron atoms along a nonlinear adiabatic connection in density functional theory",
+          "year": 2003
+        },
+        {
+          "doi": "10.1063/1.1520136",
+          "title": "Electron correlation and noninteracting v-representability in density functional theory: The Be isoelectronic series",
+          "year": 2002
+        },
+        {
+          "doi": "10.1063/1.1824877",
+          "title": "Exchange-correlation potentials for high-electron-density ions in the Be isoelectronic series",
+          "year": 2004
+        },
+        {
+          "doi": "10.1002/qua.25344",
+          "title": "Study of adiabatic connection in density functional theory with an accurate wavefunction for two‐electron spherical systems",
+          "year": 2017
+        },
+        {
+          "doi": "10.1007/s10910-010-9780-5",
+          "title": "Mathematical aspects of the LCAO MO first order density function (4): a discussion on the connection of Taylor series expansion of electronic density (TSED) function with the holographic electron density theorem (HEDT) and the Hohenberg-Kohn theorem (HKT)",
+          "year": 2011
+        },
+        {
+          "doi": "10.1016/0167-5087(82)90408-2",
+          "title": "Correlation in two-electron spectra: MCHF calculations along the helium isoelectronic sequence",
+          "year": 1982
+        },
+        {
+          "doi": "10.1016/s0009-2614(99)00640-5",
+          "title": "Connections between the correlation potential and the static correlation kernel for two-electron densities in high-density limit",
+          "year": 1999
+        },
+        {
+          "doi": "10.1021/ct500660k",
+          "title": "Analytical Double-Hybrid Density Functional Based on the Polynomial Series Expansion of Adiabatic Connection: A Quadratic Approximation",
+          "year": 2015
+        },
+        {
+          "doi": "10.1063/1.4790613",
+          "title": "High-density correlation energy expansion of the one-dimensional uniform electron gas",
+          "year": 2013
+        },
+        {
+          "doi": "10.1103/physrevb.14.2371",
+          "title": "High-density expansion of the electron-gas correlation function",
+          "year": 1976
+        },
+        {
+          "doi": "10.1016/j.cplett.2008.04.055",
+          "title": "Vortex dynamics in the current–density of helium atom evolving in a time-dependent magnetic field: Exchange–correlation functionals of time-dependent current–density functional theory",
+          "year": 2008
+        },
+        {
+          "doi": "10.1016/s0009-2614(00)00674-6",
+          "title": "The correlation energy in terms of density moments along the adiabatic connection in the density functional theory",
+          "year": 2000
+        },
+        {
+          "doi": "10.1016/s0009-2614(97)01206-2",
+          "title": "Fast evaluation of density functional exchange-correlation terms using the expansion of the electron density in auxiliary basis sets",
+          "year": 1997
+        },
+        {
+          "doi": "10.1023/a:1023256000287",
+          "title": "Kinetic Energy Density of the Two-Electron Hookean Atom in Terms of the Ground-State Electron Density",
+          "year": 2003
+        },
+        {
+          "doi": "10.1063/1.438780",
+          "title": "The isoelectronic energy–density relationship in atoms:2-36 electron series",
+          "year": 1979
+        },
+        {
+          "doi": "10.1063/1.5064587",
+          "title": "Study leads to new cost-effective adiabatic connection methods for electron correlation energies",
+          "year": 2018
+        },
+        {
+          "doi": "10.1088/0143-0807/29/3/012",
+          "title": "The helium atom and isoelectronic ions in two dimensions",
+          "year": 2008
+        },
+        {
+          "doi": "10.1088/1742-6596/193/1/012127",
+          "title": "Electron-electron interaction and tunnel density of states at the Fermi level in high-density two-dimensional electron system",
+          "year": 2009
+        },
+        {
+          "doi": "10.1103/physreva.43.1223",
+          "title": "Density-driven self-consistent-field method: Density-constrained correlation energies in the helium series",
+          "year": 1991
+        },
+        {
+          "doi": "10.1103/physreva.43.4637",
+          "title": "Density-functional exchange correlation through coordinate scaling in adiabatic connection and correlation hole",
+          "year": 1991
+        },
+        {
+          "doi": "10.1103/physreva.54.1328",
+          "title": "Local-density approximation, hierarchy of equations, functional expansion, and adiabatic connection in current-density-functional theory",
+          "year": 1996
+        },
+        {
+          "doi": "10.1103/physreva.67.022509",
+          "title": "Exact density matrix for a two-electron model atom and approximate proposals for realistic two-electron systems",
+          "year": 2003
+        },
+        {
+          "doi": "10.1103/physreva.75.062506",
+          "title": "Adiabatic connection in density-functional theory: Two electrons on the surface of a sphere",
+          "year": 2007
+        },
+        {
+          "doi": "10.1016/0042-207x(85)90450-6",
+          "title": "Metastable atom density in helium, neon and argon discharges",
+          "year": 1985
+        },
+        {
+          "doi": "10.1016/0375-9601(95)00141-o",
+          "title": "Angular eigenvalues and some classical probability density functions for the helium isoelectronic sequence",
+          "year": 1995
+        },
+        {
+          "doi": "10.1049/el:19700202",
+          "title": "Correlation of electrical power and optical oscillations in low-density helium plasma",
+          "year": 1970
+        },
+        {
+          "doi": "10.1103/physreva.12.768",
+          "title": "Variational calculation of the single-particle density matrix and momentum density for the helium ground-state isoelectronic sequence",
+          "year": 1975
+        },
+        {
+          "doi": "10.1134/s0018151x19030167",
+          "title": "Density and Adiabatic Compressibility of LiF + KBr Mixtures in the Two-Phase Region",
+          "year": 2019
+        },
+        {
+          "doi": "10.1016/j.hedp.2010.12.001",
+          "title": "Using the X-ray free-electron laser to drive a photo-pumped helium-like neon X-ray laser at 23 nm",
+          "year": 2011
+        },
+        {
+          "doi": "10.1016/j.hedp.2013.11.001",
+          "title": "Equation of state calculations based on the self-consistent ion-sphere and ion-correlation average atom models",
+          "year": 2014
+        },
+        {
+          "doi": "10.1016/j.hedp.2024.101107",
+          "title": "Isofield plasma expansion in kJ petawatt laser-driven ion acceleration with a tailored fast electron temperature",
+          "year": 2024
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T12:57:26.579927+00:00"
+    },
+    {
+      "queries": [
+        "Görling Levy correlation energy density functional theory formal perturbation expansion third order fixed electron density coupling constant exact conditions"
+      ],
+      "candidates": [],
+      "errors": [
+        {
+          "query": "Görling Levy correlation energy density functional theory formal perturbation expansion third order fixed electron density coupling constant exact conditions",
+          "provider": "Crossref",
+          "reason": "rate_limited_provider_paused",
+          "http_status": 429,
+          "retry_after_seconds": 60.0
+        }
+      ],
+      "utc": "2026-11-26T12:57:24.310093+00:00"
+    },
+    {
+      "queries": [
+        "Correlation-energy functional and its high-density limit obtained from a coupling-constant perturbation expansion Görling Levy"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1103/physrevb.47.13105",
+          "title": "Correlation-energy functional and its high-density limit obtained from a coupling-constant perturbation expansion",
+          "year": 1993
+        },
+        {
+          "doi": "10.1063/1.1522570",
+          "title": "Connections between second-order Görling–Levy and many-body perturbation approaches in density functional theory",
+          "year": 2003
+        },
+        {
+          "doi": "10.1063/1.478959",
+          "title": "Exact high-density limit of correlation potential for two-electron density",
+          "year": 1999
+        },
+        {
+          "doi": "10.1063/1.473369",
+          "title": "Hybrid schemes combining the Hartree–Fock method and density-functional theory: Underlying formalism and properties of correlation functionals",
+          "year": 1997
+        },
+        {
+          "doi": "10.1063/1.477138",
+          "title": "Coupling-constant dependence of the density functional correlation energy",
+          "year": 1998
+        },
+        {
+          "doi": "10.1063/1.477269",
+          "title": "Closed-form expression relating the second-order component of the density functional theory correlation energy to its functional derivative",
+          "year": 1998
+        },
+        {
+          "doi": "10.1103/physrevb.59.7367",
+          "title": "High-density expansion of correlation energy and its extrapolation to the metallic density region",
+          "year": 1999
+        },
+        {
+          "doi": "10.1063/1.1453952",
+          "title": "Accurate correlation potentials from integral formulation of density functional perturbation theory",
+          "year": 2002
+        },
+        {
+          "doi": "10.1080/00268976.2015.1096424",
+          "title": "The coupling constant averaged exchange–correlation energy density",
+          "year": 2015
+        },
+        {
+          "doi": "10.1103/physreva.52.r1808",
+          "title": "Correlation-energy density-functional formulas from correlating first-order density matrices",
+          "year": 1995
+        },
+        {
+          "doi": "10.1103/physrevb.47.1167",
+          "title": "Expectation values in density-functional theory, and kinetic contribution to the exchange-correlation energy",
+          "year": 1993
+        },
+        {
+          "doi": "10.1007/jhep12(2014)019",
+          "title": "On perturbation theory improved by strong coupling expansion",
+          "year": 2014
+        },
+        {
+          "doi": "10.1023/a:1020170626399",
+          "title": "Spectral Shift Function of the Schrödinger Operator in the Large Coupling Constant Limit",
+          "year": 2002
+        },
+        {
+          "doi": "10.1103/physreva.45.1509",
+          "title": "Requirements for correlation energy density functionals from coordinate transformations",
+          "year": 1992
+        },
+        {
+          "doi": "10.1103/physrevb.53.969",
+          "title": "Approach to density-functional ionization energy",
+          "year": 1996
+        },
+        {
+          "doi": "10.1103/physreva.53.3140",
+          "title": "Density-functional exchange identity from coordinate scaling",
+          "year": 1996
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T13:03:13.068445+00:00"
+    },
+    {
+      "queries": [
+        "Seven useful questions in density functional theory Crisostomo Burke convex adiabatic connection conjecture"
+      ],
+      "candidates": [
+        {
+          "doi": "10.1007/s11005-023-01665-z",
+          "title": "Seven useful questions in density functional theory",
+          "year": 2023
+        },
+        {
+          "doi": "10.1016/s0009-2614(00)00674-6",
+          "title": "The correlation energy in terms of density moments along the adiabatic connection in the density functional theory",
+          "year": 2000
+        },
+        {
+          "doi": "10.1021/ct8005776",
+          "title": "Potential-Driven Adiabatic Connection in Density Functional Theory",
+          "year": 2009
+        },
+        {
+          "doi": "10.1063/1.477701",
+          "title": "Generalized adiabatic connection in density functional theory",
+          "year": 1998
+        },
+        {
+          "doi": "10.1103/physreva.54.1328",
+          "title": "Local-density approximation, hierarchy of equations, functional expansion, and adiabatic connection in current-density-functional theory",
+          "year": 1996
+        },
+        {
+          "doi": "10.1103/physreva.56.1646",
+          "title": "Coordinate scaling and adiabatic-connection formulation in density-functional theory",
+          "year": 1997
+        },
+        {
+          "doi": "10.1103/physreva.75.062506",
+          "title": "Adiabatic connection in density-functional theory: Two electrons on the surface of a sphere",
+          "year": 2007
+        },
+        {
+          "doi": "10.1103/physrevb.102.235118",
+          "title": "Adiabatic connection in spin-current density functional theory",
+          "year": 2020
+        },
+        {
+          "doi": "10.1103/physrevb.93.205140",
+          "title": "Connection formulas for thermal density functional theory",
+          "year": 2016
+        },
+        {
+          "doi": "10.1103/physreva.79.064503",
+          "title": "Adiabatic connection in the low-density limit",
+          "year": 2009
+        },
+        {
+          "doi": "10.1103/physrevb.109.195120",
+          "title": "Exact conditions for ensemble density functional theory",
+          "year": 2024
+        },
+        {
+          "doi": "10.1103/q7dh-ccch",
+          "title": "Ensemble Time-Dependent Density Functional Theory",
+          "year": 2026
+        }
+      ],
+      "errors": [],
+      "utc": "2026-11-26T13:02:08.485767+00:00"
+    }
+  ],
+  "verify_counts": {
+    "accepted_count": 8,
+    "attempted_count": 8,
+    "input_count": 8,
+    "unprocessed_count": 0,
+    "abstract_complete_count": 2,
+    "abstract_missing_count": 1,
+    "abstract_partial_count": 5
+  },
+  "verified": [
+    {
+      "doi": "10.1063/1.3082285",
+      "title": "The calculation of adiabatic-connection curves from full configuration-interaction densities: Two-electron systems",
+      "year": 2009,
+      "abstract_status": "unassessed_abstract"
+    },
+    {
+      "doi": "10.1063/5.0263582",
+      "title": "Highly precise values for the energy ratios underlying the Lieb–Oxford bound and the convexity conjecture for the adiabatic connection",
+      "year": 2025,
+      "abstract_status": "unassessed_abstract"
+    },
+    {
+      "doi": "10.1063/1.1824879",
+      "title": "A study of the adiabatic connection for two-electron systems",
+      "year": 2004,
+      "abstract_status": "complete_author_abstract"
+    },
+    {
+      "doi": "10.1063/1.2965531",
+      "title": "Adiabatic connection forms in density functional theory: H2 and the He isoelectronic series",
+      "year": 2008,
+      "abstract_status": "complete_author_abstract"
+    },
+    {
+      "doi": "10.1063/1.478234",
+      "title": "Correlation energies for some two- and four-electron systems along the adiabatic connection in density functional theory",
+      "year": 1999,
+      "abstract_status": "unassessed_abstract"
+    },
+    {
+      "doi": "10.1063/1.4820418",
+      "title": "Long-range interactions and the sign of natural amplitudes in two-electron systems",
+      "year": 2013,
+      "abstract_status": "unassessed_abstract"
+    },
+    {
+      "doi": "10.1103/physrevb.47.13105",
+      "title": "Correlation-energy functional and its high-density limit obtained from a coupling-constant perturbation expansion",
+      "year": 1993,
+      "abstract_status": "missing_abstract"
+    },
+    {
+      "doi": "10.1063/1.478959",
+      "title": "Exact high-density limit of correlation potential for two-electron density",
+      "year": 1999,
+      "abstract_status": "unassessed_abstract"
+    }
+  ],
+  "reviewed_full_text": [
+    {
+      "title": "Wu 2026 v1",
+      "url": "https://doi.org/10.26434/chemrxiv.15008317/v1",
+      "sections": "Implications and scope; S18.1; S19.1; S21.5-S21.7"
+    },
+    {
+      "title": "Seven useful questions in density functional theory",
+      "url": "https://ar5iv.labs.arxiv.org/html/2207.05794",
+      "sections": "3. Must adiabatic connection curves be convex? Eqs 27-29"
+    },
+    {
+      "title": "Long-range interactions and the sign of natural amplitudes in two-electron systems",
+      "url": "https://ar5iv.labs.arxiv.org/html/1306.4556",
+      "sections": "II-IV"
+    },
+    {
+      "title": "Moller-Plesset and Density-Fixed Adiabatic Connections for a Model Diatomic System at Different Correlation Regimes",
+      "url": "https://doi.org/10.1021/acs.jctc.3c00529",
+      "sections": "Abstract, Figure 2 and discussion"
+    }
+  ]
+}

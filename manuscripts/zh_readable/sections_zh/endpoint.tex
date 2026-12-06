@@ -1,0 +1,87 @@
+\section{定理三：有限光滑势的物理端点密度}\label{sec:physical}
+
+\begin{roadmap}[本节证明路线图（4 步）]
+定理~\ref{thm:hard} 得到的紧支撑密度 $n$ 在两管之间为零，而任何有限光滑势的真实量子基态密度都必须处处严格大于零。如何跨越这一鸿沟？我们不强行求解密度反演偏微分方程，而是采用“光滑罚势变分 $\to$ 强 $H^1$ 收敛 $\to$ 重建精确同密度试探态”的四步路线：
+\textbf{步骤 1}：在 $\lambda=1$ 最小化带高斯核密度罚项的凸泛函 $\mathcal{J}_M(\Gamma)$，一阶极值条件自动吐出光滑局域势 $v_M$ 及其唯一基态密度 $n_M$；
+\textbf{步骤 2}：利用能量饱和夹逼证出 $\Psi_M\to\Psi_*$ 强 $H^1(\mathbb{R}^6)$ 收敛，再借 Hilbert 值 Sobolev 范数链式法则推出 $\sqrt{n_M}\to\sqrt{n}$ 强 $H^1(\mathbb{R}^3)$ 收敛；
+\textbf{步骤 3}：用光滑分割 $w_A+w_B=1$ 对每个有限 $M$ 重建精确保持同一个 $n_M$ 的两套纯试探态（传递上界），并用紧性与 Fatou 引理传递下界，从而对所有充分大的有限 $M$ 保留两个严格异号差分；
+\textbf{步骤 4}：用绕开库仑碰撞奇点的质心联合平移 $U_t\Psi(x,y)=\Psi(x+t,y+t)$ 与 Riesz 谱投影，证明 $n_M\in C^\infty(\mathbb{R}^3)$ 且处处严格正。
+\end{roadmap}
+
+\begin{theorem}[物理 $\lambda=1$ 基态密度的混合曲率]\label{thm:physical}
+存在光滑实局域束缚势 $v$，使裸库仑哈密顿量 $T+|x-y|^{-1}+v(x)+v(y)$ 的两电子自旋单态基态密度 $n_*$ 属于 $C^\infty(\mathbb{R}^3)$ 且对所有 $x\in\mathbb{R}^3$ 严格满足 $n_*(x)>0$；同时对这同一个密度 $n_*$，存在 $h>0$（$6h\le 1$）使
+\begin{equation}\label{eq:endpoint-cells}
+ C_{0,h}[n_*]<0<C_{0,2h}[n_*].
+\end{equation}
+\end{theorem}
+
+\begin{proof}
+取定理~\ref{thm:hard} 最终坐标缩放后的密度与短步长，仍记为 $n$ 与 $h$（满足 $6h\le 1$）；相应地将两管、轴向奇函数 $g_J(\gamma x)$ 及试探态 $\gamma^3\Psi_X(\gamma x,\gamma y)$、$\gamma^3\Psi_I(\gamma x,\gamma y)$ 一并按 $\gamma$ 缩放，下文仍简记为 $g_J,\Psi_X,\Psi_I$。记 $G$ 为两管的有限对称群（由单管端峰反射与 $D_{2d}$ 两管互换生成）。
+
+\pstep{1}{构造高斯核罚项变分问题，导出真实光滑局域势 $v_M$}
+取非负偶函数 $\omega_{\mathrm{wall}}\in C_c^\infty(\mathbb{R})$，支撑严格落在缩放后两管之间的真空带内且在中面 $x_3=0$ 附近严格为正。令 $v_0(x)=|x|^2$、$k(x)=e^{-|x|^2}$、$V=|x-y|^{-1}$，定义
+\[
+ N(v)=v(x)+v(y),\qquad D_k(f)=\iint_{\mathbb{R}^6} k(x-y)f(x)f(y)\,dx\,dy.
+\]
+因 $\widehat{k}(p)=\pi^{3/2}e^{-|p|^2/4}>0$，$D_k$ 在实 $L^1(\mathbb{R}^3)$ 上连续且严格正定（$D_k(f)=0\Rightarrow f=0$）。对任意参数 $M>0$，在空间对称的归一化两电子密度矩阵 $\Gamma$ 上最小化凸泛函
+\begin{equation}\label{eq:penalty-functional}
+ \mathcal{J}_M(\Gamma)=\operatorname{Tr}\big[(T+V+N(v_0))\Gamma\big]
+ + M^2\int_{\mathbb{R}^3}\omega_{\mathrm{wall}}(x_3)n_\Gamma(x)\,dx + M D_k(n_\Gamma-n).
+\end{equation}
+取密度为 $n$ 的 $F_1[n]$ 近极小态作比较，其两项罚项均为零，故 $\inf\mathcal{J}_M\le E_*:=F_1[n]+\int v_0 n$（与 $M$ 无关）。
+
+因为谐振子算符 $T+N(v_0)$ 具有紧预解式，能量有界子层中的系综在高于能阈 $R$ 的谱子空间概率至多 $O(R^{-1})$，对应正密度矩阵的非对角块迹范数为 $O(R^{-1/2})$，所以能量子层在迹范数中相对紧。由 $\|n_\Gamma-n_{\Gamma'}\|_1\le 2\|\Gamma-\Gamma'\|_1$、能量下半连续性与罚项连续性，极小者存在。由凸性与 $G$-不变性，对其作群平均得 $G$-不变极小者 $\Gamma_M$（记 $n_M=n_{\Gamma_M}$）。沿凸组合 $\Gamma_M+t(\Gamma-\Gamma_M)$ 取 $t\downarrow 0$ 右导数，对所有有限能量系综 $\Gamma$ 成立支持不等式
+\begin{align}
+ \operatorname{Tr}\big[(T+V+N(v_M))(\Gamma-\Gamma_M)\big]&\ge 0,\notag\\
+ v_M(x):=|x|^2+\tilde{v}_M(x),\qquad \tilde{v}_M(x)&:=M^2\omega_{\mathrm{wall}}(x_3)+2M\,[k*(n_M-n)](x).\label{eq:endpoint-potential}
+\end{align}
+对每个有限 $M$，扰动项 $\tilde{v}_M\in C^\infty(\mathbb{R}^3)$ 且各阶导数全局有界（其中高斯卷积项绝对值至多 $8M$）。裸库仑在三维相对坐标下属 Kato 类，Feynman--Kac 表示给出正性改善的薛定谔热半群~\cite{simon}；谐振束缚保证最低本征值孤立，因而 $H_M=T+V+N(v_M)$ 的空间基态唯一，可取实严格正归一化波函数 $\Psi_M$。唯一性确保 $\Psi_M$ 交换对称且 $G$-不变，配以反对称自旋因子即为单态。支持不等式迫使 $\Gamma_M=|\Psi_M\rangle\langle\Psi_M|$，故 $n_M$ 是光滑局域势 $v_M$ 在物理耦合 $\lambda=1$ 处的真实基态密度。
+
+\pstep{2}{能量饱和推出 $\Psi_M\to\Psi_*$ 与 $\sqrt{n_M}\to\sqrt{n}$ 强 $H^1$ 收敛}
+任取序列 $M\to\infty$。由一致能量界 $E_*$ 与谐振子紧性，存在子列使 $\Psi_M\to\Psi_*$ 强收敛于 $L^2(\mathbb{R}^6)$、弱收敛于 $H^1(\mathbb{R}^6)$。从而 $n_M\to n_{\Psi_*}$ 于 $L^1(\mathbb{R}^3)$；又 $D_k(n_M-n)\le E_*/M\to 0$，由 $D_k$ 严格正定得 $n_{\Psi_*}=n$。对三个非负下半连续项分别取下极限：
+\[
+ E_*\le \langle\Psi_*,(T+V+N(v_0))\Psi_*\rangle
+ \le \liminf_M\langle\Psi_M,(T+V+N(v_0))\Psi_M\rangle\le E_*.
+\]
+左端由 $n_{\Psi_*}=n$ 的变分定义给出。三项非负和夹逼到同一极限，故各自收敛；特别地 $\|\nabla\Psi_M\|_2\to\|\nabla\Psi_*\|_2$，与弱收敛合得 $\Psi_M\to\Psi_*$ 强收敛于 $H^1(\mathbb{R}^6)$。
+
+下面用一个通用的向量值 Sobolev 性质把强收敛传给 $\sqrt{n_M}$：若 $f_j\to f$ 强收敛于 $H^1(\mathbb{R}^d;\mathcal{H})$（$\mathcal{H}$ 为可分 Hilbert 空间），则标量函数 $\|f_j(\cdot)\|_{\mathcal{H}}\to\|f(\cdot)\|_{\mathcal{H}}$ 强收敛于 $H^1(\mathbb{R}^d)$。证明要点如下：在 $\{f\ne 0\}$ 上 $\partial_i\|f\|=\operatorname{Re}\langle f/\|f\|,\partial_i f\rangle$；在 $\{f=0\}$ 上沿可数标准正交基展开，由标量 Sobolev 零集导数定理得 $\partial_i f=0$ 几乎处处（将零点处单位方向定义为 $0$）。对任意子列抽取几乎处处收敛子列，将 $\partial_i\|f_j\|-\partial_i\|f\|$ 拆为“单位方向作用在 $\partial_i(f_j-f)$”与“方向差作用在 $\partial_i f$”两项，前者由强 $L^2$ 收敛控制，后者由控制收敛趋零；由子列原理得整列强收敛。将该性质应用于 $f_M(x):=\sqrt{2}\Psi_M(x,\cdot)\in L^2(\mathbb{R}^3_y)$，即得
+\begin{equation}\label{eq:root-density-convergence}
+ \sqrt{n_M}\longrightarrow \sqrt{n}\qquad \text{强收敛于 }H^1(\mathbb{R}^3).
+\end{equation}
+
+\pstep{3}{重建精确保持 $n_M$ 的双试探态并传递异号差分}
+在缩放后的两管间取光滑单位分解 $w_A(x_3)+w_B(x_3)=1$，使 $w_J\equiv 1$ 于管 $J$ 的邻域、$w_A(-s)=w_B(s)$ 且 $\sqrt{w_J}\in W^{1,\infty}(\mathbb{R})$（如 $w_A=\cos^2\theta,\ w_B=\sin^2\theta$，其中光滑阶跃 $\theta(-s)=\pi/2-\theta(s)$）。令 $m_{J,M}:=w_J n_M$。由 $G$-对称性有 $\int m_{A,M}=\int m_{B,M}=1$；将前节轴向奇函数 $g_J$ 以端值 $\pm 1$ 延拓到全轴，反射对称性保证 $\int m_{J,M}g_J=0$；由式~\eqref{eq:root-density-convergence} 知 $\sqrt{m_{J,M}}\to\sqrt{n_J}$ 强收敛于 $H^1(\mathbb{R}^3)$。
+
+构造两组交换对称的非负联合概率密度：
+\begin{align}
+ P_{\times,M}&=\tfrac{1}{2}\big(m_{A,M}\otimes m_{B,M}+m_{B,M}\otimes m_{A,M}\big),\notag\\
+ P_{\parallel,M}(x,y)&=\tfrac{1}{2}\sum_{J=A,B} m_{J,M}(x)m_{J,M}(y)\big[1-g_J(x)g_J(y)\big].\label{eq:lift-pairs}
+\end{align}
+对任一式关于 $y$ 积分均精确还原 $n_M(x)/2$，故 $\sqrt{P_{\times,M}}$ 与 $\sqrt{P_{\parallel,M}}$ 是精确具有密度 $n_M$ 的归一化单态。由式~\eqref{eq:grad-nonsing} 知 $\sqrt{1-g_J(x)g_J(y)}\in W^{1,\infty}(\mathbb{R}^6)$，故式~\eqref{eq:lift-pairs} 中各非负组分的平方根在 $H^1(\mathbb{R}^6)$ 中强收敛；再对二维组分向量取欧氏范数应用步骤 2 的向量范数性质，即得 $\sqrt{P_{\times,M}}\to\Psi_X$ 与 $\sqrt{P_{\parallel,M}}\to\Psi_I$ 强收敛于 $H^1(\mathbb{R}^6)$。结合 Hardy 不等式给出的库仑形式 $H^1$ 连续性，对每个固定 $\lambda\ge 0$ 成立
+\begin{equation}\label{eq:endpoint-limits}
+ F_\lambda[n]\le \liminf_M F_\lambda[n_M]\le \limsup_M F_\lambda[n_M]
+ \le \min_{\Psi\in\{\Psi_X,\Psi_I\}}\langle\Psi,(T+\lambda V)\Psi\rangle.
+\end{equation}
+最左端下界证明如下：沿达到下极限的子列取密度为 $n_M$ 的近极小态 $u_M$。上界与 $V\ge 0$ 提供一致动能界；由双坐标边际相等，概率尾部受紧支撑密度 $n$ 一致控制：
+\[
+ \int_{\max(|x|,|y|)>R}|u_M(x,y)|^2\,dx\,dy
+ \le \int_{|x|>R}n_M(x)\,dx\le \|n_M-n\|_1+\int_{|x|>R}n(x)\,dx.
+\]
+先令 $M\to\infty$ 再令 $R\to\infty$，配合局部 Rellich 紧性得全空间强 $L^2(\mathbb{R}^6)$ 收敛子列，其极限密度恰为 $n$；再由动能弱下半连续性与非负库仑的 Fatou 引理即得 $F_\lambda[n]\le\liminf_M F_\lambda[n_M]$。
+
+在 $0,h,2h,3h,4h,6h$ 六个节点按三阶差分各项系数的正负号分别套用式~\eqref{eq:endpoint-limits} 的上极限或下极限，结合定理~\ref{thm:hard} 的严格余量，立得 $\limsup_M C_{0,h}[n_M]<0$ 与 $\liminf_M C_{0,2h}[n_M]>0$。因为对任意发散列 $M\to\infty$ 都可做此论证，故对所有充分大的有限 $M$ 均满足式~\eqref{eq:endpoint-cells}。
+
+\pstep{4}{质心平移与强最大值原理给出 $n_M\in C^\infty(\mathbb{R}^3)$ 且处处严格正}
+固定上述有限 $M$，记 $H_M=T+V+N(v_M)$，共同振子形式域 $\mathcal{V}_M=H^1(\mathbb{R}^6)\cap L^2((|x|^2+|y|^2)\,dx\,dy)$。考虑保持相对坐标 $y-x$ 不变的质心联合平移 $(U_t\Psi)(x,y)=\Psi(x+t,y+t)$（$t\in\mathbb{R}^3$）。它与库仑奇点 $|x-y|^{-1}$ 严格交换，共轭后的算符差为
+\[
+ U_t H_M U_t^* - H_M = 2t\cdot(x+y)+2|t|^2+\tilde{v}_M(x+t)-\tilde{v}_M(x)+\tilde{v}_M(y+t)-\tilde{v}_M(y).
+\]
+线性坐标乘法从 $\mathcal{V}_M$ 到 $L^2$ 有界，$\tilde{v}_M$ 各阶导数全局有界使其平移在 $L^\infty$ 范数中 $C^\infty$，因此 $H_t:=U_t H_M U_t^*$ 在 $\mathcal{B}(\mathcal{V}_M,\mathcal{V}_M^*)$ 中关于 $t$ 无限光滑。加上充分大常数 $c$ 使 $H_t+c$ 一致强制，紧预解式 $A_t=(H_t+c)^{-1}$ 在 $L^2$ 算符范数中 $C^\infty$。用固定小圆围道包围 $A_0$ 的简单孤立基态本征值，由幺正等价性，Riesz 谱投影 $P_t$ 随 $t$ 光滑~\cite{kato}。在 $t=0$ 附近由平移强连续性知 $\langle U_t\Psi_M,\Psi_M\rangle>0$，故 $U_t\Psi_M=P_t\Psi_M/\|P_t\Psi_M\|_2$ 在 $L^2(\mathbb{R}^6)$ 中强 $C^\infty$。换元 $u=y-x$ 得 $x\mapsto \Psi_M(x,x+u)$ 对一切 $m$ 属于 $H^m(\mathbb{R}^3_x;L^2(\mathbb{R}^3_u))$，向量值 Sobolev 嵌入立即推出 $n_M(x)=2\|\Psi_M(x,x+\cdot)\|_2^2\in C^\infty(\mathbb{R}^3)$。
+
+最后，在无碰撞连通开集 $\{x\ne y\}\subset\mathbb{R}^6$ 上方程系数光滑，椭圆内正则性与强最大值原理保证 $\Psi_M$ 处处严格正。任取 $x\in\mathbb{R}^3$，选取 $y\ne x$ 并在 $(x,y)$ 附近取一小闭乘积邻域，其上 $\Psi_M$ 有统一正下界；对第二坐标积分并利用 $n_M$ 连续性即得 $n_M(x)>0$。取 $n_*=n_M$，证毕。
+\end{proof}
+
+\begin{remark}[定理~\ref{thm:physical} 的精确适用边界]\label{rem:scope}
+（1）外势 $v_M$ 中的平滑反馈项由 $n_M$ 隐式决定，本定理是关于充分大有限墙高 $M$ 的存在性定理，未给出显式最小可用阈值 $M_0$；（2）物理代表性是在 $\lambda=1$ 证明的，式~\eqref{eq:endpoint-cells} 给出吴健无导数分类意义下的混合类；（3）若要进一步对这同一个 $n_*$ 断言经典二阶导数 $W''_\lambda[n_*]$ 逐点变号，需另证 $F_\lambda[n_*]\in C^3([0,6h])$；若要对这个具体的 $n_*$ 应用定理~\ref{thm:weak} 断言 $W''_0[n_*]>0$，也需单独验证其在 $\lambda=0$ 处的正则固定密度分支。
+\end{remark}

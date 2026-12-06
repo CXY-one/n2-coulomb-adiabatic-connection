@@ -1,0 +1,507 @@
+{
+  "search": {
+    "queries": [
+      "Hubbard lattice adiabatic connection convexity Møller Plesset density fixed Hubbard dimer"
+    ],
+    "date": "2026-11-26T11:54:00.746274+00:00",
+    "candidates": [
+      {
+        "doi": "10.1021/acs.jctc.3c00529",
+        "title": "Møller–Plesset and Density-Fixed Adiabatic Connections for a Model Diatomic System at Different Correlation Regimes",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jctc.1c01206",
+        "title": "Gradient Expansions for the Large-Coupling Strength Limit of the Møller–Plesset Adiabatic Connection",
+        "year": 2022
+      },
+      {
+        "doi": "10.1021/acs.jpca.4c00788",
+        "title": "Møller–Plesset Adiabatic Connection at Large Coupling Strengths for Open-Shell Systems",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/acs.jpclett.1c01157",
+        "title": "Noncovalent Interactions from Models for the Møller–Plesset Adiabatic Connection",
+        "year": 2021
+      },
+      {
+        "doi": "10.1021/acs.jpclett.3c00264",
+        "title": "Correction to “Noncovalent Interactions from Models for the Møller–Plesset Adiabatic Connection”",
+        "year": 2023
+      },
+      {
+        "doi": "10.1021/acs.jpclett.5c01304",
+        "title": "Møller–Plesset Adiabatic Connection Theory for Diverse Noncovalent Interactions",
+        "year": 2025
+      },
+      {
+        "doi": "10.1039/c4cp00118d",
+        "title": "Challenging adiabatic time-dependent density functional theory with a Hubbard dimer: the case of time-resolved long-range charge transfer",
+        "year": 2014
+      },
+      {
+        "doi": "10.1063/1.2345198",
+        "title": "Intermolecular potentials of the methane dimer calculated with Møller-Plesset perturbation theory and density functional theory",
+        "year": 2006
+      },
+      {
+        "doi": "10.1016/s0304-8853(03)01320-9",
+        "title": "Lattice density-functional theory applied to the three-dimensional Hubbard model",
+        "year": 2004
+      },
+      {
+        "doi": "10.1103/physreva.89.062502",
+        "title": "Charge transfer in time-dependent density-functional theory: Insights from the asymmetric Hubbard dimer",
+        "year": 2014
+      },
+      {
+        "doi": "10.1103/physrevb.100.035135",
+        "title": "Hubbard model on a triangular lattice: Pseudogap due to spin density wave fluctuations",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physrevb.100.060506",
+        "title": "Density matrix renormalization group study of superconductivity in the triangular lattice Hubbard model",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physrevb.65.075113",
+        "title": "Incommensurate charge-density waves in the adiabatic Hubbard-Holstein model",
+        "year": 2002
+      },
+      {
+        "doi": "10.1103/physrevb.90.125128",
+        "title": "Lattice density-functional theory of the attractive Hubbard model",
+        "year": 2014
+      },
+      {
+        "doi": "10.1103/physrevb.93.085141",
+        "title": "Reduced density-matrix functionals applied to the Hubbard dimer",
+        "year": 2016
+      },
+      {
+        "doi": "10.1103/physrevb.98.035140",
+        "title": "Density-functional theory for systems with noncollinear spin: Orbital-dependent exchange-correlation functionals and their application to the Hubbard dimer",
+        "year": 2018
+      },
+      {
+        "doi": "10.1140/epjb/e2018-90124-7",
+        "title": "Exploring weight-dependent density-functional approximations for ensembles in the Hubbard dimer",
+        "year": 2018
+      },
+      {
+        "doi": "10.12693/aphyspola.101.549",
+        "title": "Extended Hubbard Model in the Dimer Representation. II. Lattice Hamiltonian in the Large U Limit",
+        "year": 2002
+      },
+      {
+        "doi": "10.2139/ssrn.4101001",
+        "title": "Lattice Dynamical and Thermodynamic Properties Study of Ceria Using Density Functional Theory and Hubbard Correction",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/0953-8984/1/1/008",
+        "title": "From a Hubbard dimer to a Hubbard model in d dimensions: a path integral solution",
+        "year": 1989
+      },
+      {
+        "doi": "10.1103/physrevb.16.1312",
+        "title": "Thermodynamic and correlation functions of half-filled-band Hubbard dimer, dimerized, and uniform Hubbard chains",
+        "year": 1977
+      },
+      {
+        "doi": "10.36471/jccm_march_2019_02",
+        "title": "Phase diagram of the triangular lattice Hubbard model",
+        "year": 2019
+      }
+    ]
+  },
+  "search2": {
+    "queries": [
+      "convexity conjecture adiabatic connection two electrons third order Görling Levy perturbation thought Hubbard ring"
+    ],
+    "date": "2026-11-26T11:55:54.059857+00:00",
+    "candidates": [
+      {
+        "doi": "10.1063/5.0167851",
+        "title": "Second-order adiabatic connection: The theory and application to two electrons in a parabolic confinement",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/s0022-3697(02)00066-5",
+        "title": "Third-order perturbation analysis for p- and d-wave pairing states in two-dimensional repulsive Hubbard model",
+        "year": 2002
+      },
+      {
+        "doi": "10.1080/00268976.2017.1422811",
+        "title": "Excitation energies from Görling–Levy perturbation theory along the range-separated adiabatic connection",
+        "year": 2018
+      },
+      {
+        "doi": "10.1143/jpsj.71.1541",
+        "title": "Third Order Perturbation Analysis of Pairing Symmetry in Two-Dimensional Hubbard Model",
+        "year": 2002
+      },
+      {
+        "doi": "10.1007/s12633-023-02293-x",
+        "title": "Third-Order Elastic Constants of Germanium and Silicon using Adiabatic-Connection Fluctuation-Dissipation Theorem in Random Phase Approximation",
+        "year": 2023
+      },
+      {
+        "doi": "10.1016/0010-4655(78)90052-8",
+        "title": "Diagrammatic many-body perturbation expansion for atoms and molecules: III. Third-order ring energies",
+        "year": 1978
+      },
+      {
+        "doi": "10.1016/s0010-4655(84)82656-9",
+        "title": "Diagrammatic many-body perturbation expansion for atoms and molecues: III. Third-order ring energies",
+        "year": 1984
+      },
+      {
+        "doi": "10.1039/d4fd00054d",
+        "title": "Spinless formulation of linearized adiabatic connection approximation and its comparison with the second order N-electron valence state perturbation theory",
+        "year": 2024
+      },
+      {
+        "doi": "10.1063/1.1522570",
+        "title": "Connections between second-order Görling–Levy and many-body perturbation approaches in density functional theory",
+        "year": 2003
+      },
+      {
+        "doi": "10.1063/1.4922517",
+        "title": "Self-consistent Kohn-Sham method based on the adiabatic-connection fluctuation-dissipation theorem and the exact-exchange kernel",
+        "year": 2015
+      },
+      {
+        "doi": "10.1063/5.0263582",
+        "title": "Highly precise values for the energy ratios underlying the Lieb–Oxford bound and the convexity conjecture for the adiabatic connection",
+        "year": 2025
+      },
+      {
+        "doi": "10.1071/ph890565",
+        "title": "Correlation Effects of Third-order Perturbation in the Extended Hubbard Model",
+        "year": 1989
+      },
+      {
+        "doi": "10.1088/1402-4896/addfb0",
+        "title": "Simplifying higher-order perturbation theory for ring-shaped Bose–Hubbard systems",
+        "year": 2025
+      },
+      {
+        "doi": "10.1103/physreva.75.062506",
+        "title": "Adiabatic connection in density-functional theory: Two electrons on the surface of a sphere",
+        "year": 2007
+      },
+      {
+        "doi": "10.1103/physrevb.47.4168",
+        "title": "High-order perturbation expansion for the two-dimensional Hubbard model using the Gutzwiller wave function",
+        "year": 1993
+      },
+      {
+        "doi": "10.1143/jpsj.68.903",
+        "title": "Self-Consistent Second Order Perturbation Theory for the Hubbard Model in Two Dimensions",
+        "year": 1999
+      },
+      {
+        "doi": "10.1002/qua.560560810",
+        "title": "DFT ionization formulas and aDFT perturbation theory for exchange and correlation, through adiabatic connection",
+        "year": 1995
+      },
+      {
+        "doi": "10.1063/1.3239472",
+        "title": "Adiabatic connection for strictly correlated electrons",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/s0166-1280(99)00438-8",
+        "title": "Adiabatic perturbation theory for Van der Waals coefficients",
+        "year": 2000
+      },
+      {
+        "doi": "10.1039/d0fd00047g",
+        "title": "Lieb–Oxford bound and pair correlation functions for density-functional methods based on the adiabatic-connection fluctuation-dissipation theorem",
+        "year": 2020
+      },
+      {
+        "doi": "10.1063/1.1938868",
+        "title": "Open-shell localized Hartree–Fock method based on the generalized adiabatic connection Kohn–Sham formalism for a self-consistent treatment of excited states",
+        "year": 2005
+      },
+      {
+        "doi": "10.1063/1.4901924",
+        "title": "Stability conditions for exact-exchange Kohn-Sham methods and their relation to correlation energies from the adiabatic-connection fluctuation-dissipation theorem",
+        "year": 2014
+      },
+      {
+        "doi": "10.1103/physrevb.94.075123",
+        "title": "Band gaps, ionization potentials, and electron affinities of periodic electron systems via the adiabatic-connection fluctuation-dissipation theorem",
+        "year": 2016
+      },
+      {
+        "doi": "10.1103/physrevb.99.235120",
+        "title": "Hierarchies of methods towards the exact Kohn-Sham correlation energy based on the adiabatic-connection fluctuation-dissipation theorem",
+        "year": 2019
+      },
+      {
+        "doi": "10.1103/physreva.50.196",
+        "title": "Exact Kohn-Sham scheme based on perturbation theory",
+        "year": 1994
+      },
+      {
+        "doi": "10.1103/physreva.52.4493",
+        "title": "Hardness of molecules and the band gap of solids within the Kohn-Sham formalism: A perturbation-scaling approach",
+        "year": 1995
+      },
+      {
+        "doi": "10.1103/physreva.52.r1808",
+        "title": "Correlation-energy density-functional formulas from correlating first-order density matrices",
+        "year": 1995
+      },
+      {
+        "doi": "10.1103/physrevb.47.13105",
+        "title": "Correlation-energy functional and its high-density limit obtained from a coupling-constant perturbation expansion",
+        "year": 1993
+      }
+    ]
+  },
+  "affine_search": {
+    "queries": [
+      "exact affine adiabatic connection integrand linear coupling constant fixed density lattice pair hopping finite fermion system"
+    ],
+    "date": "2026-11-26T12:24:47.553052+00:00",
+    "candidates": [
+      {
+        "doi": "10.1016/j.automatica.2023.111314",
+        "title": "Discrete-time linear skew-Gaussian system and its recursive fixed-dimensional exact density filtering",
+        "year": 2024
+      },
+      {
+        "doi": "10.1103/physreva.85.062508",
+        "title": "Coupling-constant expression and exact relations for the kinetic-energy functional in pair-density-functional theory",
+        "year": 2012
+      },
+      {
+        "doi": "10.1007/s10623-018-0581-3",
+        "title": "Optimal binary constant weight codes and affine linear groups over finite fields",
+        "year": 2019
+      },
+      {
+        "doi": "10.1016/0370-1573(84)90083-8",
+        "title": "Finite fermion density on the lattice",
+        "year": 1984
+      },
+      {
+        "doi": "10.1016/0550-3213(90)90314-4",
+        "title": "A mean field theory study of lattice gauge theory with finite temperature and with finite fermion density",
+        "year": 1990
+      },
+      {
+        "doi": "10.1016/j.cplett.2009.08.047",
+        "title": "Adiabatic connections and properties of coupling-integrated exchange–correlation holes and pair densities in density functional theory",
+        "year": 2009
+      },
+      {
+        "doi": "10.1016/j.physletb.2012.08.053",
+        "title": "Exact chiral invariance at finite density on the lattice",
+        "year": 2012
+      },
+      {
+        "doi": "10.1016/s0920-5632(03)02634-3",
+        "title": "Phase fluctuation of fermion determinant in lattice QCD at finite density",
+        "year": 2004
+      },
+      {
+        "doi": "10.1021/acs.jctc.8b00067",
+        "title": "Adiabatic Connection without Coupling Constant Integration",
+        "year": 2018
+      },
+      {
+        "doi": "10.1021/ct800515w",
+        "title": "Extension to Negative Values of the Coupling Constant of Adiabatic Connection for Interaction-Strength Interpolation",
+        "year": 2009
+      },
+      {
+        "doi": "10.1039/d0fd00047g",
+        "title": "Lieb–Oxford bound and pair correlation functions for density-functional methods based on the adiabatic-connection fluctuation-dissipation theorem",
+        "year": 2020
+      },
+      {
+        "doi": "10.1063/5.0136838",
+        "title": "Exact non-adiabatic coupling vectors for the time-dependent density functional based tight-binding method",
+        "year": 2023
+      },
+      {
+        "doi": "10.1088/1361-6382/ac6058",
+        "title": "The full quadratic metric-affine gravity (including parity odd terms): exact solutions for the affine-connection",
+        "year": 2022
+      },
+      {
+        "doi": "10.1088/1742-6596/432/1/012019",
+        "title": "Exact Chiral Invariance at Finite Density on Lattice",
+        "year": 2013
+      },
+      {
+        "doi": "10.1103/physrevb.43.1090",
+        "title": "Exact solution of the one-dimensional fermion system on a lattice",
+        "year": 1991
+      },
+      {
+        "doi": "10.1103/physrevd.59.054502",
+        "title": "Imaginary chemical potential and finite fermion density on the lattice",
+        "year": 1999
+      },
+      {
+        "doi": "10.1103/physrevd.66.074501",
+        "title": "Hamiltonian lattice QCD at finite density: Equation of state in the strong coupling limit",
+        "year": 2002
+      },
+      {
+        "doi": "10.1103/physrevd.69.094501",
+        "title": "Phase structures of strong coupling lattice QCD with finite baryon and isospin density",
+        "year": 2004
+      },
+      {
+        "doi": "10.1143/ptps.153.40",
+        "title": "Finite Density Lattice Gauge Theories with Positive Fermion Determinants",
+        "year": 2004
+      },
+      {
+        "doi": "10.15826/chimtech.2018.5.3.05",
+        "title": "Hopping conductivity in a system with ZnS crystal lattice by non-constant force field molecular dynamics",
+        "year": 2018
+      },
+      {
+        "doi": "10.22331/q-2025-10-20-1887",
+        "title": "The discrete adiabatic quantum linear system solver has lower constant factors than the randomized adiabatic solver",
+        "year": 2025
+      },
+      {
+        "doi": "10.1016/j.finel.2011.03.010",
+        "title": "Fluid–structure coupling using lattice-Boltzmann and fixed-grid FEM",
+        "year": 2011
+      },
+      {
+        "doi": "10.1103/physrevb.80.212505",
+        "title": "Adiabatic Cooper-pair pumping in a linear array of Cooper-pair boxes",
+        "year": 2009
+      },
+      {
+        "doi": "10.1103/physrevb.88.174515",
+        "title": "Pair supersolid with atom-pair hopping on the state-dependent triangular lattice",
+        "year": 2013
+      }
+    ]
+  },
+  "graphs": {
+    "queries": [
+      "Density-functional theory on graphs lattice density potential mapping Penz van Leeuwen degeneracy regions"
+    ],
+    "date": "2026-11-26T12:27:46.214488+00:00",
+    "candidates": [
+      {
+        "doi": "10.22331/q-2023-02-09-918",
+        "title": "Geometry of Degeneracy in Potential and Density Space",
+        "year": 2023
+      },
+      {
+        "doi": "10.1063/5.0074249",
+        "title": "Density-functional theory on graphs",
+        "year": 2021
+      },
+      {
+        "doi": "10.1063/5.0230494",
+        "title": "Geometrical perspective on spin–lattice density-functional theory",
+        "year": 2024
+      },
+      {
+        "doi": "10.1021/acsphyschemau.2c00069",
+        "title": "The Structure of Density-Potential Mapping. Part I: Standard Density-Functional Theory",
+        "year": 2023
+      },
+      {
+        "doi": "10.1088/0953-8984/27/20/203202",
+        "title": "Existence, uniqueness, and construction of the density-potential mapping in time-dependent density-functional theory",
+        "year": 2015
+      },
+      {
+        "doi": "10.1103/physreva.81.042525",
+        "title": "Density-potential mapping in time-dependent density-functional theory",
+        "year": 2010
+      },
+      {
+        "doi": "10.1103/physrevlett.82.3863",
+        "title": "Mapping from Densities to Potentials in Time-Dependent Density-Functional Theory",
+        "year": 1999
+      },
+      {
+        "doi": "10.1088/1361-648x/abf784",
+        "title": "Revisiting density-functional theory of the total current density",
+        "year": 2021
+      },
+      {
+        "doi": "10.1103/physrevlett.76.3610",
+        "title": "The Sham-Schlüter Equation in Time-Dependent Density-Functional Theory",
+        "year": 1996
+      },
+      {
+        "doi": "10.1103/physrevlett.80.1280",
+        "title": "Causality and Symmetry in Time-Dependent Density-Functional Theory",
+        "year": 1998
+      },
+      {
+        "doi": "10.1209/0295-5075/95/13001",
+        "title": "Global fixed-point proof of time-dependent density-functional theory",
+        "year": 2011
+      },
+      {
+        "doi": "10.1103/physreva.85.052504",
+        "title": "Density-potential mappings in quantum dynamics",
+        "year": 2012
+      }
+    ]
+  },
+  "unique_dois": 85,
+  "verified": {
+    "verified": {
+      "accepted_count": 4,
+      "abstract_complete_count": 0,
+      "abstract_missing_count": 2,
+      "abstract_partial_count": 2,
+      "records": [
+        {
+          "doi": "10.1021/acs.jctc.3c00529",
+          "title": "Møller–Plesset and Density-Fixed Adiabatic Connections for a Model Diatomic System at Different Correlation Regimes"
+        },
+        {
+          "doi": "10.1063/5.0263582",
+          "title": "Highly precise values for the energy ratios underlying the Lieb–Oxford bound and the convexity conjecture for the adiabatic connection"
+        },
+        {
+          "doi": "10.1103/physreva.75.062506",
+          "title": "Adiabatic connection in density-functional theory: Two electrons on the surface of a sphere"
+        },
+        {
+          "doi": "10.1063/5.0167851",
+          "title": "Second-order adiabatic connection: The theory and application to two electrons in a parabolic confinement"
+        }
+      ]
+    },
+    "verified_graphs": {
+      "accepted_count": 2,
+      "abstract_complete_count": 0,
+      "abstract_missing_count": 0,
+      "abstract_partial_count": 2,
+      "records": [
+        {
+          "doi": "10.22331/q-2023-02-09-918",
+          "title": "Geometry of Degeneracy in Potential and Density Space"
+        },
+        {
+          "doi": "10.1063/5.0074249",
+          "title": "Density-functional theory on graphs"
+        }
+      ]
+    }
+  }
+}

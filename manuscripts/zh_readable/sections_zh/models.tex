@@ -1,0 +1,70 @@
+\section{较宽哑铃数值尺度与离散/高斯基组对照}\label{sec:models}
+
+\subsection{较宽剖面（$r=10^{-4},\ \varepsilon=10^{-11}$）的独立验证与轴向对数界}\label{subsec:wide}
+
+定理~\ref{thm:hard} 为便于有理验算取了极窄参数 $r=10^{-8}$。下面在更温和的几何 $r=10^{-4},\ \varepsilon=10^{-11}$ 上独立复算核心物理尺度（表~\ref{tab:width}），并补入该宽度下所需的轴向对数库仑估计。
+
+\begin{table}[htbp]
+\centering
+\caption{较宽双哑铃（$r=10^{-4},\ \varepsilon=10^{-11}$，原子单位）的关键能量尺度复算结果}
+\label{tab:width}
+\fontsize{10.5}{15.5}\selectfont
+\begin{tabular}{>{\raggedright\arraybackslash}p{7.6cm} >{\centering\arraybackslash}p{5.4cm}}
+\toprule
+\textbf{物理量} & \textbf{数值（原子单位）} \\
+\midrule
+单管第一谱隙 $\Delta$（变分上下界夹逼） & $[4.14116,\,4.14343]\times 10^{-8}$ \\
+同管分离额外动能 $\Delta T_{\mathrm{sep}}$（数值求积） & $5.11175\times 10^{-8}$ \\
+关键比值 $\Delta T_{\mathrm{sep}}/\Delta$（理论极限 $\pi^2/8\approx 1.23370$） & $[1.23370,\,1.23438]$ \\
+跨管直接库仑积分 $D_X$（准蒙特卡罗） & $0.57735028$ \\
+同管分离试探态库仑期望 $V_{\mathrm{sep}}$（准蒙特卡罗） & $0.50000005$ \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier
+
+对该较宽参数组，需利用哑铃细长几何控制桥区库仑能。固定观测点 $x$，记管内纵坐标为 $s$、$x$ 的轴向投影为 $x_s$。在近轴层 $|s-x_s|<r$ 内，把小球 $|x-y|<r$（核积分 $2\pi r^2$）与剩余薄层（体积至多 $8r^3$、核 $\le 1/r$）分开，利用 $\|n_b\|_\infty\le\varepsilon/r^3$ 得两者之和至多 $(2\pi+8)\varepsilon/r$。在远轴区 $|s-x_s|\ge r$ 上先积掉横截面，利用轴向线密度上界 $\varepsilon/Z\le\varepsilon/r$ 积出对数项：
+\begin{equation}\label{eq:wide-bridge}
+ \|w*n_b\|_\infty\le \frac{\varepsilon}{r}\Big(2\pi+8+2\log\!\big(1+2L/r\big)\Big)<3.5\times 10^{-6}.
+\end{equation}
+于是 $V_{\mathrm{sep}}-I\le(2-2r)^{-1}-I+4\|w*n_b\|_\infty<0.000066$。采用同管精确直径下界 $m_{\mathrm{in}}=[(2+4r)^2+8r^2]^{-1/2}$ 及 $\eta\le 2L\varepsilon/r$，得 $I-m_{\mathrm{in}}<0.00011$、$X-m_\times<0.00018$、$D_X-X<0.00012$。在五个正节点有 $\lambda/K<42$、$K/\lambda<0.16$；对式~\eqref{eq:hard-block} 中的 $\sqrt{q}$ 配方得动能下界相对 $K$ 的总损失至多 $2\sqrt{\eta}+25K/[4\lambda(M_{\mathrm{loc}}-m_{\mathrm{in}})]<0.00126$，而 $J_u/(2K)\le(1+2\sqrt{C_0/R})^2/(1-2r)<1.001$ 保证 $\Delta T_{\mathrm{sep}}/K<1.001\,\pi^2/8<5/4$。由此归一化下包络总误差至多 $\max(42\cdot 0.00018,\ 0.00126+42\cdot 0.00011)\le 0.00756$，上包络总误差至多 $42\max(0.00012,0.000066)=0.00504$，全部落在 $0.01$ 预算内，同样严格满足式~\eqref{eq:hard-envelope}。
+
+\subsection{四格点、十轨道高斯基组与仿射类对照}\label{subsec:comparisons}
+
+\begin{enumerate}[leftmargin=2em,itemsep=4pt,topsep=3pt]
+  \item \textbf{四格点三维 $1/r$ 正定核混合反例（Lean~4 端到端认证）：}将四个三维点分为两对，组内/跨组跃迁取 $-1/4$ 与 $-1/1024$，同站、组内异站、跨组相互作用取 $9,3,4$（特征值 $20,6,6,4$ 严格正定，所有异站元精确等于三维距离倒数）。在固定均匀密度 $n_i=1/2$ 下，五个耦合点的正整数试探向量严格夹出
+  \[
+   C_{1/8,1/8}\le -\frac{77}{1000},\qquad C_{1/4,1/8}\ge +\frac{49}{1000},\qquad [\lambda^3]F_\lambda=\frac{76087296}{66049}>0,
+  \]
+  直观展现了“零耦合起点必凸、有限耦合避交处变凹再变凸”的完整机制。
+  \item \textbf{十轨道三维裸库仑 FCI 数值检验：}在含中平面势垒的四阱势中，每阱放置 $s,p_z$ 高斯轨道并在两组键中点各加一同指数 $s$ 轨道（55 个单态构型、53 个线性无关密度函数）。使用真实三维裸库仑积分并在全部 53 个密度分量上固定 $\lambda=1$ 基组基态密度，双精度变分夹逼给出 $C_{1/4,1/8}/|t_I|\simeq -2.24662\times 10^{-6}$ 与 $C_{5/8,1/8}/|t_I|\simeq +3.02359\times 10^{-6}$（$|t_I|=0.00399692\,\mathrm{Ha}$）。相比有限高斯基组，双哑铃定理直接在无穷维 $H^1(\mathbb{R}^6)$ 中给出了 $O(K)$ 硬余量。
+  \item \textbf{三格点仿射类构造与对角不可能性：}取三格点轨道 $c=|0\rangle$、$a=(|1\rangle-|2\rangle)/\sqrt{2}$、$b=(|1\rangle+|2\rangle)/\sqrt{2}$，动能 $|a\rangle\langle a|$，守恒粒子数的正半定对跃迁相互作用 $V=I-|cc\rangle\langle aa|-|aa\rangle\langle cc|$，固定密度 $(1,1/2,1/2)$，则整个 $[0,1]$ 上精确有 $F_\lambda=\lambda-\lambda^2/4$、$W'_\lambda=-1/2$、$W''_\lambda=0$（Lean~4 端到端认证）。反之，对连通非正跃迁、处处正密度和位置对角相互作用，全实轴实解析性与全局 Lipschitz 性彻底禁止任何非零斜率的仿射区间。
+\end{enumerate}
+
+\section{讨论与 Lean~4 形式化验证边界}\label{sec:discussion}
+
+综合定理~\ref{thm:weak}--\ref{thm:physical}，两电子闭壳层三维裸库仑绝热连接的全局图像已经清晰：乘积参考态与傅里叶正性在弱耦合端点锁定了普遍的严格凸性 $W''_0>0$；而在有限耦合处，相同边际密度下的不同双电子空间关联构型竞争仍可打破全局凸性，使物理 $\lambda=1$ 光滑严格正基态密度落入混合曲率类。
+
+为便于导师与同行审阅复核，表~\ref{tab:verification} 明确区分了三套独立 Lean~4.19.0 工程（\texttt{lake --wfail build} 零 warning、零 \texttt{sorry}，全部公理报告仅列标准公理 \texttt{propext}、\texttt{Classical.choice}、\texttt{Quot.sound}）的机器验证范围与本文传统解析证明范围。
+
+\begin{table}[htbp]
+\centering
+\caption{Lean~4 机器形式化核验范围与本文解析书面证明范围对照表}
+\label{tab:verification}
+\fontsize{10}{15}\selectfont
+\setlength{\tabcolsep}{5.5pt}
+\begin{tabular}{>{\centering\arraybackslash}p{3.0cm} >{\raggedright\arraybackslash}p{5.7cm} >{\raggedright\arraybackslash}p{5.7cm}}
+\toprule
+\textbf{论文模块} & \textbf{Lean~4 机器核验内容} & \textbf{本文解析书面证明内容} \\
+\midrule
+弱耦合端点\newline（定理~\ref{thm:weak}） & 有限维矩阵公式~\eqref{eq:weak-lattice}：居中核正定、单激发消去、Cauchy 核正定、实 Schur 乘积与 $a_3\ge 0$（12 项公理报告）。 & 连续薛定谔形式域、热半群、连续谱、傅里叶去正则化极限与严格不等号 $W''_0>0$。 \\
+\addlinespace[4pt]
+双哑铃全空间\newline（定理~\ref{thm:hard}） & 梯度商无奇点界~\eqref{eq:grad-nonsing}、双占配方罚项、有理预算、6 节点包络推 $\pm 17/100$ 异号差分与坐标缩放（16 项）。 & 全空间 $H^1(\mathbb{R}^6)$ 分块、边界 Hardy 形式核、加权 Poincar\'e 谱隙（引理~\ref{lem:hard-gap}）、投影压缩（引理~\ref{lem:hard-block}）与三维库仑界。 \\
+\addlinespace[4pt]
+物理光滑端点\newline（定理~\ref{thm:physical}） & 无（0\% 入 Lean~4）。 & 高斯罚势极小者、$\sqrt{n_M}\to\sqrt{n}$ 强 $H^1$ 收敛、精确同密度试探提升、下半连续下界与 $C^\infty$ 严格正性。 \\
+\addlinespace[4pt]
+有限格点对照\newline（第~\ref{subsec:comparisons} 节） & 从完整复单态约束搜索出发的 100\% 端到端认证：四格点 $1/r$ 混合差分与三格点对跃迁精确仿射公式（11 项）。 & 位置对角仿射不可能性定理（全实轴解析 + Lipschitz）；十轨道 FCI 双精度数值复算。 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\FloatBarrier

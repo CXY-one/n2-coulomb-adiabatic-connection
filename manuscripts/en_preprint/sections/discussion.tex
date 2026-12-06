@@ -1,0 +1,35 @@
+\section{Discussion, Formal Verification, and Reproducibility}\label{sec:discussion}
+
+The product reference state of a closed-shell two-electron system forces the first-order fixed-density response entirely into the doubly excited sector. For bare Coulomb repulsion, charge-space positivity propagates through the excited-space heat semigroup into a strictly positive third-order derivative at $\lambda=0$ (Theorem~\ref{thm:weak}), demonstrating that weak-coupling negative curvature cannot occur for regular $N=2$ singlets. At finite coupling, however, curvature is governed by competition between distinct two-electron spatial configurations sharing the same one-particle density. The crossed-dumbbell geometry isolates the kinetic cost of intra-tube separation at the scale of the single-tube gap $K$ while fixing the Coulomb slope gap $1/\sqrt{3}-1/2$, allowing opposite-sign third differences to survive in the full infinite-dimensional Hilbert space (Theorem~\ref{thm:hard}) and to pass onto a strictly positive $C^\infty$ physical $\lambda=1$ ground-state density (Theorem~\ref{thm:physical}).
+
+Our physical endpoint construction permits the smooth local potential to adapt with the barrier height $M$. Determining whether a prescribed molecular geometry or a fixed single-parameter four-well potential exhibits mixed curvature requires direct evaluation of its own fixed-density curve; the results established here show that $N=2$ bare-Coulomb systems do not obey universal global convexity, even though their regular weak-coupling limit is universally strictly convex.
+
+\paragraph{Formal verification scope}
+To maximize transparency and auditability, Table~\ref{tab:verification} explicitly distinguishes the claims machine-checked in Lean~4.19.0 (with \texttt{mathlib} v4.19.0, compiled with \texttt{lake --wfail build}, zero warnings, zero \texttt{sorry}, and only the standard axioms \texttt{propext}, \texttt{Classical.choice}, and \texttt{Quot.sound}) from the infinite-dimensional analytical steps established by conventional proof in this manuscript.
+
+\begin{table}[htbp]
+\centering
+\caption{Exact demarcation between Lean~4 machine-checked certificates and analytical proofs across the main theorems and model comparisons.}
+\label{tab:verification}
+\small
+\begin{tabular}{>{\raggedright\arraybackslash}p{3.5cm} >{\raggedright\arraybackslash}p{5.5cm} >{\raggedright\arraybackslash}p{5.4cm}}
+\toprule
+\textbf{Component} & \textbf{Machine-checked in Lean~4} & \textbf{Established by analytical proof} \\
+\midrule
+Weak-coupling endpoint (Theorem~\ref{thm:weak}) & Finite-dimensional orbital formula~\eqref{eq:weak-lattice}: centered PSD kernel, single-excitation cancellation, Cauchy kernel PSD, real Schur product, $a_3\ge 0$ (12 axiom reports). & Continuum Schr\"odinger form domains, heat semigroup, continuous spectrum, Fourier regularization limit, and strict positivity $W''_0>0$. \\
+\addlinespace[4pt]
+Disjoint dumbbells (Theorem~\ref{thm:hard}) & Gradient-quotient nonsingularity bounds, double-occupancy penalty, rational budgets, six-node envelope to $\pm 17/100$ differences, and coordinate scaling into $[0,1]$ (16 axiom reports). & Full-space $H^1(\mathbb{R}^6)$ block decomposition, boundary Hardy core, weighted Poincar\'e gap (Lemma~\ref{lem:hard-gap}), projection compression (Lemma~\ref{lem:hard-block}), and 3D Coulomb bounds. \\
+\addlinespace[4pt]
+Physical endpoint (Theorem~\ref{thm:physical}) & None (0\% formalized). & Penalized minimizer, strong $H^1$ convergence $\sqrt{n_M}\to\sqrt{n}$, fixed-$n_M$ trial lifts, lower semicontinuity, and $C^\infty$ strict positivity of $n_*$. \\
+\addlinespace[4pt]
+Discrete lattice comparisons (Section~\ref{subsec:comparisons}) & End-to-end from full complex singlet constrained search: four-site $1/r$ mixed-curvature differences and three-site pair-hopping exact affine formula (11 axiom reports). & Position-diagonal affine impossibility via global real-analyticity and Lipschitz continuity; ten-orbital FCI numerical check (double precision). \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\paragraph{AI assistance and verification statement}
+For full transparency and reproducibility, we disclose that large language models and automated coding agents (including OpenAI Codex/GPT, Anthropic Claude, and Google Gemini) were used during this project for exploratory numerical scripting, proof drafting, Lean~4 formalization, English manuscript preparation, and independent multi-model proof auditing. All finite-dimensional and algebraic certificates are machine-checked in Lean~4.19.0 as summarized in Table~\ref{tab:verification}, while the infinite-dimensional analytical proofs remain open to community inspection and verification.
+
+\paragraph{Data and code availability}
+All Python scripts for numerical quadrature, rational certificate verification, and Gaussian-basis FCI benchmarks, together with the three self-contained Lean~4.19.0 projects (\texttt{WuCurvature}, \texttt{WuContinuum}, and \texttt{WuDumbbell}) and LaTeX source files, are publicly archived at \url{https://github.com/CXY-one/n2-coulomb-adiabatic-connection}.
+\FloatBarrier

@@ -1,0 +1,106 @@
+\section{Strict Positivity at a Regular Weak-Coupling Endpoint}\label{sec:weak}
+
+\begin{roadmap}[Proof Strategy (4 Steps)]
+Why is every regular closed-shell two-electron bare-Coulomb system strictly convex at $\lambda=0$?
+\textbf{Step 1:} Fixed density forces the first-order potential derivative to cancel the Hartree potential ($\dot{v}_0=-j+\mathrm{const}$), eliminating all single excitations and reducing the third derivative to $F'''_0[n]/6=\iint C(x,y)|\xi(x,y)|^2\,dx\,dy$.
+\textbf{Step 2:} Fourier positivity of $1/|x-y|$ ($4\pi/|k|^2>0$) makes the centered source operator $S$ strictly positive on the excited subspace $QL^2(\mathbb{R}^3)$.
+\textbf{Step 3:} The excited-space heat semigroup $Q_t=e^{-tA}Q$ expresses the response operator as $Y=\int_0^\infty Q_t S Q_t\,dt\ge 0$ with $\overline{\operatorname{ran}Y^{1/2}}=QL^2(\mathbb{R}^3)$.
+\textbf{Step 4:} Regularizing $1/|x-y|$ by $e^{-\eta|k|^2}$ and sending $\eta\downarrow 0$ writes $F'''_0[n]/6$ as a Fourier integral of Hilbert--Schmidt norms $\|Y^{1/2}M_{\zeta_k}Y^{1/2}\|_{\mathfrak{S}_2}^2$; vanishing at any $k\ne 0$ would force a nonzero multiplication operator to have rank at most~$2$, contradicting non-atomicity of Lebesgue measure on $\mathbb{R}^3$.
+\end{roadmap}
+
+\begin{theorem}[Weak-coupling endpoint for bare Coulomb repulsion]\label{thm:weak}
+Let $h=-\tfrac{1}{2}\Delta+v_0$ be a real Schr\"odinger operator defined in the standard quadratic-form sense, with $v_{0,+}\in L^1_{\mathrm{loc}}(\mathbb{R}^3)$ and $v_{0,-}$ form-bounded relative to $-\tfrac{1}{2}\Delta$ with relative bound strictly less than~$1$. Equip the one- and two-particle form domains
+\[
+ \mathcal{V}_1=H^1(\mathbb{R}^3)\cap L^2(v_{0,+}\,dx),\qquad
+ \mathcal{V}=H^1(\mathbb{R}^6)\cap L^2\!\big((v_{0,+}(x)+v_{0,+}(y))\,dx\,dy\big)
+\]
+with their associated form norms. Assume that $h$ has a simple, isolated, normalized ground state $\phi>0$ almost everywhere, and set $n=2\phi^2$. Suppose that near $\lambda=0$ there exists a regular fixed-density branch satisfying:
+\begin{enumerate}[label=(\roman*),leftmargin=2em,itemsep=1pt,topsep=2pt]
+  \item the local potentials $v_\lambda$ and their first two derivatives are real multiplication forms with $\lambda\mapsto v_\lambda$ of class $C^2$ in $\mathcal{B}(\mathcal{V}_1,\mathcal{V}_1^*)$;
+  \item the closed forms of $H_\lambda=T+\lambda w+v_\lambda(x)+v_\lambda(y)$ share the common domain $\mathcal{V}$;
+  \item their simple, isolated, real normalized ground states $\Psi_\lambda$ form a $C^2$ map into $\mathcal{V}$ with constant density $n_{\Psi_\lambda}=n$.
+\end{enumerate}
+Then for bare Coulomb repulsion $w(x,y)=|x-y|^{-1}$,
+\[
+ W''_0[n]=F'''_0[n]>0.
+\]
+If the branch is defined only for $\lambda\ge 0$, the corresponding derivatives are right-hand derivatives at $\lambda=0$.
+\end{theorem}
+
+\begin{proof}
+First we identify $F_\lambda[n]$ with the branch energy. For any $H^1(\mathbb{R}^6)$ singlet $u$ with $n_u=n$, we have $\int [v_{0,+}(x)+v_{0,+}(y)]|u|^2=\int v_{0,+}n<\infty$, so $u\in\mathcal{V}$ and all admissible states share the same external potential expectation $\int v_\lambda n=2\langle\phi,v_\lambda\phi\rangle$. By the variational principle, $F_\lambda[n]\ge E_\lambda-\int v_\lambda n$ (where $E_\lambda$ is the ground-state energy of $H_\lambda$), and $\Psi_\lambda$ achieves equality.
+
+Set $e_0=\inf\sigma(h)$, $A=h-e_0\ge 0$, $P=|\phi\rangle\langle\phi|$, and $Q=1-P$. By isolation of $e_0$, there is a spectral gap $\gamma_0>0$ such that $A|_{QL^2}\ge \gamma_0 I$. The two-particle form sum $L=A\otimes I+I\otimes A$ has kernel spanned by $\Phi=\phi\otimes\phi$. Writing $\rho=\phi^2$, define the Hartree potential, centered Coulomb kernel, and source:
+\begin{align}
+ j(x)&=\int_{\mathbb{R}^3} w(x,y)\rho(y)\,dy,\qquad J=\int_{\mathbb{R}^3} j(x)\rho(x)\,dx,\notag\\
+ C(x,y)&=w(x,y)-j(x)-j(y)+J,\qquad S(x,y)=\phi(x)C(x,y)\phi(y).\label{eq:weak-centered}
+\end{align}
+By the shifted Hardy inequality, $\sup_x\int w(x,y)^2\rho(y)\,dy\le 4\|\nabla\phi\|_2^2$, whence $j\in L^\infty(\mathbb{R}^3)$ and $S\in L^2(\mathbb{R}^6)$, while $\int w|u|^2\le 2\|\nabla_x u\|_2\|u\|_2$ on $\mathcal{V}$. Since $\int C(x,y)\rho(y)\,dy=0$ and $S$ is symmetric, $S\in\operatorname{ran}(Q\otimes Q)$.
+
+\pstep{1}{Fixed density eliminates single excitations and $\ddot{v}_0$}
+Denote $\lambda$-derivatives at $\lambda=0$ by dots. Differentiating $n_{\Psi_\lambda}=n$ and using $\phi>0$ a.e.\ gives
+\[
+ 0=\dot{n}(x)=4\phi(x)\int_{\mathbb{R}^3}\dot{\Psi}(x,y)\phi(y)\,dy
+ \quad\Longrightarrow\quad \dot{\Psi}\in\operatorname{ran}(Q\otimes Q).
+\]
+Differentiating $H_\lambda\Psi_\lambda=E_\lambda\Psi_\lambda$ at $\lambda=0$ yields
+\begin{equation}\label{eq:weak-first-order}
+ L\dot{\Psi}+(G-E'_0)\Phi=0,\qquad
+ G(x,y):=w(x,y)+\dot{v}_0(x)+\dot{v}_0(y),\quad E'_0=\langle\Phi,G\Phi\rangle.
+\end{equation}
+Testing~\eqref{eq:weak-first-order} against $u\otimes\phi+\phi\otimes u$ with $u\in Q\mathcal{V}_1$ yields $\langle u,(\dot{v}_0+j)\phi\rangle=0$. Decomposing any $u\in\mathcal{V}_1$ as $Pu+Qu$ shows that $(\dot{v}_0+j)\phi=c\phi$ in $\mathcal{V}_1^*$ for a constant $c\in\mathbb{R}$. Since $C_c^\infty(\mathbb{R}^3)\subset\mathcal{V}_1$ and $\dot{v}_0$ is a multiplication form, this holds a.e., and $\phi>0$ gives $\dot{v}_0=-j+c$ a.e. Thus $G-E'_0=C$, and~\eqref{eq:weak-first-order} solves to
+\[
+ \dot{\Psi}=-\xi,\qquad \xi:=L^{-1}S\in D(L)\subset(Q\otimes Q)\mathcal{V},
+\]
+with $L^{-1}$ taken on $\Phi^\perp$.
+
+By the Hellmann--Feynman theorem and constant density, $F'_\lambda[n]=\langle\Psi_\lambda,w\Psi_\lambda\rangle$. Because the expectation of $\dot{v}_0(x)+\dot{v}_0(y)$ is constant in $\lambda$, $w$ may be replaced by $G$ when differentiating twice more:
+\[
+ F'''_0[n]=2\langle\ddot{\Psi},G\Phi\rangle+2\langle\dot{\Psi},G\dot{\Psi}\rangle
+ =2\langle\ddot{\Psi},L\xi\rangle+2E'_0\langle\ddot{\Psi},\Phi\rangle+2\langle\xi,G\xi\rangle.
+\]
+Differentiating the eigenvalue equation a second time gives $L\ddot{\Psi}=2C\xi-(\ddot{v}_0(x)+\ddot{v}_0(y)-E''_0)\Phi$. For any $u,v\in Q\mathcal{V}_1$, pairing $[\ddot{v}_0(x)+\ddot{v}_0(y)]\Phi$ with $u\otimes v$ vanishes because $\langle u,\phi\rangle=\langle v,\phi\rangle=0$. Since $\mathcal{V}_1\odot\mathcal{V}_1$ is a form core for $L$ and $Q$ commutes with $A$, $(Q\mathcal{V}_1)\odot(Q\mathcal{V}_1)$ is form-dense in $(Q\otimes Q)\mathcal{V}$; continuity of the multiplication form $\ddot{v}_0$ on $\mathcal{V}$ therefore yields $\langle\xi,(\ddot{v}_0(x)+\ddot{v}_0(y))\Phi\rangle=0$. Using $\langle\ddot{\Psi},L\xi\rangle=2\langle\xi,C\xi\rangle$ and the normalization identity $\langle\ddot{\Psi},\Phi\rangle=-\|\xi\|_2^2$ recovers Wu's endpoint response identity~\cite{wu}:
+\begin{equation}\label{eq:weak-third}
+ \frac{F'''_0[n]}{6}=\langle\xi,C\xi\rangle=\iint_{\mathbb{R}^6} C(x,y)|\xi(x,y)|^2\,dx\,dy.
+\end{equation}
+
+\pstep{2}{Fourier positivity makes the source $S$ strictly positive on $QL^2(\mathbb{R}^3)$}
+View $S$ as a self-adjoint Hilbert--Schmidt operator on $L^2(\mathbb{R}^3)$. For any $f\in L^2(\mathbb{R}^3)$, set $q=\phi f-\rho\langle\phi,f\rangle$ (inner products linear in the second argument). Because $\phi\in H^1(\mathbb{R}^3)\hookrightarrow L^2\cap L^6$, we have $\phi\in L^2\cap L^3$ and hence $q\in L^1(\mathbb{R}^3)\cap L^{6/5}(\mathbb{R}^3)$. Expanding $C$ and taking the Fourier transform $\widehat{q}(k)=\int e^{-ik\cdot x}q(x)\,dx$ gives
+\begin{equation}\label{eq:weak-charge}
+ \langle f,Sf\rangle=\iint_{\mathbb{R}^6}\overline{q(x)}w(x,y)q(y)\,dx\,dy
+ =\int_{\mathbb{R}^3}\frac{4\pi}{|k|^2}|\widehat{q}(k)|^2\,\frac{dk}{(2\pi)^3},
+\end{equation}
+verified first on Schwartz functions and extended to $L^1\cap L^{6/5}$ via the Hardy--Littlewood--Sobolev inequality (controlling the left-hand side and making $|k|^{-1}\widehat{q}_m$ Cauchy in $L^2$) and $L^1$ convergence (identifying the limit with $\widehat{q}$). If $0\ne f\perp\phi$, then $q=\phi f\ne 0$ and Fourier injectivity yields $\langle f,Sf\rangle>0$.
+
+\pstep{3}{Heat semigroup representation and dense range of $Y^{1/2}$}
+Define the excited-space heat semigroup $Q_t:=e^{-tA}Q$ ($t\ge 0$). Applying $(s+u)^{-1}=\int_0^\infty e^{-t(s+u)}\,dt$ to the joint spectral measure yields
+\begin{equation}\label{eq:weak-resolvent}
+ L^{-1}(Q\otimes Q)=\int_0^\infty Q_t\otimes Q_t\,dt,\qquad
+ Y:=\int_0^\infty Q_t S Q_t\,dt.
+\end{equation}
+Because $h$ is real, the integral kernel of $Y$ is $\xi$. Writing $\mathfrak{S}_p$ for the $p$-th Schatten class, the bound $\|Q_t S Q_t\|_{\mathfrak{S}_2}\le e^{-2\gamma_0 t}\|S\|_{\mathfrak{S}_2}$ ensures Bochner convergence in $\mathfrak{S}_2$. Each $Q_t$ is injective on $QL^2(\mathbb{R}^3)$, so Step~2 implies $Y\ge 0$, $\ker Y=PL^2(\mathbb{R}^3)$, and therefore $\overline{\operatorname{ran} Y^{1/2}}=QL^2(\mathbb{R}^3)$.
+
+\pstep{4}{Coulomb regularization limit and rank contradiction}
+For any bounded measurable $\zeta:\mathbb{R}^3\to\mathbb{C}$ with multiplication operator $M_\zeta$, exchanging $x,y$ and using $Y^{1/2}\in\mathfrak{S}_4$ (Schatten H\"older and trace cyclicity) yields
+\begin{equation}\label{eq:weak-square}
+ \iint_{\mathbb{R}^6}\zeta(x)\overline{\zeta(y)}|\xi(x,y)|^2\,dx\,dy
+ =\operatorname{Tr}(YM_\zeta YM_\zeta^*)=\|Y^{1/2}M_\zeta Y^{1/2}\|_{\mathfrak{S}_2}^2\ge 0.
+\end{equation}
+Regularize $w$ in Fourier space by $e^{-\eta|k|^2}$ ($\eta>0$), yielding the bounded real-space kernel $w_\eta(z)=\operatorname{erf}(|z|/(2\sqrt{\eta}))/|z|$. Its centered counterpart is $C_\eta(x,y)=\int \zeta_k(x)\overline{\zeta_k(y)}\,d\mu_\eta(k)$ with $\zeta_k(x):=e^{ik\cdot x}-\int e^{ik\cdot y}\rho(y)\,dy$ and finite measure $d\mu_\eta(k)=(2\pi)^{-3}4\pi|k|^{-2}e^{-\eta|k|^2}\,dk$.
+
+\emph{First fix $\eta>0$:} spectral truncations $Y_N\to Y$ in $\mathfrak{S}_2$ give $|\xi_N|^2\to|\xi|^2$ in $L^1(\mathbb{R}^6)$, so boundedness of $C_\eta$, $\|\zeta_k\|_\infty\le 2$, and $\mu_\eta(\mathbb{R}^3)<\infty$ pass~\eqref{eq:weak-square} to the limit $N\to\infty$. \emph{Next let $\eta\downarrow 0$:} since $0\le w_\eta\uparrow w$ and $|C_\eta|\le w+2\|j\|_\infty+J$ (integrable against $|\xi|^2$ because $\xi\in D(L)\subset\mathcal{V}$), dominated convergence on the left and monotone convergence on the right give
+\begin{equation}\label{eq:weak-positive}
+ \frac{F'''_0[n]}{6}=\int_{\mathbb{R}^3}\frac{4\pi}{|k|^2}\,
+ \|Y^{1/2}M_{\zeta_k}Y^{1/2}\|_{\mathfrak{S}_2}^2\,\frac{dk}{(2\pi)^3}.
+\end{equation}
+If $\|Y^{1/2}M_{\zeta_k}Y^{1/2}\|_{\mathfrak{S}_2}=0$ for some $k\ne 0$, then density of $\operatorname{ran} Y^{1/2}$ in $QL^2(\mathbb{R}^3)$ implies $QM_{\zeta_k}Q=0$, whence $M_{\zeta_k}=PM_{\zeta_k}+QM_{\zeta_k}P$ has rank at most~$2$. Yet for $k\ne 0$ the function $\zeta_k$ is nonzero on a set of positive Lebesgue measure; decomposing that set into arbitrarily many disjoint subsets of finite positive measure produces linearly independent indicator images under $M_{\zeta_k}$, contradicting finite rank. Hence the integrand in~\eqref{eq:weak-positive} is strictly positive for all $k\ne 0$, and therefore $W''_0[n]=F'''_0[n]>0$.
+\end{proof}
+
+\subsection{Finite-Lattice Matrix Counterpart}\label{subsec:weak-lattice}
+
+On a finite lattice with simple, full-support real ground orbital $\phi$, set $p_i=\phi_i^2$, $D=\operatorname{diag}(\phi)$, $P_{\mathrm{ch}}=I-p\mathbf{1}^{\mathsf{T}}$, and $C=P_{\mathrm{ch}}^{\mathsf{T}} U P_{\mathrm{ch}}$ for a real symmetric density--density matrix $U$. Let the columns of $B$ be excited orbitals with gaps $d_a=e_a-e_0>0$, and define the Cauchy matrix $\mathsf{K}_{ab}=(d_a+d_b)^{-1}$. Then the third-order closed-shell fixed-density coefficient is
+\begin{equation}\label{eq:weak-lattice}
+ Y=B\big[(B^{\mathsf{T}}DCDB)\circ\mathsf{K}\big]B^{\mathsf{T}},\qquad
+ a_3=[\lambda^3]F_\lambda=\operatorname{tr}\!\big[C(Y\circ Y)\big],
+\end{equation}
+where $\circ$ denotes the Hadamard product. Whenever $U$ is conditionally positive semidefinite on $\{\sum_i v_i=0\}$, we have $C\succeq 0$; since $\mathsf{K}$ is the Gram matrix of $t\mapsto e^{-d_a t}$ in $L^2(0,\infty)$, two applications of the Schur product theorem yield $Y\succeq 0$ and $a_3\ge 0$. Equation~\eqref{eq:weak-lattice} is the finite-dimensional core machine-checked in Lean~4 (Section~\ref{sec:discussion}).

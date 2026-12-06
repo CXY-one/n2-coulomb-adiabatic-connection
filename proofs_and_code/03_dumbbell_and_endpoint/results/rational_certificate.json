@@ -1,0 +1,15 @@
+{
+  "r": "1/100000000",
+  "eps": "1/1000000000000000000000000",
+  "eta_upper": "3/10000000000000000",
+  "directional_form_ratio_upper": "2500000100000001/2499999950000000",
+  "sep_kinetic_over_K_upper": "302500012100000121/244999995100000000",
+  "double_occupancy_upper_under_threshold": "1/12500000",
+  "variance_penalty_upper": "37501/25000000",
+  "bridge_potential_sup_upper": "7/50000000",
+  "sep_coulomb_excess_upper": "29/50000000",
+  "lower_envelope_error_upper": "18761/12500000",
+  "upper_envelope_error_upper": "609/25000000",
+  "short_cell_over_K_upper": "-17/100",
+  "long_cell_over_K_lower": "17/100"
+}

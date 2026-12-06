@@ -1,0 +1,16 @@
+ℹ [1790/1794] Built WuCurvature.Ground
+info: .\.\.\.\WuCurvature\Ground.lean:56:0: 'WuCurvature.form_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1791/1794] Built WuCurvature.Affine
+info: .\.\.\.\WuCurvature\Affine.lean:165:0: 'WuCurvature.Affine.interaction_psd' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\Affine.lean:166:0: 'WuCurvature.Affine.ground_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\Affine.lean:167:0: 'WuCurvature.Affine.trial_admissible' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\Affine.lean:168:0: 'WuCurvature.Affine.levy_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\Affine.lean:169:0: 'WuCurvature.Affine.integrand_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\Affine.lean:170:0: 'WuCurvature.Affine.integrand_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\Affine.lean:171:0: 'WuCurvature.Affine.affine_nontrivial' depends on axioms: [propext, Classical.choice, Quot.sound]
+ℹ [1792/1794] Built WuCurvature.FourSite
+info: .\.\.\.\WuCurvature\FourSite.lean:152:0: 'WuCurvature.FourSite.offsite_coulomb' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\FourSite.lean:153:0: 'WuCurvature.FourSite.repulsion_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: .\.\.\.\WuCurvature\FourSite.lean:154:0: 'WuCurvature.FourSite.mixed_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+✔ [1793/1794] Built WuCurvature
+Build completed successfully.

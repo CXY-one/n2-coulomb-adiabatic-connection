@@ -1,0 +1,56 @@
+[
+  {
+    "coupling": 0.0,
+    "levy": 0.0,
+    "search_min": 4.074079829133154e-26,
+    "successful_starts": 16
+  },
+  {
+    "coupling": 0.125,
+    "levy": 0.12109375,
+    "search_min": 0.12109375000000006,
+    "successful_starts": 14
+  },
+  {
+    "coupling": 0.25,
+    "levy": 0.234375,
+    "search_min": 0.23437499999999994,
+    "successful_starts": 16
+  },
+  {
+    "coupling": 0.375,
+    "levy": 0.33984375,
+    "search_min": 0.33984375,
+    "successful_starts": 14
+  },
+  {
+    "coupling": 0.5,
+    "levy": 0.4375,
+    "search_min": 0.43750000000000006,
+    "successful_starts": 14
+  },
+  {
+    "coupling": 0.625,
+    "levy": 0.52734375,
+    "search_min": 0.5273437500000001,
+    "successful_starts": 15
+  },
+  {
+    "coupling": 0.75,
+    "levy": 0.609375,
+    "search_min": 0.609375,
+    "successful_starts": 15
+  },
+  {
+    "coupling": 0.875,
+    "levy": 0.68359375,
+    "search_min": 0.6835937499999999,
+    "successful_starts": 16
+  },
+  {
+    "coupling": 1.0,
+    "levy": 0.75,
+    "search_min": 0.75,
+    "successful_starts": 15
+  }
+]
